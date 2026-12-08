@@ -90,25 +90,6 @@ h3 { font-size: 20px; margin: 16px 0 4px; }
   color: #737373;
 }
 
-.case-cover {
-  width: 100%;
-  aspect-ratio: 1280 / 480;
-  object-fit: cover;
-  display: block;
-  background: #f0f0f0;
-  margin: 48px 0;
-}
-.case-intro {
-  font-size: 20px;
-  color: #737373;
-  margin-bottom: 8px;
-}
-.case-text { max-width: 900px; }
-.case-text h3 { margin: 48px 0 16px; }
-.case-text h3:first-child { margin-top: 0; }
-.case-text p { font-size: 18px; margin-bottom: 16px; }
-.case .strong-link { display: inline-block; margin-top: 32px; }
-
 .strong-link { font-weight: 700; font-size: 18px; }
 
 .contact h2 { font-size: 56px; }
@@ -128,7 +109,6 @@ footer {
   h2 { font-size: 30px; }
   .hero-line { font-size: 22px; margin-bottom: 64px; }
   .grid { grid-template-columns: 1fr; }
-  .case dl div { grid-template-columns: 1fr; gap: 4px; }
   .contact h2 { font-size: 36px; }
   footer { padding: 24px; }
 }
