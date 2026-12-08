@@ -76,6 +76,11 @@ h3 { font-size: 20px; margin: 16px 0 4px; }
   display: block;
   background: #f0f0f0;
 }
+.card a { display: block; }
+.card a:hover { text-decoration: none; }
+.card a:hover img { opacity: 0.88; }
+.card a:hover h3 { text-decoration: underline; }
+.wip { color: #1e1e1e; }
 .card .placeholder {
   aspect-ratio: 400 / 280;
   background: #f0f0f0;
@@ -93,16 +98,15 @@ h3 { font-size: 20px; margin: 16px 0 4px; }
   background: #f0f0f0;
   margin: 48px 0;
 }
-.case dl div {
-  display: grid;
-  grid-template-columns: 240px 1fr;
-  gap: 24px;
-  padding: 20px 0;
-  border-top: 1px solid #e5e5e5;
+.case-intro {
+  font-size: 20px;
+  color: #737373;
+  margin-bottom: 8px;
 }
-.case dl div:last-child { border-bottom: 1px solid #e5e5e5; }
-.case dt { font-size: 14px; font-weight: 700; color: #737373; text-transform: uppercase; }
-.case dd { font-size: 18px; }
+.case-text { max-width: 900px; }
+.case-text h3 { margin: 48px 0 16px; }
+.case-text h3:first-child { margin-top: 0; }
+.case-text p { font-size: 18px; margin-bottom: 16px; }
 .case .strong-link { display: inline-block; margin-top: 32px; }
 
 .strong-link { font-weight: 700; font-size: 18px; }
