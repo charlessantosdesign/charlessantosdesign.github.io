@@ -1,6 +1,11 @@
 const I18N = {
   pt: {
-    nav_diff:'Diferencial', nav_cases:'Cases', nav_about:'Sobre', cta:'Pedir orçamento',
+    nav_diff:'Diferencial', nav_cases:'Cases', nav_iv:'Identidade visual', nav_sm:'Presença digital', nav_about:'Sobre', cta:'Pedir orçamento',
+    see_more:'Ver mais',
+    page_iv_eyebrow:'Portfólio — Identidade Visual', page_iv_title:'Identidade visual',
+    page_iv_intro:'Identidades que saem da tela e vivem no mundo. Toque em um projeto para ver o case completo.',
+    page_sm_eyebrow:'Portfólio — Presença digital', page_sm_title:'Social media',
+    page_sm_intro:'Conteúdo que mantém a marca viva no feed. Toque em um projeto para ver o case completo.',
     hero_pill:'Identidade visual · Social media',
     hero_h1_strong:'Identidade visual e comunicação digital',
     hero_h1_light:'para marcas que querem se reposicionar com intenção.',
@@ -55,7 +60,12 @@ const I18N = {
     mail_type:'Tipo de projeto', mail_about:'Sobre o projeto'
   },
   en: {
-    nav_diff:'Why me', nav_cases:'Cases', nav_about:'About', cta:'Request a quote',
+    nav_diff:'Why me', nav_cases:'Cases', nav_iv:'Visual identity', nav_sm:'Digital presence', nav_about:'About', cta:'Request a quote',
+    see_more:'See more',
+    page_iv_eyebrow:'Portfolio — Visual Identity', page_iv_title:'Visual identity',
+    page_iv_intro:'Identities that leave the screen and live in the world. Tap a project to see the full case.',
+    page_sm_eyebrow:'Portfolio — Digital presence', page_sm_title:'Social media',
+    page_sm_intro:'Content that keeps the brand alive in the feed. Tap a project to see the full case.',
     hero_pill:'Visual identity · Social media',
     hero_h1_strong:'Visual identity and digital communication',
     hero_h1_light:'for brands that want to reposition with intention.',
@@ -165,7 +175,8 @@ document.querySelectorAll('.faq-item').forEach(item => {
 });
 
 /* contact form -> mailto */
-document.getElementById('contact-form').addEventListener('submit', e => {
+const contactForm = document.getElementById('contact-form');
+if (contactForm) contactForm.addEventListener('submit', e => {
   e.preventDefault();
   const t = I18N[lang];
   const v = id => document.getElementById(id).value.trim();
