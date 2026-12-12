@@ -178,3 +178,22 @@ nav a.nav-active::after{width:100%}
   .home-grid>*:nth-child(3){display:none}
   .see-more{margin-top:36px}
 }
+
+/* faixa de serviços (entre hero e Diferencial) */
+.services-band{background:var(--branco02);padding:42px var(--pad)}
+.services-list{list-style:none;display:grid;grid-template-columns:repeat(4,auto);
+  justify-content:space-between;gap:16px}
+.services-list .service-pill{background:#fff;border:1px solid rgba(14,14,14,.18);
+  color:var(--black03);font-size:clamp(14px,1.15vw,17px);font-weight:500;
+  padding:16px clamp(18px,2vw,30px);justify-content:center;text-align:center;
+  white-space:nowrap;transition:opacity .8s ease,transform .8s ease,border-color .25s ease}
+.services-list .service-pill:hover{border-color:var(--verde01)}
+@media(max-width:1150px){
+  .services-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .services-list .service-pill{white-space:normal;line-height:1.35}
+}
+@media(max-width:760px){
+  .services-band{padding:32px var(--pad)}
+  .services-list{gap:12px}
+  .services-list .service-pill{font-size:clamp(12.5px,3.6vw,14px);padding:14px 10px;min-width:0}
+}
