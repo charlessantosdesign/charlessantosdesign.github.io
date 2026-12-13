@@ -42,7 +42,10 @@ header.theme-blue.scrolled{background:rgba(20,108,252,.92)}
 header.theme-dark .logo-light,header.theme-blue .logo-light{display:none}
 header.theme-dark .logo-dark,header.theme-blue .logo-dark{display:block}
 header.theme-dark nav,header.theme-blue nav{color:#F3F3F3}
-header.theme-dark nav a::after,header.theme-blue nav a::after{background:var(--limao)}
+header.theme-dark nav a::after{background:var(--limao)}
+/* limão não encosta no azul saturado do rodapé: sublinhado e CTA brancos sobre o azul */
+header.theme-blue nav a::after{background:#F3F3F3}
+header.theme-blue .cta{background:#F3F3F3;color:var(--marinho)}
 header.theme-dark .lang,header.theme-blue .lang{border-color:rgba(255,255,255,.45)}
 header.theme-dark .lang button,header.theme-blue .lang button{color:#fff}
 header.theme-dark .lang button.active,header.theme-blue .lang button.active{background:#fff;color:var(--marinho)}
@@ -70,10 +73,10 @@ header.theme-dark .lang button.active,header.theme-blue .lang button.active{back
 /* rodapé azul, idêntico ao da home */
 footer{background:var(--azul);color:#fff;padding:72px var(--pad) 44px}
 .foot-top{display:flex;flex-wrap:wrap;gap:36px;align-items:center;justify-content:space-between}
-.foot-top img{height:38px;width:auto;object-fit:contain;flex:none}
+.foot-top img,.foot-top .foot-logo{height:38px;width:auto;aspect-ratio:253/43;object-fit:contain;flex:none;max-width:100%}
 .foot-links{display:flex;gap:38px;font-size:17px;font-weight:500}
 .foot-links a{color:#fff;transition:color .25s}
-.foot-links a:hover{color:var(--limao)}
+.foot-links a:hover{color:#EAF4FD;text-decoration:underline;text-underline-offset:5px}
 .foot-bottom{margin-top:52px;padding-top:28px;border-top:1px solid rgba(255,255,255,.28);color:var(--texto-sec-escuro);font-size:14px}
 
 @media(max-width:1100px){nav{gap:20px;font-size:15px}}
@@ -89,7 +92,7 @@ footer{background:var(--azul);color:#fff;padding:72px var(--pad) 44px}
   .project{padding-top:120px}
   .sm-grid{grid-template-columns:1fr 1fr;gap:14px}
   .foot-links{flex-wrap:wrap;gap:18px 30px}
-  .foot-top img{height:32px}
+  .foot-top img,.foot-top .foot-logo{height:32px}
 }
 @media(max-width:380px){
   header{padding-left:16px;padding-right:16px;gap:8px}
