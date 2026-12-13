@@ -570,3 +570,18 @@ header.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;pointe
   .hero-photo{display:none}
   .scroll-hint{margin-top:34px}
 }
+
+/* hero responsiva (13/12): composição inteira na mesma escala do frame 01.
+   Antes o fundo/foto escalavam só pela altura e o texto só pela largura; em
+   largura intermediária com tela alta a foto ficava grande e o título passava
+   por cima dela. Agora fundo, foto, shapes, respiros e coluna de texto usam
+   u = min(altura/876, largura/1440): em 1440x876 é idêntico ao Figma e em
+   qualquer outra largura o título quebra nas mesmas linhas, antes da foto. */
+@media(min-width:761px){
+  .hero{background-size:auto min(100%,60.84vw)}
+  .hero-copy{padding-top:calc(min(100cqh/876,100cqw/1440)*219);
+    padding-bottom:calc(min(100cqh/876,100cqw/1440)*37)}
+  .hero-photo{--u:min(calc(100cqh/876),calc(100cqw/1440))}
+  .hero h1{font-size:clamp(30px,4.17vw,60px);max-width:min(747px,51.9vw)}
+}
+@media(min-width:761px){.hero-actions{max-width:min(747px,51.9vw)}}
