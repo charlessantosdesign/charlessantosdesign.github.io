@@ -12,20 +12,24 @@ const I18N = {
     hero_btn:'Ver projetos', hero_exp:'+8 anos de experiência',
     hero_avail:'Disponível para projetos — em todo Brasil',
     hero_scroll:'Role para ver o trabalho ↓',
-    band1:'Identidade visual', band2:'Presença digital',
-    band3:'Comunicação visual digital', band4:'Reposicionamento de marca',
+    band1:'Brand point', band2:'Presence point',
+    band3:'Content point', band4:'Growth point',
+    shape_years:'+8 anos no design', shape_chart:'Marca em evolução',
     diff_eyebrow:'02 / Experiência e serviços',
-    diff_years:'anos de experiência<br>em design',
-    svc1:'Identidade visual', svc2:'Comunicação visual digital', svc3:'Reposicionamento através do design',
+    about_title:'Olá, vou te ajudar a construir uma marca que as pessoas reconhecem.',
+    about_sub:'Da identidade ao conteúdo do dia a dia, organizo a presença visual da sua marca para ela parecer tão boa quanto o trabalho que você entrega.',
+    clients_eyebrow:'03 / Clientes', clients_title:'Clientes atendidos',
+    clients_sub:'Nessa trajetória, já trabalhei com inúmeros clientes, de forma direta e dentro de times e agências de publicidade.',
+    techub_desc:'Automação e soluções de impressão para empresas. Atuo como diretor de arte.',
     svc1_t:'Identidade visual',
     svc1_d:'Logo, sistema visual e diretrizes para a marca existir com consistência em todos os pontos de contato.',
     svc2_t:'Comunicação visual digital',
     svc2_d:'Conteúdo e design para redes sociais que mantêm a marca viva, reconhecível e presente no feed.',
-    svc3_t:'Reposicionamento',
+    svc3_t:'Reposicionamento com design',
     svc3_d:'Redesenho da presença visual de marcas que cresceram e precisam parecer do tamanho que já são.',
-    iv_eyebrow:'03 / Portfólio — Identidade Visual',
+    iv_eyebrow:'04 / Portfólio — Identidade Visual',
     iv_title:'Identidades que saem da tela e vivem no mundo.',
-    sm_eyebrow:'04 / Portfólio — Social Media',
+    sm_eyebrow:'05 / Portfólio — Social Media',
     sm_title:'Conteúdo que mantém a marca viva no feed.',
     cat_iv_agro:'Identidade Visual — Agro', cat_iv_tech:'Identidade Visual — Tecnologia',
     cat_iv_auto:'Identidade Visual — Seguro auto', cat_iv_imob:'Identidade Visual — Imobiliária',
@@ -34,7 +38,7 @@ const I18N = {
     cat_sm_auto:'Social Media — Seguro auto', cat_sm_imob:'Social Media — Imobiliária',
     cat_sm_fit:'Social Media — Fitness', cat_sm:'Social Media',
     badge:'Em andamento',
-    ct_eyebrow:'05 / Contato',
+    ct_eyebrow:'06 / Contato',
     ct_title:'Vamos contar a história da sua marca.',
     ct_intro:'Conte sobre o projeto no formulário. Retorno com os próximos passos e uma conversa sem compromisso.',
     f_name:'Seu nome', f_name_ph:'Como posso te chamar?',
@@ -45,7 +49,7 @@ const I18N = {
     f_note:'Ao enviar, seu aplicativo de e-mail abre com a mensagem pronta para charlessantosdesign@gmail.com. É só revisar e enviar.',
     direct_t:'Prefere falar direto?', direct_email:'E-mail',
     loc:'Fortaleza, Brasil · atendimento remoto',
-    faq_eyebrow:'06 / Dúvidas', faq_title:'Tire suas dúvidas.',
+    faq_eyebrow:'07 / Dúvidas', faq_title:'Tire suas dúvidas.',
     q1:'Quanto tempo leva um projeto de identidade visual?',
     a1:'Depende do escopo, mas um projeto completo costuma levar algumas semanas, com etapas de descoberta, conceito, refinamento e entrega dos arquivos e diretrizes. O prazo exato é fechado na proposta, antes de começar.',
     q2:'O que está incluso na entrega?',
@@ -74,20 +78,24 @@ const I18N = {
     hero_btn:'See projects', hero_exp:'+8 years of experience',
     hero_avail:'Available for projects — across Brazil',
     hero_scroll:'Scroll to see the work ↓',
-    band1:'Visual identity', band2:'Digital presence',
-    band3:'Digital visual communication', band4:'Brand repositioning',
+    band1:'Brand point', band2:'Presence point',
+    band3:'Content point', band4:'Growth point',
+    shape_years:'+8 years in design', shape_chart:'Brand in evolution',
     diff_eyebrow:'02 / Experience and services',
-    diff_years:'years of experience<br>in design',
-    svc1:'Visual identity', svc2:'Digital visual communication', svc3:'Repositioning through design',
+    about_title:'Hi, I\'ll help you build a brand people recognize.',
+    about_sub:'From identity to everyday content, I organize your brand\'s visual presence so it looks as good as the work you deliver.',
+    clients_eyebrow:'03 / Clients', clients_title:'Clients I\'ve worked with',
+    clients_sub:'Along the way, I\'ve worked with many clients, both directly and within teams and advertising agencies.',
+    techub_desc:'Automation and print solutions for businesses. I work as art director.',
     svc1_t:'Visual identity',
     svc1_d:'Logo, visual system and guidelines so the brand shows up consistently at every touchpoint.',
     svc2_t:'Digital visual communication',
     svc2_d:'Content and design for social media that keep the brand alive, recognizable and present in the feed.',
-    svc3_t:'Repositioning',
+    svc3_t:'Repositioning with design',
     svc3_d:'Redesigning the visual presence of brands that have grown and need to look the size they already are.',
-    iv_eyebrow:'03 / Portfolio — Visual Identity',
+    iv_eyebrow:'04 / Portfolio — Visual Identity',
     iv_title:'Identities that leave the screen and live in the world.',
-    sm_eyebrow:'04 / Portfolio — Social Media',
+    sm_eyebrow:'05 / Portfolio — Social Media',
     sm_title:'Content that keeps the brand alive in the feed.',
     cat_iv_agro:'Visual Identity — Agriculture', cat_iv_tech:'Visual Identity — Technology',
     cat_iv_auto:'Visual Identity — Auto insurance', cat_iv_imob:'Visual Identity — Real estate',
@@ -96,7 +104,7 @@ const I18N = {
     cat_sm_auto:'Social Media — Auto insurance', cat_sm_imob:'Social Media — Real estate',
     cat_sm_fit:'Social Media — Fitness', cat_sm:'Social Media',
     badge:'In progress',
-    ct_eyebrow:'05 / Contact',
+    ct_eyebrow:'06 / Contact',
     ct_title:'Let’s tell your brand’s story.',
     ct_intro:'Tell me about the project in the form. I’ll reply with the next steps and a no-commitment conversation.',
     f_name:'Your name', f_name_ph:'What should I call you?',
@@ -107,7 +115,7 @@ const I18N = {
     f_note:'When you submit, your e-mail app opens with the message ready for charlessantosdesign@gmail.com. Just review and send.',
     direct_t:'Prefer to talk directly?', direct_email:'E-mail',
     loc:'Fortaleza, Brazil · remote work',
-    faq_eyebrow:'06 / Questions', faq_title:'Get your questions answered.',
+    faq_eyebrow:'07 / Questions', faq_title:'Get your questions answered.',
     q1:'How long does a visual identity project take?',
     a1:'It depends on the scope, but a complete project usually takes a few weeks, with discovery, concept, refinement and delivery of files and guidelines. The exact timeline is set in the proposal, before we start.',
     q2:'What is included in the delivery?',
@@ -215,4 +223,33 @@ if (contactForm) contactForm.addEventListener('submit', e => {
   window.location.href = 'mailto:charlessantosdesign@gmail.com'
     + '?subject=' + encodeURIComponent(t.mail_subject)
     + '&body=' + encodeURIComponent(body);
+});
+
+/* menu sanduíche mobile */
+const burger = document.querySelector('.burger');
+const mobileMenu = document.getElementById('menu-mobile');
+function closeMenu(){
+  header.classList.remove('menu-open');
+  if (burger) burger.setAttribute('aria-expanded','false');
+}
+if (burger && mobileMenu){
+  burger.addEventListener('click', () => {
+    const open = header.classList.toggle('menu-open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+  document.addEventListener('click', e => {
+    if (header.classList.contains('menu-open') && !header.contains(e.target)) closeMenu();
+  });
+  window.addEventListener('resize', () => { if (window.innerWidth > 980) closeMenu(); });
+}
+
+/* cartões de clientes: toque/clique alterna o estado de hover */
+document.querySelectorAll('.client-card').forEach(card => {
+  card.addEventListener('click', () => {
+    const was = card.classList.contains('show');
+    document.querySelectorAll('.client-card.show').forEach(c => c.classList.remove('show'));
+    if (!was) card.classList.add('show');
+  });
 });
