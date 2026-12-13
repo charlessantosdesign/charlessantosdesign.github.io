@@ -620,3 +620,29 @@ header.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;pointe
   .hero-photo{display:none}
   .scroll-hint{margin-top:44px;padding-top:0}
 }
+
+/* 04/05 box branco (Figma 13/12): retângulo #fff raio 22, margens laterais
+   48px, conteúdo a 96px da borda (padding interno 47px), título a 45px do
+   topo do box, cards 58px abaixo do título, Ver mais 45px abaixo dos cards,
+   47px até a base. Sem vãos exagerados entre as seções. */
+.cases-wrap{padding:28px 0}
+.cases-wrap>section{background:#fff;border-radius:22px;
+  margin:0 clamp(16px,3.33vw,48px) 28px;
+  padding:45px clamp(20px,3.26vw,47px) 47px}
+.cases-wrap>section:last-child{margin-bottom:0}
+.cases-wrap .cases-head{margin-bottom:54px}
+.cases-wrap .see-more{margin-top:45px}
+section.clients{padding-bottom:56px}
+/* páginas de disciplina: mesmo box branco sobre Branco 02 */
+main:has(>.page-hero){background:#F3F3F3;padding-bottom:28px}
+.page-hero{background:#fff;border-radius:22px;
+  margin:150px clamp(16px,3.33vw,48px) 0;
+  padding:45px clamp(20px,3.26vw,47px) 47px}
+@media(max-width:760px){
+  .cases-wrap{padding:20px 0}
+  .cases-wrap>section{margin:0 12px 20px;padding:32px 12px 36px;border-radius:18px}
+  .cases-wrap .cases-head{margin-bottom:36px}
+  .cases-wrap .see-more{margin-top:36px}
+  main:has(>.page-hero){padding-bottom:20px}
+  .page-hero{margin:118px 12px 0;padding:32px 12px 36px;border-radius:18px}
+}
