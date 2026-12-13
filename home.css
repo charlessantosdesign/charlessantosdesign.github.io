@@ -488,3 +488,42 @@ header.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;pointe
   .glass-chart{left:auto;right:0;top:25%}
   .service-block{padding:20px 24px 24px}
 }
+
+/* correções 13/12 — medidas exatas do Figma (frames 01, 03, 07; 1440px, margem 96px)
+   ERRO 01 hero: sem centralizar o bloco de texto acima de 1440 — texto na margem
+   esquerda de 96px, alinhado com o logo; foto 579px com margem direita de 220px */
+.hero{padding-left:var(--pad);padding-right:var(--pad)}
+.hero-photo{right:min(15.28vw,220px)}
+.hero h1{line-height:1.1167}
+/* ERRO 02 clientes: grade do Figma — cartões 241x148, gap 10px; logo normal
+   141x18 (58.5% do cartão), hover 164x21 (68%), descrição 13px/16px com recuo
+   de 13px de cada lado e gap de 10px da logo; tudo escala com o cartão (cqw),
+   mesma proporção em qualquer largura, desktop e mobile */
+.clients-grid{gap:10px}
+.client-card{container-type:inline-size}
+.client-logo{width:58.5cqw;transition:width .4s ease}
+.client-techub:hover .client-logo,.client-techub:focus-visible .client-logo,.client-techub.show .client-logo{width:68cqw}
+.client-desc{width:89.2%;font-size:calc(100cqw/241*13);line-height:calc(100cqw/241*16)}
+.client-techub:hover .client-desc,.client-techub:focus-visible .client-desc,.client-techub.show .client-desc{
+  max-height:calc(100cqw/241*48);margin-top:calc(100cqw/241*10)}
+@media(max-width:760px){
+  .clients-grid{gap:10px}
+  .client-desc{width:89.2%;font-size:calc(100cqw/241*13);line-height:calc(100cqw/241*16)}
+  .client-techub:hover .client-desc,.client-techub:focus-visible .client-desc,.client-techub.show .client-desc{
+    max-height:calc(100cqw/241*48);margin-top:calc(100cqw/241*10)}
+}
+/* ERRO 03 dúvidas: bloco inteiro centrado — título, lista e linha final na
+   largura do Figma (1248px, x96 a x1344), perguntas 26px a partir de x180
+   (número 60px + gap 24px), ícone à direita, resposta 17px/25px até 1000px */
+.faq{max-width:1248px;margin:50px auto 0}
+.faq-q{gap:24px;padding:26px 0;font-size:26px}
+.faq-q .num{width:60px;font-size:18px}
+.faq-q .icon{font-size:32px;width:64px;text-align:right}
+.faq-a p{padding:0 0 28px 84px;line-height:25px;max-width:1084px}
+.faq-foot{max-width:1248px;margin:36px auto 0}
+@media(max-width:760px){
+  .faq-q{gap:14px;padding:22px 0;font-size:20px}
+  .faq-q .num{width:auto;font-size:14px}
+  .faq-q .icon{width:auto;font-size:26px}
+  .faq-a p{padding:0 0 24px}
+}
