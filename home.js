@@ -2,9 +2,9 @@ const I18N = {
   pt: {
     nav_work:'Nosso Trabalho', nav_iv:'Identidade Visual', nav_sm:'Social Media', cta:'Fale comigo',
     see_more:'Ver mais',
-    page_iv_title:'Identidade visual',
+    page_iv_eyebrow:'Portfólio — Identidade Visual', page_iv_title:'Identidade visual',
     page_iv_intro:'Identidades que saem da tela e vivem no mundo. Toque em um projeto para ver o case completo.',
-    page_sm_title:'Social media',
+    page_sm_eyebrow:'Portfólio — Social Media', page_sm_title:'Social media',
     page_sm_intro:'Conteúdo que mantém a marca viva no feed. Toque em um projeto para ver o case completo.',
     hero_pill:'Identidade visual · Social media',
     hero_h1_strong:'Identidade visual e comunicação digital',
@@ -66,9 +66,9 @@ const I18N = {
   en: {
     nav_work:'Our Work', nav_iv:'Visual Identity', nav_sm:'Social Media', cta:'Talk to me',
     see_more:'See more',
-    page_iv_title:'Visual identity',
+    page_iv_eyebrow:'Portfolio — Visual Identity', page_iv_title:'Visual identity',
     page_iv_intro:'Identities that leave the screen and live in the world. Tap a project to see the full case.',
-    page_sm_title:'Social media',
+    page_sm_eyebrow:'Portfolio — Social Media', page_sm_title:'Social media',
     page_sm_intro:'Content that keeps the brand alive in the feed. Tap a project to see the full case.',
     hero_pill:'Visual identity · Social media',
     hero_h1_strong:'Visual identity and digital communication',
