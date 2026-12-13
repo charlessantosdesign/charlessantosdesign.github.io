@@ -82,8 +82,14 @@ header.theme-lime nav a::after{background:var(--marinho)}
 .btn-main:hover .arrow{transform:translateY(-50%) scale(1.06)}
 .hero .avail{margin-top:26px}
 .scroll-hint{margin-top:70px;font-size:14px;color:var(--texto-2)}
-.hero-photo{border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 60px rgba(22,37,66,.22)}
-.hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:499/619}
+/* foto recortada transparente sobre o gradiente, sem caixa:
+   --u = 1px do frame 01 do Figma (foto 579x723 visível), shapes em escala exata */
+.hero-photo{--u:calc(100cqw/579);position:relative;container-type:inline-size;
+  width:100%;max-width:540px;justify-self:end;
+  background:none;border-radius:0;overflow:visible;box-shadow:none}
+.hero-photo img{width:100%;height:auto;aspect-ratio:800/1013;object-fit:contain;
+  background:transparent;border-radius:0;
+  filter:drop-shadow(0 24px 34px rgba(22,37,66,.18))}
 
 /* faixa de serviços — 4 blocos full-bleed alternando azul e preto */
 .services-band{padding:0}
@@ -275,18 +281,24 @@ footer{background:var(--azul);color:#fff;padding:72px var(--pad) 44px}
   .reveal,.service-block.reveal{opacity:1;transform:none}
 }
 
-/* hero: shapes glass sobre a foto */
-.hero-photo{position:relative}
-.hero-photo img{object-position:center top}
-.glass{position:absolute;color:var(--marinho);background:rgba(255,255,255,.30);
+/* hero: shapes glass nas medidas do frame 01 do Figma (1440x876, foto x641 y153 579x723 visível)
+   cartão 243x360 em x1076 y330 -> left 75.13%, top 24.48% da foto, vazando à direita;
+   pílula 258x86 em x534 y723 -> left -18.48%, top 78.84% da foto, vazando à esquerda */
+.glass{position:absolute;z-index:2;color:var(--marinho);
   -webkit-backdrop-filter:blur(14px) saturate(1.25);backdrop-filter:blur(14px) saturate(1.25);
-  border:1px solid rgba(255,255,255,.65);box-shadow:0 18px 40px rgba(22,37,66,.20)}
-.glass-years{left:18px;bottom:20px;border-radius:999px;padding:13px 20px;font-size:15px;font-weight:700;white-space:nowrap;
+  border:1px solid rgba(255,255,255,.7);box-shadow:0 18px 40px rgba(22,37,66,.20)}
+.glass-years{left:-18.48%;top:78.84%;width:calc(var(--u)*258);height:calc(var(--u)*86);
+  display:grid;place-items:center;text-align:center;border-radius:999px;
+  background:rgba(255,255,255,.38);font-size:calc(var(--u)*22);font-weight:700;white-space:nowrap;
   animation:glass-in .8s ease .95s both,floaty 5.5s ease-in-out 1.9s infinite alternate}
-.glass-chart{right:18px;top:34%;width:min(44%,212px);border-radius:24px;padding:16px 16px 12px;
+.glass-chart{left:75.13%;top:24.48%;width:calc(var(--u)*243);aspect-ratio:243/360;
+  display:flex;flex-direction:column;border-radius:calc(var(--u)*36);
+  background:rgba(168,199,246,.42);
+  padding:calc(var(--u)*24) calc(var(--u)*24) calc(var(--u)*32);
   animation:glass-in .8s ease 1.2s both,floaty 6.5s ease-in-out 2.2s infinite alternate}
-.glass-chart-title{display:block;font-size:15px;font-weight:700;letter-spacing:-.01em;margin-bottom:8px}
-.glass-chart svg{width:100%;height:auto;display:block}
+.glass-chart-title{display:block;font-size:calc(var(--u)*20);font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.glass-chart-sub{display:block;margin-top:calc(var(--u)*6);font-size:calc(var(--u)*14);line-height:1.45;color:var(--texto-2)}
+.glass-chart svg{width:100%;height:auto;display:block;margin-top:auto}
 @keyframes glass-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 @keyframes floaty{from{transform:translateY(0)}to{transform:translateY(-9px)}}
 
@@ -326,9 +338,13 @@ footer{background:var(--azul);color:#fff;padding:72px var(--pad) 44px}
   .clients-grid{grid-template-columns:repeat(2,1fr);gap:12px}
   .client-desc{font-size:12px;left:10px;right:10px;bottom:9px}
   .client-techub:hover .client-logo,.client-techub.show .client-logo{transform:translateY(-24px)}
-  .glass-years{left:12px;bottom:14px;padding:11px 16px;font-size:13.5px}
-  .glass-chart{right:12px;top:36%;width:46%;padding:13px 13px 9px;border-radius:20px}
-  .glass-chart-title{font-size:13.5px}
+  /* mobile: mesma proporção, shapes dentro da foto (sem overflow, margens de 24px)
+     e fontes com piso legível */
+  .hero-photo{width:min(100%,400px);justify-self:center;margin-top:8px}
+  .glass-years{left:0;top:auto;bottom:4%;width:54%;height:auto;padding:17px 10px;font-size:15px}
+  .glass-chart{left:auto;right:0;top:25%;width:50%}
+  .glass-chart-title{font-size:max(13.5px,calc(var(--u)*20));white-space:nowrap}
+  .glass-chart-sub{font-size:max(10.5px,calc(var(--u)*14))}
   .about-sub{font-size:17px}
 }
 @media(prefers-reduced-motion:reduce){.glass{animation:none!important}}
