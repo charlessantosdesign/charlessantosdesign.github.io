@@ -585,3 +585,38 @@ header.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;pointe
   .hero h1{font-size:clamp(30px,4.17vw,60px);max-width:min(747px,51.9vw)}
 }
 @media(min-width:761px){.hero-actions{max-width:min(747px,51.9vw)}}
+
+/* hero definitiva (13/12): sem escala que esprema elementos.
+   >=1280px: composição do frame 01 do Figma, com u = min(1px, largura/1440)
+   (em 1280, u=0.889; shapes glass nunca menores que ~89% do Figma, legíveis).
+   A altura acompanha a largura (876*u), então fundo/foto/shapes/texto mantêm
+   a mesma proporção em qualquer tela larga, sem depender da altura da janela.
+   761-1279px: simplifica como no mobile — sem foto e sem shapes glass, só
+   gradiente, título, botões e scroll hint; nada cobre nada, nada espremido.
+   <=760px: mobile limpo já existente, intacto. */
+@media(min-width:1280px){
+  .hero{--u:min(1px,calc(100vw/1440));container-type:normal;
+    height:calc(var(--u)*876);min-height:calc(var(--u)*876);
+    padding:0 var(--pad);
+    background:var(--fundo) var(--hero-bg) right bottom/auto 100% no-repeat}
+  .hero-copy{height:100%;padding-top:calc(var(--u)*219);padding-bottom:calc(var(--u)*37)}
+  .hero h1{font-size:calc(var(--u)*60);max-width:calc(var(--u)*700);
+    margin:calc(var(--u)*39) 0 calc(var(--u)*56)}
+  .hero-actions{max-width:calc(var(--u)*747)}
+  .hero-photo{display:block;--u:min(1px,calc(100vw/1440));
+    right:calc(var(--u)*220);width:calc(var(--u)*579);height:calc(var(--u)*723)}
+}
+@media(min-width:761px) and (max-width:1279px){
+  .hero{container-type:normal;height:auto;min-height:0;
+    padding:168px var(--pad) 72px;
+    background:
+      radial-gradient(720px 520px at 108% -12%,rgba(20,108,252,.50),rgba(20,108,252,0) 70%),
+      radial-gradient(640px 460px at 92% 112%,rgba(200,221,255,.80),rgba(200,221,255,0) 70%),
+      radial-gradient(560px 400px at -6% 108%,rgba(140,181,248,.40),rgba(140,181,248,0) 70%),
+      var(--fundo)}
+  .hero-copy{height:auto;padding:0;max-width:680px}
+  .hero h1{font-size:clamp(40px,5.2vw,54px);max-width:680px;margin:32px 0 40px}
+  .hero-actions{max-width:680px}
+  .hero-photo{display:none}
+  .scroll-hint{margin-top:44px;padding-top:0}
+}
