@@ -12,7 +12,6 @@ body{font-family:'Inter',system-ui,sans-serif;color:var(--texto);background:var(
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 section{padding:110px var(--pad)}
-.eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--azul);margin-bottom:18px}
 h2{font-size:clamp(32px,3.6vw,50px);font-weight:600;letter-spacing:-.02em;line-height:1.12;max-width:760px}
 
 /* header — tema muda conforme a seção sob ele (claro/escuro/limão/azul) */
@@ -117,7 +116,6 @@ header.theme-lime nav a::after{background:var(--marinho)}
 
 /* diferencial — azul-marinho */
 .dark{background:var(--marinho);color:var(--fundo)}
-.dark .eyebrow{color:var(--limao)}
 .diff-top{display:flex;flex-wrap:wrap;gap:50px;align-items:flex-end}
 .big8{font-size:clamp(110px,14vw,190px);font-weight:800;line-height:.95;color:var(--limao);letter-spacing:-.03em}
 .diff-years{font-size:clamp(26px,2.8vw,38px);font-weight:600;line-height:1.25;padding-bottom:26px;color:#fff}
@@ -158,7 +156,6 @@ a.card:hover .cover img{transform:scale(1.05)}
 
 /* contato — fundo sólido verde-limão */
 .contact-section{background:var(--limao)}
-.contact-section .eyebrow{color:var(--marinho)}
 .contact-section h2{color:var(--texto)}
 .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;margin-top:20px}
 .contact-intro{margin:22px 0 44px;font-size:18px;line-height:1.65;color:var(--preto-faixa);max-width:560px}
@@ -187,7 +184,7 @@ textarea{min-height:140px;resize:vertical}
 
 /* dúvidas — marinho sólido, divisórias azuis */
 .faq-section{background:#162542;color:#fff}
-.faq-section .eyebrow{color:var(--limao)}
+.faq-section h2{text-align:center;margin:0 auto}
 .faq{max-width:920px;margin-top:50px}
 .faq-item{border-top:1.5px solid rgba(20,108,252,.75)}
 .faq-item:last-of-type{border-bottom:1.5px solid rgba(20,108,252,.75)}
@@ -313,7 +310,6 @@ footer{background:var(--azul);color:#fff;padding:72px var(--pad) 44px}
 /* clientes atendidos */
 .clients{background:var(--fundo)}
 .clients-head{text-align:center;margin-bottom:52px}
-.clients-head .eyebrow{margin-bottom:14px}
 .clients-head h2{margin:0 auto}
 .clients-sub{margin:20px auto 0;font-size:18px;line-height:1.65;color:var(--texto-2);max-width:680px}
 .clients-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}

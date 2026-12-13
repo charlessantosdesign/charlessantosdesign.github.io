@@ -2,9 +2,9 @@ const I18N = {
   pt: {
     nav_work:'Nosso Trabalho', nav_iv:'Identidade Visual', nav_sm:'Social Media', cta:'Fale comigo',
     see_more:'Ver mais',
-    page_iv_eyebrow:'Portfólio — Identidade Visual', page_iv_title:'Identidade visual',
+    page_iv_title:'Identidade visual',
     page_iv_intro:'Identidades que saem da tela e vivem no mundo. Toque em um projeto para ver o case completo.',
-    page_sm_eyebrow:'Portfólio — Social Media', page_sm_title:'Social media',
+    page_sm_title:'Social media',
     page_sm_intro:'Conteúdo que mantém a marca viva no feed. Toque em um projeto para ver o case completo.',
     hero_pill:'Identidade visual · Social media',
     hero_h1_strong:'Identidade visual e comunicação digital',
@@ -17,10 +17,9 @@ const I18N = {
     band3:'Criação', band3_sub:'identidade e conteúdo em sistema',
     band4:'Entrega', band4_sub:'arquivos, diretrizes e próximos passos',
     shape_years:'+8 anos no design', shape_chart:'Marca em evolução', shape_chart_sub:'Identidade, presença e conteúdo crescendo juntos.',
-    diff_eyebrow:'02 / Experiência e serviços',
     about_title:'Olá, vou te ajudar a construir uma marca que as pessoas reconhecem.',
     about_sub:'Da identidade ao conteúdo do dia a dia, organizo a presença visual da sua marca para ela parecer tão boa quanto o trabalho que você entrega.',
-    clients_eyebrow:'03 / Clientes', clients_title:'Clientes atendidos',
+    clients_title:'Clientes atendidos',
     clients_sub:'Nessa trajetória, já trabalhei com inúmeros clientes, de forma direta e dentro de times e agências de publicidade.',
     techub_desc:'Automação e soluções de impressão para empresas.',
     svc1_t:'Identidade visual',
@@ -29,9 +28,7 @@ const I18N = {
     svc2_d:'Conteúdo e design para redes sociais que mantêm a marca viva, reconhecível e presente no feed.',
     svc3_t:'Reposicionamento com design',
     svc3_d:'Redesenho da presença visual de marcas que cresceram e precisam parecer do tamanho que já são.',
-    iv_eyebrow:'04 / Portfólio — Identidade Visual',
     iv_title:'Identidades que saem da tela e vivem no mundo.',
-    sm_eyebrow:'05 / Portfólio — Social Media',
     sm_title:'Conteúdo que mantém a marca viva no feed.',
     cat_iv_agro:'Identidade Visual — Agro', cat_iv_tech:'Identidade Visual — Tecnologia',
     cat_iv_auto:'Identidade Visual — Seguro auto', cat_iv_imob:'Identidade Visual — Imobiliária',
@@ -40,7 +37,6 @@ const I18N = {
     cat_sm_auto:'Social Media — Seguro auto', cat_sm_imob:'Social Media — Imobiliária',
     cat_sm_fit:'Social Media — Fitness', cat_sm:'Social Media',
     badge:'Em andamento',
-    ct_eyebrow:'06 / Contato',
     ct_title:'Vamos contar a história da sua marca.',
     ct_intro:'Conte sobre o projeto no formulário. Retorno com os próximos passos e uma conversa sem compromisso.',
     f_name:'Seu nome', f_name_ph:'Como posso te chamar?',
@@ -51,7 +47,7 @@ const I18N = {
     f_note:'Ao enviar, seu aplicativo de e-mail abre com a mensagem pronta para charlessantosdesign@gmail.com. É só revisar e enviar.',
     direct_t:'Prefere falar direto?', direct_email:'E-mail',
     loc:'Fortaleza, Brasil · atendimento remoto',
-    faq_eyebrow:'07 / Dúvidas', faq_title:'Tire suas dúvidas.',
+    faq_title:'Tire suas dúvidas.',
     q1:'Quanto tempo leva um projeto de identidade visual?',
     a1:'Depende do escopo, mas um projeto completo costuma levar algumas semanas, com etapas de descoberta, conceito, refinamento e entrega dos arquivos e diretrizes. O prazo exato é fechado na proposta, antes de começar.',
     q2:'O que está incluso na entrega?',
@@ -70,9 +66,9 @@ const I18N = {
   en: {
     nav_work:'Our Work', nav_iv:'Visual Identity', nav_sm:'Social Media', cta:'Talk to me',
     see_more:'See more',
-    page_iv_eyebrow:'Portfolio — Visual Identity', page_iv_title:'Visual identity',
+    page_iv_title:'Visual identity',
     page_iv_intro:'Identities that leave the screen and live in the world. Tap a project to see the full case.',
-    page_sm_eyebrow:'Portfolio — Social Media', page_sm_title:'Social media',
+    page_sm_title:'Social media',
     page_sm_intro:'Content that keeps the brand alive in the feed. Tap a project to see the full case.',
     hero_pill:'Visual identity · Social media',
     hero_h1_strong:'Visual identity and digital communication',
@@ -85,10 +81,9 @@ const I18N = {
     band3:'Creation', band3_sub:'identity and content as a system',
     band4:'Delivery', band4_sub:'files, guidelines and next steps',
     shape_years:'+8 years in design', shape_chart:'Brand in evolution', shape_chart_sub:'Identity, presence and content growing together.',
-    diff_eyebrow:'02 / Experience and services',
     about_title:'Hi, I\'ll help you build a brand people recognize.',
     about_sub:'From identity to everyday content, I organize your brand\'s visual presence so it looks as good as the work you deliver.',
-    clients_eyebrow:'03 / Clients', clients_title:'Clients I\'ve worked with',
+    clients_title:'Clients I\'ve worked with',
     clients_sub:'Along the way, I\'ve worked with many clients, both directly and within teams and advertising agencies.',
     techub_desc:'Automation and print solutions for businesses.',
     svc1_t:'Visual identity',
@@ -97,9 +92,7 @@ const I18N = {
     svc2_d:'Content and design for social media that keep the brand alive, recognizable and present in the feed.',
     svc3_t:'Repositioning with design',
     svc3_d:'Redesigning the visual presence of brands that have grown and need to look the size they already are.',
-    iv_eyebrow:'04 / Portfolio — Visual Identity',
     iv_title:'Identities that leave the screen and live in the world.',
-    sm_eyebrow:'05 / Portfolio — Social Media',
     sm_title:'Content that keeps the brand alive in the feed.',
     cat_iv_agro:'Visual Identity — Agriculture', cat_iv_tech:'Visual Identity — Technology',
     cat_iv_auto:'Visual Identity — Auto insurance', cat_iv_imob:'Visual Identity — Real estate',
@@ -108,7 +101,6 @@ const I18N = {
     cat_sm_auto:'Social Media — Auto insurance', cat_sm_imob:'Social Media — Real estate',
     cat_sm_fit:'Social Media — Fitness', cat_sm:'Social Media',
     badge:'In progress',
-    ct_eyebrow:'06 / Contact',
     ct_title:'Let’s tell your brand’s story.',
     ct_intro:'Tell me about the project in the form. I’ll reply with the next steps and a no-commitment conversation.',
     f_name:'Your name', f_name_ph:'What should I call you?',
@@ -119,7 +111,7 @@ const I18N = {
     f_note:'When you submit, your e-mail app opens with the message ready for charlessantosdesign@gmail.com. Just review and send.',
     direct_t:'Prefer to talk directly?', direct_email:'E-mail',
     loc:'Fortaleza, Brazil · remote work',
-    faq_eyebrow:'07 / Questions', faq_title:'Get your questions answered.',
+    faq_title:'Get your questions answered.',
     q1:'How long does a visual identity project take?',
     a1:'It depends on the scope, but a complete project usually takes a few weeks, with discovery, concept, refinement and delivery of files and guidelines. The exact timeline is set in the proposal, before we start.',
     q2:'What is included in the delivery?',
@@ -198,14 +190,14 @@ document.querySelectorAll('.faq-item').forEach(item => {
   btn.addEventListener('click', () => {
     const open = item.classList.contains('open');
     document.querySelectorAll('.faq-item.open').forEach(o => {
-      o.classList.remove('open');
-      o.querySelector('.faq-a').style.maxHeight = '0px';
-      o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    o.classList.remove('open');
+    o.querySelector('.faq-a').style.maxHeight = '0px';
+    o.querySelector('.faq-q').setAttribute('aria-expanded','false');
     });
     if (!open){
-      item.classList.add('open');
-      panel.style.maxHeight = panel.scrollHeight + 'px';
-      btn.setAttribute('aria-expanded','true');
+    item.classList.add('open');
+    panel.style.maxHeight = panel.scrollHeight + 'px';
+    btn.setAttribute('aria-expanded','true');
     }
   });
 });
