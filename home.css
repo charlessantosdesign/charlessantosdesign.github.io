@@ -561,3 +561,12 @@ header.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;pointe
     mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent),linear-gradient(to bottom,transparent,#000 9%);
     mask-composite:intersect}
 }
+
+/* hero mobile limpa (13/12, pedido de Charles): sem foto e sem shapes glass,
+   só gradiente, pílula, título, botões e scroll hint; padding-top folgado para
+   o header fixo não sobrepor a pílula; faixa encostada na base, sem vão */
+@media(max-width:760px){
+  .hero{padding:128px 24px 56px}
+  .hero-photo{display:none}
+  .scroll-hint{margin-top:34px}
+}
