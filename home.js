@@ -1,10 +1,10 @@
 const I18N = {
   pt: {
-    nav_diff:'Diferencial', nav_cases:'Cases', nav_iv:'Identidade visual', nav_sm:'Presença digital', nav_about:'Sobre', cta:'Pedir orçamento',
+    nav_work:'Nosso Trabalho', nav_iv:'Identidade Visual', nav_sm:'Social Media', cta:'Fale comigo',
     see_more:'Ver mais',
     page_iv_eyebrow:'Portfólio — Identidade Visual', page_iv_title:'Identidade visual',
     page_iv_intro:'Identidades que saem da tela e vivem no mundo. Toque em um projeto para ver o case completo.',
-    page_sm_eyebrow:'Portfólio — Presença digital', page_sm_title:'Social media',
+    page_sm_eyebrow:'Portfólio — Social Media', page_sm_title:'Social media',
     page_sm_intro:'Conteúdo que mantém a marca viva no feed. Toque em um projeto para ver o case completo.',
     hero_pill:'Identidade visual · Social media',
     hero_h1_strong:'Identidade visual e comunicação digital',
@@ -41,7 +41,7 @@ const I18N = {
     f_email:'Seu e-mail', f_email_ph:'voce@empresa.com.br',
     f_type:'Tipo de projeto', f_type_ph:'Identidade visual, social media ou reposicionamento?',
     f_about:'Sobre o projeto', f_about_ph:'Conte um pouco da marca, do momento e do que você precisa.',
-    f_submit:'Enviar mensagem →',
+    f_submit:'Enviar mensagem',
     f_note:'Ao enviar, seu aplicativo de e-mail abre com a mensagem pronta para charlessantosdesign@gmail.com. É só revisar e enviar.',
     direct_t:'Prefere falar direto?', direct_email:'E-mail',
     loc:'Fortaleza, Brasil · atendimento remoto',
@@ -62,11 +62,11 @@ const I18N = {
     mail_type:'Tipo de projeto', mail_about:'Sobre o projeto'
   },
   en: {
-    nav_diff:'Why me', nav_cases:'Cases', nav_iv:'Visual identity', nav_sm:'Digital presence', nav_about:'About', cta:'Request a quote',
+    nav_work:'Our Work', nav_iv:'Visual Identity', nav_sm:'Social Media', cta:'Talk to me',
     see_more:'See more',
     page_iv_eyebrow:'Portfolio — Visual Identity', page_iv_title:'Visual identity',
     page_iv_intro:'Identities that leave the screen and live in the world. Tap a project to see the full case.',
-    page_sm_eyebrow:'Portfolio — Digital presence', page_sm_title:'Social media',
+    page_sm_eyebrow:'Portfolio — Social Media', page_sm_title:'Social media',
     page_sm_intro:'Content that keeps the brand alive in the feed. Tap a project to see the full case.',
     hero_pill:'Visual identity · Social media',
     hero_h1_strong:'Visual identity and digital communication',
@@ -103,7 +103,7 @@ const I18N = {
     f_email:'Your e-mail', f_email_ph:'you@company.com',
     f_type:'Project type', f_type_ph:'Visual identity, social media or repositioning?',
     f_about:'About the project', f_about_ph:'Tell me a bit about the brand, where it stands and what you need.',
-    f_submit:'Send message →',
+    f_submit:'Send message',
     f_note:'When you submit, your e-mail app opens with the message ready for charlessantosdesign@gmail.com. Just review and send.',
     direct_t:'Prefer to talk directly?', direct_email:'E-mail',
     loc:'Fortaleza, Brazil · remote work',
@@ -150,6 +150,26 @@ const header = document.querySelector('header');
 const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
 window.addEventListener('scroll', onScroll, {passive:true});
 onScroll();
+
+/* header theme follows the section under it (light/dark/lime/blue) */
+const themed = [...document.querySelectorAll('[data-theme]')];
+function headerTheme(){
+  const probe = 42;
+  let current = 'light';
+  for (const el of themed){
+    const r = el.getBoundingClientRect();
+    if (r.top <= probe && r.bottom > probe){ current = el.dataset.theme; break; }
+  }
+  header.classList.toggle('theme-dark', current === 'dark');
+  header.classList.toggle('theme-lime', current === 'lime');
+  header.classList.toggle('theme-blue', current === 'blue');
+}
+let themeTick = false;
+window.addEventListener('scroll', () => {
+  if (!themeTick){ themeTick = true; requestAnimationFrame(() => { headerTheme(); themeTick = false; }); }
+}, {passive:true});
+window.addEventListener('resize', headerTheme);
+headerTheme();
 
 /* reveal on scroll */
 const io = new IntersectionObserver(entries => {
