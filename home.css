@@ -56,21 +56,36 @@ header.theme-lime .logo-light{display:none}
 header.theme-lime .logo-lime{display:block}
 header.theme-lime nav a::after{background:var(--marinho)}
 
-/* hero — fundo claro com brilho azul suave nos cantos */
-.hero{background:
-  radial-gradient(620px 420px at 0% 0%,rgba(140,181,248,.42),rgba(140,181,248,0) 70%),
-  radial-gradient(700px 460px at 100% 8%,rgba(200,221,255,.65),rgba(200,221,255,0) 70%),
-  radial-gradient(560px 380px at 88% 100%,rgba(234,244,253,.95),rgba(234,244,253,0) 70%),
+/* hero — frame 01 do Figma (1440x876): gradiente azul à direita, margens de 96px
+   dos dois lados (composição centrada acima de 1440), foto centro-direita com
+   margem direita de 220px e base exatamente no fim da seção, encostada na faixa
+   de processo de criação — sem vão nem faixa clara revelando o recorte */
+.hero{position:relative;background:
+  radial-gradient(780px 580px at 108% -12%,rgba(20,108,252,.60),rgba(20,108,252,0) 70%),
+  radial-gradient(720px 540px at 92% 104%,rgba(200,221,255,.80),rgba(200,221,255,0) 70%),
+  radial-gradient(640px 440px at -4% 104%,rgba(140,181,248,.42),rgba(140,181,248,0) 70%),
+  radial-gradient(560px 380px at 0% 0%,rgba(234,244,253,.95),rgba(234,244,253,0) 70%),
   var(--fundo);
-  padding-top:190px;padding-bottom:90px;display:grid;
-  grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;min-height:100vh}
+  padding-top:min(219px,15.2vw);padding-bottom:min(37px,2.6vw);
+  padding-left:max(var(--pad),calc(50vw - 624px));
+  padding-right:max(var(--pad),calc(50vw - 624px));
+  display:grid;grid-template-columns:minmax(0,1fr);
+  min-height:max(min(100vh,876px),calc(min(579px,40.21vw)*1.2663 + 130px))}
+.hero-copy{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;min-width:0}
 .pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 22px;font-size:14px;font-weight:500;max-width:100%}
-.pill-white{background:#fff;color:var(--marinho);box-shadow:0 6px 20px rgba(22,37,66,.08)}
+.pill-white{background:#fff;color:#8C8C8C;box-shadow:0 6px 20px rgba(22,37,66,.08)}
+.hero .pill-white{padding:12px 28px}
 .pill-outline{border:1.5px solid var(--azul-suave);color:var(--marinho);font-weight:600;background:rgba(255,255,255,.45)}
-.hero h1{font-size:clamp(38px,4.4vw,62px);line-height:1.14;letter-spacing:-.015em;margin:34px 0 40px;max-width:680px}
+.hero h1{font-size:clamp(34px,4.17vw,60px);line-height:1.15;letter-spacing:-.015em;margin:39px 0 56px;max-width:min(747px,54vw)}
 .hero h1 strong{font-weight:700;color:var(--azul);display:block}
 .hero h1 span{font-weight:400;color:var(--texto);display:block}
-.hero-actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.hero-actions{display:flex;flex-wrap:wrap;gap:23px;align-items:center}
+/* botão Tire suas dúvidas do Figma: 194x46, fundo azul-palido, texto azul 18px/600 */
+.btn-faq{width:194px;height:46px;flex:none;background:#EAF4FD;color:var(--azul);
+  font-weight:600;font-size:18px;line-height:1;border-radius:999px;white-space:nowrap;
+  display:inline-flex;align-items:center;justify-content:center;
+  transition:transform .25s ease,background .25s ease}
+.btn-faq:hover{transform:translateY(-2px);background:#D8EBFD}
 /* botão Ver projetos fiel ao Figma: 181x46, raio 32, texto 18px/600 #EAF4FD a 22px, círculo 34.3 #EAF4FD */
 .btn-main{position:relative;width:181px;height:46px;flex:none;background:#146CFC;color:#EAF4FD;
   font-weight:600;font-size:18px;line-height:1;border-radius:32px;padding:0 0 0 22px;white-space:nowrap;
@@ -81,20 +96,24 @@ header.theme-lime nav a::after{background:var(--marinho)}
   display:grid;place-items:center;font-size:17px;font-weight:700;line-height:1;transition:transform .25s ease}
 .btn-main:hover .arrow{transform:translateY(-50%) scale(1.06)}
 .hero .avail{margin-top:26px}
-.scroll-hint{margin-top:70px;font-size:14px;color:var(--texto-2)}
-/* foto recortada transparente sobre o gradiente, sem caixa:
-   --u = 1px do frame 01 do Figma (foto 579x723 visível), shapes em escala exata */
-.hero-photo{--u:calc(100cqw/579);position:relative;container-type:inline-size;
-  width:100%;max-width:540px;justify-self:end;
+.scroll-hint{margin-top:auto;padding-top:48px;font-size:14px;color:var(--texto-2)}
+/* foto recortada transparente sobre o gradiente, sem caixa e sem sombra abaixo
+   da base (a sombra revelaria o corte): absoluta, bottom:0 = topo da faixa.
+   Largura 579px/40.21vw e margem direita 220px/15.28vw como no Figma, então o
+   cartão glass (que vaza 99px além da foto) mantém 121px de respiro à direita.
+   --u = 1px do frame 01, shapes em escala exata */
+.hero-photo{--u:calc(100cqw/579);position:absolute;z-index:1;bottom:0;
+  right:max(15.28vw,calc(50vw - 500px));width:min(579px,40.21vw);
+  container-type:inline-size;
   background:none;border-radius:0;overflow:visible;box-shadow:none}
 .hero-photo img{width:100%;height:auto;aspect-ratio:800/1013;object-fit:contain;
-  background:transparent;border-radius:0;
-  filter:drop-shadow(0 24px 34px rgba(22,37,66,.18))}
+  background:transparent;border-radius:0}
 
-/* faixa processo de criação — 4 blocos full-bleed alternando azul e branco (Figma 54:771) */
-.services-band{padding:0}
+/* faixa processo de criação — 4 blocos full-bleed alternando azul e branco (Figma 54:771),
+   encostada no hero: margin-top 0, conteúdo com respiro lateral de 36px */
+.services-band{padding:0;margin-top:0}
 .services-list{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
-.service-block{min-height:240px;padding:30px 32px 36px;display:flex;flex-direction:column;color:#F3F3F3;
+.service-block{min-height:240px;padding:30px 36px 36px;display:flex;flex-direction:column;color:#F3F3F3;
   transition:filter .35s ease}
 .service-block:nth-child(odd){background:var(--azul);color:#F3F3F3}
 .service-block:nth-child(even){background:var(--fundo);color:var(--preto-faixa)}
@@ -114,7 +133,7 @@ header.theme-lime nav a::after{background:var(--marinho)}
 .service-block:nth-child(even) .sb-dash{background:var(--azul)}
 .service-block:hover .sb-dash{width:64px}
 /* entrada escalonada visível */
-.service-block.reveal{transform:translateY(46px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1),filter .35s ease;transition-delay:var(--d,0s),var(--d,0s),0s}
+.service-block.reveal{transform:none;transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1),filter .35s ease;transition-delay:var(--d,0s),var(--d,0s),0s}
 .service-block.reveal.in{transform:none}
 
 /* diferencial — azul-marinho */
@@ -291,11 +310,11 @@ footer{background:var(--azul);color:#fff;padding:72px var(--pad) 44px}
 .glass{position:absolute;z-index:2;color:var(--marinho);
   -webkit-backdrop-filter:blur(14px) saturate(1.25);backdrop-filter:blur(14px) saturate(1.25);
   border:1px solid rgba(255,255,255,.7);box-shadow:0 18px 40px rgba(22,37,66,.20)}
-.glass-years{left:-18.48%;top:78.84%;width:calc(var(--u)*258);height:calc(var(--u)*86);
+.glass-years{left:-18.48%;bottom:calc(var(--u)*67);width:calc(var(--u)*258);height:calc(var(--u)*86);
   display:grid;place-items:center;text-align:center;border-radius:999px;
   background:rgba(255,255,255,.38);font-size:calc(var(--u)*22);font-weight:700;white-space:nowrap;
   animation:glass-in .8s ease .95s both,floaty 5.5s ease-in-out 1.9s infinite alternate}
-.glass-chart{left:75.13%;top:24.48%;width:calc(var(--u)*243);aspect-ratio:243/360;
+.glass-chart{left:75.13%;top:calc(var(--u)*177);width:calc(var(--u)*243);aspect-ratio:243/360;
   display:flex;flex-direction:column;border-radius:calc(var(--u)*36);
   background:rgba(168,199,246,.42);
   padding:calc(var(--u)*24) calc(var(--u)*24) calc(var(--u)*32);
@@ -437,4 +456,22 @@ header.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;pointe
   .client-desc{width:calc(100% - 20px);font-size:12px;line-height:15px}
   .client-techub:hover .client-desc,.client-techub:focus-visible .client-desc,.client-techub.show .client-desc{
     max-height:60px;margin-top:6px}
+}
+
+/* hero mobile — frame Mobile 01 Topo (390px, margens de 24px dos dois lados):
+   texto, botões empilhados, "Role para ver o trabalho" e foto centrada com a
+   base encostada na faixa (padding-bottom 0), shapes dentro da foto com o
+   mesmo respiro de 24px até a borda da tela — nada encostado na borda */
+@media(max-width:760px){
+  .hero{display:flex;flex-direction:column;min-height:auto;
+    padding:104px 24px 0}
+  .hero h1{font-size:clamp(34px,10vw,44px);margin:24px 0 28px;max-width:100%}
+  .hero .pill-white{padding:11px 22px}
+  .hero-actions{flex-direction:column;align-items:flex-start;gap:18px}
+  .scroll-hint{margin-top:26px;padding-top:0}
+  .hero-photo{position:relative;right:auto;bottom:auto;z-index:1;
+    width:min(calc(100vw - 48px),430px);margin:36px auto 0}
+  .glass-years{left:0;bottom:4%}
+  .glass-chart{left:auto;right:0;top:25%}
+  .service-block{padding:20px 22px 24px}
 }
