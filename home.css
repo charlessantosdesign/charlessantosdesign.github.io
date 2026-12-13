@@ -377,3 +377,30 @@ header.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;pointe
   .sb-sub{font-size:13px;margin-top:7px}
   .service-block{min-height:186px}
 }
+
+/* cards do Sobre (seção 02) — grade rigorosa: mesma altura, mesma estrutura interna.
+   Linhas fixas: ícone 44px + título mín. 2 linhas (22px/1.3 = 57.2px) + texto.
+   O texto de apoio começa sempre a 32+44+18+57.2+18 = 169.2px do topo do card. */
+.diff-cols{align-items:stretch;gap:24px}
+.diff-cols>.svc-card{display:grid;grid-template-rows:44px minmax(57.2px,auto) 1fr;row-gap:18px;
+  height:100%;padding:32px 28px;min-width:0;text-align:left}
+.svc-icon{width:44px;height:44px;border-radius:12px;margin:0;align-self:start;justify-self:start}
+.svc-icon svg{width:32px;height:32px;display:block}
+.diff-cols h3{font-size:22px;line-height:1.3;letter-spacing:-.01em;margin:0;min-height:57.2px;align-self:start}
+.diff-cols p{font-size:16px;line-height:1.6;margin:0;align-self:start}
+@media(max-width:760px){
+  .diff-cols{gap:16px}
+  .diff-cols>.svc-card{padding:28px 24px}
+}
+
+/* cartão Techub (hover) — padrão lido do Figma (frame 03, cartão verde 241x148):
+   descrição Inter Regular 13px, lineHeight 16px, cor #272727, recuo lateral 13px,
+   gap logo→descrição 10px (logo sobe 14px e a descrição fica a 36px da base,
+   reproduzindo o respiro inferior de 38px do Figma na proporção do site). */
+.client-desc{left:13px;right:13px;bottom:36px;font-size:13px;line-height:16px;
+  font-weight:400;letter-spacing:0;color:#272727}
+.client-techub:hover .client-logo,.client-techub:focus-visible .client-logo,.client-techub.show .client-logo{transform:translateY(-14px)}
+@media(max-width:760px){
+  .client-desc{left:10px;right:10px;bottom:10px;font-size:12px;line-height:15px}
+  .client-techub:hover .client-logo,.client-techub:focus-visible .client-logo,.client-techub.show .client-logo{transform:translateY(-20px)}
+}
