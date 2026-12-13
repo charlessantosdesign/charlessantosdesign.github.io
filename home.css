@@ -418,14 +418,23 @@ header.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;pointe
   .diff-cols>.svc-card{padding:28px 24px}
 }
 
-/* cartão Techub (hover) — padrão lido do Figma (frame 03, cartão verde 241x148):
-   descrição Inter Regular 13px, lineHeight 16px, cor #272727, recuo lateral 13px,
-   gap logo→descrição 10px (logo sobe 14px e a descrição fica a 36px da base,
-   reproduzindo o respiro inferior de 38px do Figma na proporção do site). */
-.client-desc{left:13px;right:13px;bottom:36px;font-size:13px;line-height:16px;
-  font-weight:400;letter-spacing:0;color:#272727}
-.client-techub:hover .client-logo,.client-techub:focus-visible .client-logo,.client-techub.show .client-logo{transform:translateY(-14px)}
+/* cartão Techub (hover/foco/toque): logo e descrição formam um bloco único,
+   centrado verticalmente no cartão em qualquer largura (o cartão escala, por
+   isso nada de posição fixa a partir da base). Descrição Inter Regular
+   13px/16px (entrelinha de Charles), cor #272727, recuo lateral 13px,
+   gap logo→descrição de 7px; recolhida, a logo fica centrada sozinha e, ao
+   abrir, o conjunto se recentra — a logo sobe só metade da altura que a
+   descrição ocupa. Vale igual para PT e EN, com 1, 2 ou 3 linhas. */
+.client-techub{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.client-desc{position:static;width:calc(100% - 26px);max-height:0;margin-top:0;overflow:hidden;
+  font-size:13px;line-height:16px;font-weight:400;letter-spacing:0;color:#272727;
+  transform:translateY(6px);
+  transition:opacity .35s ease,transform .35s ease,max-height .4s ease,margin-top .4s ease}
+.client-techub:hover .client-logo,.client-techub:focus-visible .client-logo,.client-techub.show .client-logo{transform:none}
+.client-techub:hover .client-desc,.client-techub:focus-visible .client-desc,.client-techub.show .client-desc{
+  max-height:48px;margin-top:7px;opacity:1;transform:none}
 @media(max-width:760px){
-  .client-desc{left:10px;right:10px;bottom:10px;font-size:12px;line-height:15px}
-  .client-techub:hover .client-logo,.client-techub:focus-visible .client-logo,.client-techub.show .client-logo{transform:translateY(-20px)}
+  .client-desc{width:calc(100% - 20px);font-size:12px;line-height:15px}
+  .client-techub:hover .client-desc,.client-techub:focus-visible .client-desc,.client-techub.show .client-desc{
+    max-height:60px;margin-top:6px}
 }
