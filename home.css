@@ -369,3 +369,11 @@ header.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;pointe
   header{padding-left:16px;padding-right:16px}
   .mobile-menu{left:12px;right:12px}
 }
+
+/* faixa: processo de criação — título + sub pequeno */
+.sb-title{min-height:0}
+.sb-sub{display:block;margin-top:10px;font-size:15px;font-weight:400;line-height:1.45;color:rgba(255,255,255,.82);max-width:26ch}
+@media(max-width:760px){
+  .sb-sub{font-size:13px;margin-top:7px}
+  .service-block{min-height:186px}
+}
