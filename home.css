@@ -110,11 +110,16 @@ header.theme-lime nav a::after{background:var(--marinho)}
   background:transparent;border-radius:0}
 
 /* faixa processo de criação — 4 blocos full-bleed alternando azul e branco (Figma 54:771),
-   encostada no hero: margin-top 0, conteúdo com respiro lateral de 36px */
+   encostada no hero: margin-top 0. Fundo de borda a borda, mas o conteúdo respeita a
+   margem lateral da página (--pad, 96px em 1440): número/título/sub/traço do 1º bloco
+   alinham com o restante do site e a seta do último fecha na margem direita.
+   Respiro interno entre blocos mantido em 36px de cada lado (medida do Figma) */
 .services-band{padding:0;margin-top:0}
 .services-list{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
 .service-block{min-height:240px;padding:30px 36px 36px;display:flex;flex-direction:column;color:#F3F3F3;
   transition:filter .35s ease}
+.service-block:first-child{padding-left:var(--pad)}
+.service-block:last-child{padding-right:var(--pad)}
 .service-block:nth-child(odd){background:var(--azul);color:#F3F3F3}
 .service-block:nth-child(even){background:var(--fundo);color:var(--preto-faixa)}
 .service-block:hover{filter:brightness(1.06)}
@@ -122,6 +127,8 @@ header.theme-lime nav a::after{background:var(--marinho)}
 .sb-num{font-size:15px;font-weight:700;letter-spacing:.08em}
 .sb-arrow{font-size:26px;line-height:1;transition:transform .35s ease}
 .service-block:hover .sb-arrow{transform:translate(5px,-5px)}
+/* seta do último bloco não passa da margem direita nem no hover */
+.service-block:last-child:hover .sb-arrow{transform:translateY(-5px)}
 .sb-title{margin-top:auto;min-height:2.4em;display:flex;align-items:flex-end;font-size:clamp(22px,2vw,30px);font-weight:600;line-height:1.2;letter-spacing:-.01em;
   text-align:left;transition:transform .35s ease}
 .service-block:hover .sb-title{transform:translateX(5px)}
@@ -244,6 +251,11 @@ footer{background:var(--azul);color:#fff;padding:72px var(--pad) 44px}
 @media(max-width:1150px){
   .services-list{grid-template-columns:repeat(2,1fr)}
   .service-block{min-height:210px}
+  /* 2 colunas: coluna esquerda alinha na margem da página, direita fecha nela;
+     respiro interno de 36px de cada lado do centro */
+  .service-block:nth-child(odd){padding-left:var(--pad)}
+  .service-block:nth-child(even){padding-right:var(--pad)}
+  .service-block:nth-child(even):hover .sb-arrow{transform:translateY(-5px)}
   /* grid de 2: xadrez azul/branco — 01 e 04 azuis, 02 e 03 brancos */
   .service-block:nth-child(1),.service-block:nth-child(4){background:var(--azul);color:#F3F3F3}
   .service-block:nth-child(2),.service-block:nth-child(3){background:var(--fundo);color:var(--preto-faixa)}
@@ -277,7 +289,8 @@ footer{background:var(--azul);color:#fff;padding:72px var(--pad) 44px}
   .hero .pill{text-align:center}
   .services-band{padding:0}
   .services-list{grid-template-columns:repeat(2,1fr)}
-  .service-block{min-height:168px;padding:20px 20px 24px}
+  /* mobile: margem de 24px dos dois lados em todos os blocos (Figma 67:549) */
+  .service-block{min-height:168px;padding:20px 24px 24px}
   .sb-title{font-size:19px}
   .sb-arrow{font-size:22px}
   .grid{grid-template-columns:1fr}
@@ -473,5 +486,5 @@ header.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;pointe
     width:min(calc(100vw - 48px),430px);margin:36px auto 0}
   .glass-years{left:0;bottom:4%}
   .glass-chart{left:auto;right:0;top:25%}
-  .service-block{padding:20px 22px 24px}
+  .service-block{padding:20px 24px 24px}
 }
