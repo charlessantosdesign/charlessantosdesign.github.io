@@ -163,3 +163,5 @@ body.dark header{background:#0E0E0E;border-bottom-color:#333}
 .cursor-dot.on{opacity:1}
 .cursor-dot.grow{width:56px;height:56px}
 @media(hover:none),(pointer:coarse){.cursor-dot{display:none}}
+
+@media(hover:hover) and (pointer:fine){html,body,body *{cursor:none!important}}
