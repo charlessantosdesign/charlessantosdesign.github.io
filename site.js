@@ -1,6 +1,8 @@
 const langs=['PT','EN','ES'];let li=0;
 const dict={EN:{start:'Start a project',cases:'View cases'},ES:{start:'Empezar proyecto',cases:'Ver casos'},PT:{start:'Começar projeto',cases:'Ver cases'}};
-document.querySelectorAll('.lang').forEach(b=>b.onclick=()=>{li=(li+1)%3;const L=langs[li];b.title=L;document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(dict[L][k])e.textContent=dict[L][k]});});
+document.querySelectorAll('.lang').forEach(b=>b.onclick=e=>{e.stopPropagation();b.parentElement.querySelector('.langmenu').classList.toggle('open')});
+document.querySelectorAll('.langmenu button').forEach(b=>b.onclick=()=>{const L=b.dataset.lang;document.querySelectorAll('.langmenu button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.lang').forEach(x=>x.title=L);document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(dict[L][k])e.textContent=dict[L][k]});b.closest('.langmenu').classList.remove('open')});
+document.addEventListener('click',()=>document.querySelectorAll('.langmenu').forEach(m=>m.classList.remove('open')));
 document.querySelectorAll('.theme').forEach(b=>b.onclick=()=>document.body.classList.toggle('dark'));
 const menu=document.getElementById('menu');
 document.querySelectorAll('.burger').forEach(b=>b.onclick=()=>menu.classList.toggle('open'));
