@@ -14,11 +14,11 @@
     const shader = new ShaderMount(mount, meshGradientFragmentShader, {
       u_colors: colors,
       u_colorsCount: colors.length,
-      u_distortion: 0.85,
-      u_swirl: 0.55,
+      u_distortion: 1.0,
+      u_swirl: 0.7,
       u_grainMixer: 0.12,
       u_grainOverlay: 0.05,
-    }, undefined, reduced ? 0 : 0.16);
+    }, undefined, reduced ? 0 : 0.45);
     mount.dataset.paperShader = 'mesh-gradient';
     new IntersectionObserver(([e]) => {
       mount.style.visibility = e.isIntersecting ? 'visible' : 'hidden';
