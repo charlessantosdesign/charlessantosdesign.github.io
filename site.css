@@ -762,3 +762,38 @@ body.dark .testi-grid figure:hover{box-shadow:0 18px 40px rgba(0,0,0,.45)}
 .work-ic svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:900px){.recent .case{padding:20px}}
 .recent .case .tag{width:fit-content}
+
+/* Correcoes reverificacao 2026-12-19 16:43 */
+/* pills/placeholders/campos sempre Inter, sem serif fallback */
+button,input,select,textarea,.pill,.needpills button,.weekpills button,.filter,.tag,.sobre-pill,.hero-label,.hero-proof li{font-family:Inter,system-ui,sans-serif}
+::placeholder{font-family:Inter,system-ui,sans-serif;opacity:1}
+/* FAQ: linha inferior do ultimo item igual as demais (full width) */
+.faq-right>div{border-bottom:1px solid #DDD!important}
+body.dark .faq-right>div{border-bottom-color:#2A2A2A!important}
+.faq-right>div:last-child{border-bottom:1px solid #DDD!important}
+body.dark .faq-right>div:last-child{border-bottom-color:#2A2A2A!important}
+@media(max-width:900px){
+ /* Rodape mobile: vetor inteiro legivel, centralizado, sem cortar c/s, sem overflow.
+    Desktop mantem encostar/cortar. Footer padding mobile 20px: vetor 100% da caixa. */
+ .foot-giant{width:100%!important;margin:40px 0 0!important;transform:none!important}
+ .foot-giant img{width:100%;height:auto;display:block}
+}
+@media(max-width:480px){
+ /* Capa 360: eyebrow 1 linha */
+ .hero-label{white-space:nowrap;font-size:10.5px;letter-spacing:1.6px;padding:8px 12px}
+ /* Card Fale com Charles: subtitulo 1 linha sem quebrar feio */
+ .hero-card{gap:12px;padding:12px 14px 12px 12px}
+ .hero-card img{width:52px;height:52px;flex:0 0 52px}
+ .hero-card strong{font-size:16px;white-space:nowrap}
+ .hero-card span{font-size:12.5px;white-space:nowrap}
+ .hero-card a{width:40px;height:40px;flex:0 0 40px}
+ .hero-card>div{min-width:0}
+}
+/* FAQ: container sem raio que recortava a linha inferior do item 05 */
+.faq>.faq-right{border-radius:0!important;overflow:visible!important;background:transparent!important;border:0!important;margin:0!important;box-shadow:none!important}
+@media(max-width:480px){
+ .hero-card{gap:10px;padding:12px}
+ .hero-card img{width:48px;height:48px;flex:0 0 48px}
+ .hero-card span{font-size:11.5px}
+ .hero-card a{width:36px;height:36px;flex:0 0 36px}
+}

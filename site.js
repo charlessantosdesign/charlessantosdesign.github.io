@@ -37,7 +37,7 @@ const I18N={
 "Resposta em 1 dia útil":["Reply within 1 business day","Respuesta en 1 día hábil"],"Você sabe onde o projeto está.":["You know where the project stands.","Sabes dónde está el proyecto."],
 "Revisões com propósito":["Revisions with purpose","Revisiones con propósito"],"Ajuste com motivo, não por achismo.":["Adjustments with a reason, not guesswork.","Ajuste con motivo, no por corazonada."],
 "Arquivos sob seu controle":["Files under your control","Archivos bajo tu control"],"Arquivos, guidelines e kit prontos.":["Files, guidelines and kit ready.","Archivos, guías y kit listos."],
-"Fortaleza, remoto. 4 fases, cerca de 5 semanas.":["Fortaleza, remote. 4 phases, about 5 weeks.","Fortaleza, remoto. 4 fases, cerca de 5 semanas."],
+
 "● DÚVIDAS":["● QUESTIONS","● DUDAS"],"Tire suas dúvidas.":["Get your questions answered.","Resuelve tus dudas."],"Ainda tem alguma pergunta?":["Still have a question?","¿Aún tienes alguna pregunta?"],
 "FALE COMIGO":["TALK TO ME","HABLA CONMIGO"],"Quanto tempo leva um projeto de identidade visual?":["How long does a visual identity project take?","¿Cuánto tarda un proyecto de identidad visual?"],
 "Algumas semanas: descoberta, conceito, refinamento e entrega.":["A few weeks: discovery, concept, refinement and delivery.","Algunas semanas: descubrimiento, concepto, refinamiento y entrega."],
@@ -261,7 +261,7 @@ function applyLang(L){
   }
   document.querySelectorAll('.langmenu button,.menu-langs button').forEach(x=>x.classList.toggle('on',x.dataset.lang===L));
   document.querySelectorAll('.lang').forEach(x=>x.title=L);
-  document.querySelectorAll('#menu a[href="sobre.html"]').forEach(a=>{if(L==='ES')a.textContent='Sobre mí'});
+  document.querySelectorAll('#menu a[href="sobre.html"]').forEach(a=>{a.textContent=L==='ES'?'Sobre mí':L==='EN'?'About':'Sobre'});
   updateThemeUI();
 }
 document.querySelectorAll('.lang').forEach(b=>b.onclick=e=>{e.stopPropagation();b.parentElement.querySelector('.langmenu').classList.toggle('open')});
@@ -379,13 +379,14 @@ document.querySelectorAll('.svc-item').forEach(function(b){
   var m=b.parentElement.querySelector('.langmenu'); b.setAttribute('aria-expanded',m&&m.classList.contains('open')?'true':'false')})});
  document.addEventListener('keydown',function(e){
   if(e.key!=='Escape')return;
+  var langOpen=document.querySelectorAll('.langmenu.open');
+  if(langOpen.length){langOpen.forEach(function(m){m.classList.remove('open')});
+   document.querySelectorAll('.lang').forEach(function(b){b.setAttribute('aria-expanded','false')}); return;}
   if(menuEl&&menuEl.classList.contains('open')){menuEl.classList.remove('open');syncMenu();
    var bg=document.querySelector('.burger2'); if(bg)bg.focus(); return;}
   var opened=document.querySelectorAll('.faq-right>div.open');
   if(opened.length){opened.forEach(function(i){i.classList.remove('open');
    var btn=i.querySelector('button'); if(btn)btn.setAttribute('aria-expanded','false')}); return;}
-  document.querySelectorAll('.langmenu.open').forEach(function(m){m.classList.remove('open')});
-  document.querySelectorAll('.lang').forEach(function(b){b.setAttribute('aria-expanded','false')});
  });
  syncMenu();
 })();
