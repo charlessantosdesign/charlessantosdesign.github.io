@@ -46,3 +46,22 @@ let imp=0;setInterval(()=>{const sl=document.querySelectorAll(".impact-slide"),d
 
 // Pills selecionaveis Fale com a gente
 document.querySelectorAll('#needpills button').forEach(function(p){p.setAttribute('aria-pressed',p.classList.contains('on')?'true':'false');p.addEventListener('click',function(){document.querySelectorAll('#needpills button').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false')});p.classList.add('on');p.setAttribute('aria-pressed','true')})});
+
+// Cases hover: outra imagem do mesmo projeto enquanto o mouse fica no card
+(function(){
+  var alt={'autosafe-iv':'autosafe-sm-grade','autosafe-sm-grade':'autosafe-iv','agroyex-iv':'agroyex-sm-grade','agroyex-sm-grade':'agroyex-iv','inovation-iv':'inovation-sm-grade','inovation-sm-grade':'inovation-iv','mirage-fachada':'mirage-caminhao','mirage-caminhao':'mirage-fachada'};
+  document.querySelectorAll('.case').forEach(function(card){
+    var img=card.querySelector('img'); if(!img||img.closest('.case-media'))return;
+    var m=(img.getAttribute('src')||'').match(/assets\/opt\/([a-z-]+)-(\d+)\.svg/); if(!m||!alt[m[1]])return;
+    var wrap=document.createElement('span'); wrap.className='case-media';
+    img.parentNode.insertBefore(wrap,img); wrap.appendChild(img);
+    var second=document.createElement('img'); second.className='case-alt'; second.alt=''; second.setAttribute('aria-hidden','true');
+    second.loading='lazy'; second.decoding='async';
+    second.src='assets/opt/'+alt[m[1]]+'-1024.svg';
+    second.srcset='assets/opt/'+alt[m[1]]+'-640.svg 640w, assets/opt/'+alt[m[1]]+'-1024.svg 1024w, assets/opt/'+alt[m[1]]+'-1600.svg 1600w';
+    second.sizes=img.sizes||'(max-width:800px) 92vw, 50vw';
+    wrap.appendChild(second);
+    card.addEventListener('mouseenter',function(){second.loading='eager';});
+    card.addEventListener('focus',function(){second.loading='eager';});
+  });
+})();
