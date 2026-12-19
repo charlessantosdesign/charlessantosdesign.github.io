@@ -475,3 +475,10 @@ footer .cols a:hover{transform:translateX(4px)}
 /* Rodape vetor centralizado, s visivel */
 .foot-giant{width:calc(100% + 192px + 1vw);margin:64px calc(-96px - .5vw) -1.2vw;transform:translateY(10%)}
 @media(max-width:900px){.foot-giant{width:calc(100% + 48px + 2vw);margin:40px calc(-24px - 1vw) -1.5vw;transform:translateY(10%)}}
+
+/* Manifesto: escurece palavra a palavra no scroll */
+.manifesto{font-size:clamp(42px,5.2vw,76px);line-height:1.12;letter-spacing:-.03em;max-width:1180px}
+.manifesto span{opacity:.16;transition:opacity .55s ease}
+.manifesto span.on{opacity:1}
+@media(max-width:800px){.manifesto{font-size:38px}}
+@media(prefers-reduced-motion:reduce){.manifesto span{opacity:1;transition:none}}
