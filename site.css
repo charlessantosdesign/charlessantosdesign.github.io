@@ -379,8 +379,8 @@ body.dark .formcard select{background-image:url("data:image/svg+xml,%3Csvg xmlns
 @keyframes bigRise{from{transform:translateY(110%)}to{transform:translateY(0)}}
 
 /* Rodape vetor passando baixo e lados como print */
-.foot-giant{width:calc(100% + 192px + 8vw);margin:64px calc(-96px - 4vw) -1.6vw;transform:translateY(12%)}
-@media(max-width:900px){.foot-giant{width:calc(100% + 48px + 10vw);margin:40px calc(-24px - 5vw) -2vw;transform:translateY(12%)}}
+.foot-giant{width:calc(100% + 192px + 3vw);margin:64px calc(-96px - 1.5vw) -1.6vw;transform:translateY(12%)}
+@media(max-width:900px){.foot-giant{width:calc(100% + 48px + 4vw);margin:40px calc(-24px - 2vw) -2vw;transform:translateY(12%)}}
 
 /* Cases hover: pulso sutil, zoom leve e troca de imagem do mesmo projeto */
 .case{transition:transform .45s ease,box-shadow .45s ease;will-change:transform}
