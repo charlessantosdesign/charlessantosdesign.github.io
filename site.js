@@ -1,12 +1,12 @@
 // Traducao PT/EN/ES de verdade: todos os textos visiveis, persiste na navegacao
-const I18N={
+const I18N={"Rebranding para outsourcing de TI, mais moderna, elegante e simples.":["Rebranding for IT outsourcing, more modern, elegant and simple.","Rebranding para outsourcing de TI, más moderna, elegante y simple."],"Assistir ao vídeo":["Watch the video","Ver el video"],"Rebranding moderno, elegante e simples.":["Modern, elegant and simple rebranding.","Rebranding moderno, elegante y simple."],
 "Começar projeto":["Start a project","Empezar proyecto"],"COMEÇAR PROJETO":["START A PROJECT","EMPEZAR PROYECTO"],
 "Início":["Home","Inicio"],"Sobre":["About","Sobre"],"mim":["me","mí"],"Cases":["Cases","Casos"],"Metodologia":["Methodology","Metodología"],"Fale com a gente":["Talk to us","Hablemos"],
 "Modo escuro":["Dark mode","Modo oscuro"],"Modo claro":["Light mode","Modo claro"],"Idioma":["Language","Idioma"],"Fechar menu":["Close menu","Cerrar menú"],"Menu":["Menu","Menú"],
 "● IDENTIDADE VISUAL · SOCIAL MEDIA":["● VISUAL IDENTITY · SOCIAL MEDIA","● IDENTIDAD VISUAL · REDES SOCIALES"],
 "Identidade visual e":["Visual identity and","Identidad visual y"],"Identidade visual e social":["Visual identity and social","Identidad visual y"],"media para marcas que":["media for brands that need","redes sociales para marcas"],"precisam ser lembradas.":["to be remembered.","que necesitan ser recordadas."],"social media para":["social media for","redes sociales para"],"marcas que precisam":["brands that need","marcas que necesitan"],"ser lembradas.":["to be remembered.","ser recordadas."],
 "Estratégia e design com intenção.":["Strategy and design with intention.","Estrategia y diseño con intención."],
-"+8 anos":["+8 years","+8 años"],"de experiência":["of experience","de experiencia"],"16 projetos":["16 projects","16 proyectos"],"de identidade e social":["in identity and social","de identidad y social"],
+"+8 anos":["+8 years","+8 años"],"de experiência":["of experience","de experiencia"],"12 projetos":["12 projects","12 proyectos"],"de identidade e social":["in identity and social","de identidad y social"],
 "5 semanas":["5 weeks","5 semanas"],"de processo claro":["of clear process","de proceso claro"],"Agenda aberta":["Open schedule","Agenda abierta"],"para novos projetos":["for new projects","para nuevos proyectos"],
 "Fale com o Charles":["Talk to Charles","Habla con Charles"],"Designer gráfico · Diretor de arte":["Graphic designer · Art director","Diseñador gráfico · Director de arte"],
 "O que eu faço":["What I do","Lo que hago"],"Identidade Visual":["Visual Identity","Identidad Visual"],"Identidade que vira sistema.":["Identity that becomes a system.","Identidad que se vuelve sistema."],
