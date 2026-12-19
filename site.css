@@ -758,8 +758,8 @@ body.dark .testi-grid figure:hover{box-shadow:0 18px 40px rgba(0,0,0,.45)}
 .recent .case h3{margin:12px 4px 0}
 .recent .case-ctx{margin:10px 4px 4px}
 .work-top{display:flex;align-items:center;justify-content:space-between}
-.work-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:var(--blue);color:#fff}
-.work-ic svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.work-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:#C4F84B;color:#162542}
+.work-ic svg{width:32px;height:32px;fill:currentColor;stroke:none}.work-ic .ic-dot{fill:#C4F84B}
 @media(max-width:900px){.recent .case{padding:20px}}
 .recent .case .tag{width:fit-content}
 
