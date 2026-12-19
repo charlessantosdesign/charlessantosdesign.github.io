@@ -350,3 +350,8 @@ body.dark .blight,body.dark .bblack,body.dark .faq-ask,body.dark .faq-right>div,
 body.dark .formcard{background:#161616;border-color:#2A2A2A}
 body.dark .formcard input,body.dark .formcard select,body.dark .formcard textarea{background:#1C1C1C;border-color:#333333;color:#FFFFFF}
 body.dark .tag{background:#242424;color:#F3F3F3;border-color:#333333}
+
+/* Rodape como Figma: nome gigante cortado na base */
+footer{overflow:hidden;padding-bottom:0}
+.foot-giant{font-size:clamp(72px,13.5vw,196px);font-weight:800;letter-spacing:-.045em;line-height:.78;color:#FFFFFF;white-space:nowrap;margin:72px 0 0;transform:translateY(22%)}
+@media(max-width:900px){.foot-giant{font-size:15vw;margin-top:48px}}

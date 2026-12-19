@@ -43,3 +43,6 @@ let imp=0;setInterval(()=>{const sl=document.querySelectorAll(".impact-slide"),d
   document.addEventListener('mouseover',function(e){if(e.target.closest(sel))dot.classList.add('grow');});
   document.addEventListener('mouseout',function(e){if(e.target.closest(sel))dot.classList.remove('grow');});
 })();
+
+// Pills selecionaveis Fale com a gente
+document.querySelectorAll('#needpills button').forEach(function(p){p.setAttribute('aria-pressed',p.classList.contains('on')?'true':'false');p.addEventListener('click',function(){document.querySelectorAll('#needpills button').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false')});p.classList.add('on');p.setAttribute('aria-pressed','true')})});
