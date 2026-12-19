@@ -220,3 +220,5 @@ body.dark .crow{border-color:#2c2c2c}body.dark .needpills button{border-color:#f
 .hero h1{background:linear-gradient(92deg,#146CFC 0%,#6FB1FF 45%,#FFFFFF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .hero-label{color:#0B2A6B}
 .hero-sub{color:#162542}
+/* remove rebarba branca emenda capa */
+.hero{border:0;outline:0;background-clip:border-box;box-shadow:inset 0 0 0 1px rgba(11,42,107,.35);background-image:linear-gradient(180deg,#000000 0%,#0E0E0E 16%,#0B2A6B 36%,#146CFC 56%,#6FB1FF 80%,#C9DFFF 100%)}
