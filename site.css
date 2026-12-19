@@ -317,3 +317,15 @@ footer .label{color:#5A5A5A;font-size:15px;font-weight:700;letter-spacing:0;marg
 footer .mail{font-size:40px;font-weight:800;letter-spacing:-.5px}
 footer .cols a:not(.mail){color:#F3F3F3;font-size:20px;margin:0 0 18px;line-height:1.2}
 @media(max-width:900px){footer{padding:48px 24px;min-height:0}footer .cols{grid-template-columns:1fr;gap:40px}footer .cols>div:nth-child(2),footer .cols>div:nth-child(3){margin-top:0}footer .mail{font-size:clamp(18px,5.4vw,28px)}}
+
+/* Topo fixo claro/escuro + idioma menor (2026-12-19) */
+header{height:76px;box-sizing:border-box;padding-top:0;padding-bottom:0}
+header .logo{width:178px;height:30px;flex:0 0 178px}
+header .logo img{width:178px;height:30px;object-fit:contain;object-position:left center}
+header .cta{height:40px;box-sizing:border-box;display:inline-flex;align-items:center;flex:none}
+header .ball{width:40px;height:40px;flex:0 0 40px;padding:0}
+header .ball svg{width:19px;height:19px;flex:none}
+header .burger2{width:40px;height:40px;flex:0 0 40px;align-items:center;justify-content:center;padding:0}
+.langmenu{top:52px;min-width:196px;padding:6px;border-radius:16px}
+.langmenu button{padding:11px 14px;font-size:15px;border-radius:11px}
+@media(max-width:900px){header{height:68px}header .logo{width:148px;flex-basis:148px}header .logo img{width:148px}}
