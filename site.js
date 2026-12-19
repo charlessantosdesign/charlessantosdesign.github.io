@@ -27,3 +27,5 @@ document.getElementById('svcDesc').textContent=b.dataset.desc;
 document.getElementById('svcTags').innerHTML=b.dataset.tags.split(',').map(t=>`<span class="tag">${t}</span>`).join('');}
 svcItems.forEach((b,i)=>{b.onmouseenter=()=>setSvc(i);b.onclick=()=>setSvc(i)});
 if(svcItems.length)setSvc(0);
+
+let imp=0;setInterval(()=>{const sl=document.querySelectorAll(".impact-slide"),dt=document.querySelectorAll(".dots i");if(!sl.length)return;sl[imp].classList.remove("on");dt[imp].classList.remove("on");imp=(imp+1)%sl.length;sl[imp].classList.add("on");dt[imp].classList.add("on")},3500);
