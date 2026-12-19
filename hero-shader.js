@@ -9,16 +9,25 @@
       import('./vendor/paper-shaders/shaders/mesh-gradient.js'),
       import('./vendor/paper-shaders/get-shader-color-from-string.js'),
     ]);
-    const colors = ['#000000', '#0E0E0E', '#162542', '#146CFC', '#6FB1FF'].map(getShaderColorFromString);
+    const colors = ['#5289ff', '#040231', '#173c69'].map(getShaderColorFromString);
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const shader = new ShaderMount(mount, meshGradientFragmentShader, {
       u_colors: colors,
       u_colorsCount: colors.length,
-      u_distortion: 1.0,
-      u_swirl: 0.7,
+      u_distortion: 0.3,
+      u_swirl: 0,
       u_grainMixer: 0.12,
-      u_grainOverlay: 0.05,
-    }, undefined, reduced ? 0 : 0.45);
+      u_grainOverlay: 0.16,
+      u_fit: 0,
+      u_scale: 0.99,
+      u_rotation: 0,
+      u_offsetX: 0,
+      u_offsetY: 0,
+      u_originX: 0.5,
+      u_originY: 0.5,
+      u_worldWidth: 0,
+      u_worldHeight: 0,
+    }, undefined, reduced ? 0 : 1.39);
     mount.dataset.paperShader = 'mesh-gradient';
     new IntersectionObserver(([e]) => {
       mount.style.visibility = e.isIntersecting ? 'visible' : 'hidden';
