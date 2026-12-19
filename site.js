@@ -72,7 +72,7 @@ const I18N={
 "Vamos":["Let's","Vamos a"],"conversar.":["talk.","conversar."],"Conte sobre sua marca. Respondo em 1 dia útil.":["Tell me about your brand. I reply within 1 business day.","Cuéntame sobre tu marca. Respondo en 1 día hábil."],
 "Contato":["Contact","Contacto"],"E-mail":["Email","Correo"],"Fortaleza":["Fortaleza","Fortaleza"],
 "Conte sobre o seu projeto":["Tell me about your project","Cuéntame sobre tu proyecto"],"Seu nome":["Your name","Tu nombre"],"Empresa ou marca":["Company or brand","Empresa o marca"],
-"WhatsApp ou telefone":["WhatsApp or phone","WhatsApp o teléfono"],"Segmento":["Segment","Segmento"],"Quanto você pode investir no momento?":["How much can you invest right now?","¿Cuánto puedes invertir en este momento?"],
+"Segmento":["Segment","Segmento"],"Quanto você pode investir no momento?":["How much can you invest right now?","¿Cuánto puedes invertir en este momento?"],
 "Até R$ 2,5 mil":["Up to R$ 2.5k","Hasta R$ 2,5 mil"],"R$ 2,5 mil a R$ 5 mil":["R$ 2.5k to R$ 5k","R$ 2,5 mil a R$ 5 mil"],"R$ 5 mil a R$ 10 mil":["R$ 5k to R$ 10k","R$ 5 mil a R$ 10 mil"],
 "R$ 10 mil a R$ 20 mil":["R$ 10k to R$ 20k","R$ 10 mil a R$ 20 mil"],"Acima de R$ 20 mil":["Above R$ 20k","Más de R$ 20 mil"],"Ainda não sei":["I don't know yet","Aún no lo sé"],
 "O que você precisa?":["What do you need?","¿Qué necesitas?"],"Os dois":["Both","Los dos"],"Outro":["Other","Otro"],"Mensagem":["Message","Mensaje"],"Enviar mensagem →":["Send message →","Enviar mensaje →"],
@@ -152,6 +152,55 @@ const I18N={
 "Direto com quem decide: estratégia antes do desenho.":["Direct with decision-makers: strategy before design.","Directo con quien decide: estrategia antes del diseño."],
 "Dado técnico virou conteúdo direto.":["Technical data became direct content.","El dato técnico se volvió contenido directo."],
 "Tecnologia precisa, mas fria e genérica.":["Precise technology, but cold and generic.","Tecnología precisa, pero fría y genérica."],
+"Quem já trabalhou":["Who has worked","Quién ya trabajó"],"comigo":["with me","conmigo"],
+"“A marca ficou clara e fácil de aplicar. O processo foi direto do começo ao fim.”":["“The brand became clear and easy to apply. The process was direct from start to finish.”","“La marca quedó clara y fácil de aplicar. El proceso fue directo de principio a fin.”"],
+"Clínica Vitta · Identidade Visual":["Clínica Vitta · Visual Identity","Clínica Vitta · Identidad Visual"],
+"“O conteúdo ganhou padrão e presença. Hoje a marca é reconhecida no feed.”":["“The content gained consistency and presence. Today the brand is recognized in the feed.”","“El contenido ganó patrón y presencia. Hoy la marca se reconoce en el feed.”"],
+"Studio RA Fit · Social Media":["Studio RA Fit · Social Media","Studio RA Fit · Social Media"],
+"“Estratégia antes do desenho fez diferença. Entrega organizada, sem ruído.”":["“Strategy before design made the difference. Organized delivery, no noise.”","“La estrategia antes del diseño marcó la diferencia. Entrega organizada, sin ruido.”"],
+"Café Prado · Reposicionamento":["Café Prado · Repositioning","Café Prado · Reposicionamiento"],
+"HeyMove":["HeyMove","HeyMove"],"Identidade Visual · Saúde":["Visual Identity · Health","Identidad Visual · Salud"],
+"Saúde · Identidade Visual":["Health · Visual Identity","Salud · Identidad Visual"],
+"Clínica próxima, sem cara de clínica fria.":["A close clinic, without the cold clinic look.","Una clínica cercana, sin aspecto de clínica fría."],
+"Clínica de fisioterapia, osteopatia e pilates em Fortaleza.":["Physiotherapy, osteopathy and pilates clinic in Fortaleza.","Clínica de fisioterapia, osteopatía y pilates en Fortaleza."],
+"Nasceu para sair de uma rede e voar solo.":["It was born to leave a network and fly solo.","Nació para salir de una red y volar sola."],
+"Curvas de pilates, cores acolhedoras.":["Pilates curves, welcoming colors.","Curvas de pilates, colores acogedores."],
+"Marca humanizada, pronta para aplicar.":["A humanized brand, ready to apply.","Marca humanizada, lista para aplicar."],
+"Telefone (opcional)":["Phone (optional)","Teléfono (opcional)"],
+"Ao enviar, seu e-mail abre pronto para":["When you send, your email opens ready for","Al enviar, tu correo se abre listo para"],
+". Prefere direto? Escreva para esse e-mail.":[". Prefer direct? Write to that email.",". ¿Prefieres directo? Escribe a ese correo."],
+"Essa página":["This page","Esta página"],"não existe.":["does not exist.","no existe."],
+"O link pode ter mudado. Veja os cases ou fale comigo pelo e-mail.":["The link may have changed. See the cases or email me.","El enlace puede haber cambiado. Mira los cases o escríbeme por correo."],
+"VER CASES":["SEE CASES","VER CASES"],"ENVIAR E-MAIL":["SEND EMAIL","ENVIAR CORREO"],
+"Estratégia e posicionamento de marca":["Brand strategy and positioning","Estrategia y posicionamiento de marca"],
+"Identidade visual aplicada em caminhão Mirage":["Visual identity applied on a Mirage truck","Identidad visual aplicada en un camión Mirage"],
+"Grade de posts de social media AutoSafe":["AutoSafe social media post grid","Cuadrícula de publicaciones de AutoSafe"],
+"Identidade visual Inovation Tech aplicada":["Inovation Tech visual identity applied","Identidad visual de Inovation Tech aplicada"],
+"Guidelines e kit de marca":["Brand guidelines and kit","Guía y kit de marca"],
+
+"El Deer Coffee":["El Deer Coffee","El Deer Coffee"],"Identidade Visual · Café":["Visual Identity · Coffee","Identidad Visual · Café"],"Café · Identidade Visual":["Coffee · Visual Identity","Café · Identidad Visual"],
+"Café com presença e memória.":["Coffee with presence and memory.","Café con presencia y memoria."],
+"Identidade visual para café, com símbolo e aplicações.":["Visual identity for coffee, with symbol and applications.","Identidad visual para café, con símbolo y aplicaciones."],
+"Café precisava de marca com presença.":["The coffee needed a brand with presence.","El café necesitaba una marca con presencia."],
+"Símbolo do cervo, tons fechados e café.":["Deer symbol, deep tones and coffee.","Símbolo del ciervo, tonos cerrados y café."],
+"Marca reconhecível em cada aplicação.":["A recognizable brand in every application.","Marca reconocible en cada aplicación."],
+"Cliente: El Deer Coffee | Projeto de Identidade Visual | Design: Charles Santos":["Client: El Deer Coffee | Visual Identity Project | Design: Charles Santos","Cliente: El Deer Coffee | Proyecto de Identidad Visual | Diseño: Charles Santos"],
+"Favre":["Favre","Favre"],"Identidade Visual · Genética":["Visual Identity · Genetics","Identidad Visual · Genética"],"Genética · Identidade Visual":["Genetics · Visual Identity","Genética · Identidad Visual"],
+"Nome curto, direto e imponente.":["A short, direct and imposing name.","Nombre corto, directo e imponente."],
+"Laboratório de genética francês, plataforma digital de testes.":["French genetics laboratory, digital testing platform.","Laboratorio de genética francés, plataforma digital de pruebas."],
+"Genética precisava de nome e marca.":["Genetics needed a name and a brand.","La genética necesitaba nombre y marca."],
+"Naming curto, direto e imponente: Favre.":["Short, direct and imposing naming: Favre.","Naming corto, directo e imponente: Favre."],
+"Identidade pronta para o digital.":["An identity ready for digital.","Identidad lista para lo digital."],
+"Cliente: Favre | Projeto de Identidade Visual | 2022 | Design & Direção: Charles Santos":["Client: Favre | Visual Identity Project | 2022 | Design & Direction: Charles Santos","Cliente: Favre | Proyecto de Identidad Visual | 2022 | Diseño y Dirección: Charles Santos"],
+"Tecnoset":["Tecnoset","Tecnoset"],"Identidade Visual · Tecnologia":["Visual Identity · Technology","Identidad Visual · Tecnología"],"Tecnologia · Identidade Visual":["Technology · Visual Identity","Tecnología · Identidad Visual"],
+"Do CMYK das impressoras ao digital.":["From printer CMYK to digital.","Del CMYK de las impresoras a lo digital."],
+"Outsourcing de impressão e serviços de TI em todo o Brasil.":["Print outsourcing and IT services across Brazil.","Outsourcing de impresión y servicios de TI en todo Brasil."],
+"30 anos de mercado, portfólio maior que impressão.":["30 years in the market, a portfolio bigger than print.","30 años de mercado, portafolio mayor que la impresión."],
+"Sair do CMYK e abraçar o digital.":["Leave CMYK behind and embrace digital.","Salir del CMYK y abrazar lo digital."],
+"Marca potencializadora de sucesso.":["A brand that enables success.","Marca potenciadora de éxito."],
+"Cliente: Tecnoset | Projeto de Identidade Visual | 2022 | Design & Motion: Charles Santos":["Client: Tecnoset | Visual Identity Project | 2022 | Design & Motion: Charles Santos","Cliente: Tecnoset | Proyecto de Identidad Visual | 2022 | Diseño y Motion: Charles Santos"],
+"Projeto completo no Behance ↗":["Full project on Behance ↗","Proyecto completo en Behance ↗"],
+"Começar um projeto →":["Start a project →","Empezar un proyecto →"],
 "Esta página mudou para":["This page moved to","Esta página cambió a"]
 };
 const MANIFESTO={PT:null,EN:["A","beautiful","brand","is","not","enough.","It","must","say","who","you","are","and","why","choose","you,","at","every","touchpoint,","always."],ES:["Una","marca","bonita","no","basta.","Debe","decir","quién","eres","y","por","qué","elegirte,","en","cada","punto","de","contacto,","siempre."]};
@@ -239,7 +288,7 @@ document.querySelectorAll('.faq button').forEach(b=>b.onclick=()=>b.parentElemen
 // services interactive Nambra pattern
 const svcItems=[...document.querySelectorAll('.svc-item')];
 function setSvc(i){const b=svcItems[i];if(!b)return;svcItems.forEach(x=>x.classList.toggle('on',x===b));
-const img=document.getElementById('svcImg');img.removeAttribute('srcset');img.removeAttribute('sizes');img.style.opacity=0;setTimeout(()=>{img.src=b.dataset.img;img.onload=()=>img.style.opacity=1;setTimeout(()=>img.style.opacity=1,300)},150);
+const img=document.getElementById('svcImg');img.removeAttribute('srcset');img.removeAttribute('sizes');img.style.opacity=0;setTimeout(()=>{img.src=b.dataset.img;if(b.dataset.alt)img.alt=b.dataset.alt;img.onload=()=>img.style.opacity=1;setTimeout(()=>img.style.opacity=1,300)},150);
 }
 svcItems.forEach((b,i)=>{b.onmouseenter=()=>setSvc(i);b.onclick=()=>setSvc(i)});
 if(svcItems.length)setSvc(0);
@@ -270,6 +319,8 @@ document.querySelectorAll('#needpills button').forEach(function(p){p.setAttribut
     'agroyex-social-media.html':'https://www.figma.com/api/mcp/asset/71781a0b-0941-47be-b71c-4fcebc5b4c3a',
     'inovation-tech-identidade-visual.html':'https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/906e7a257879673.6ae8e156d43b6.png',
     'autosafe-social-media.html':'https://www.figma.com/api/mcp/asset/25a9e1b3-0190-4afb-b9bd-b7eeac9051e8',
+    'heymove-identidade-visual.html':'assets/opt/heymove-2-1024.svg',
+    'el-deer-identidade-visual.html':'assets/opt/eldeer-2-1024.svg',
     'mirage-identidade-visual.html':'https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/0bade8154867451.638fadba80613.jpg',
     'agroyex-identidade-visual.html':'https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/19c2f9255278109.6a9b7c6671120.png',
     'inovation-tech-social-media.html':'https://www.figma.com/api/mcp/asset/2b16ca81-ef8c-4e66-8d97-2e258e55f88a'
@@ -310,4 +361,31 @@ document.querySelectorAll('.svc-item').forEach(function(b){
     entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
   },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
   els.forEach(function(el,i){el.classList.add('reveal');el.style.transitionDelay=(i%3)*70+'ms';io.observe(el);});
+})();
+
+// Acessibilidade: Esc fecha menu/acordeoes/lang, aria-expanded sincronizado
+(function(){
+ var menuEl=document.getElementById('menu');
+ function syncMenu(){var open=menuEl&&menuEl.classList.contains('open');
+  document.querySelectorAll('.burger2').forEach(function(b){b.setAttribute('aria-expanded',open?'true':'false')});}
+ document.querySelectorAll('.burger').forEach(function(b){b.addEventListener('click',syncMenu)});
+ document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',syncMenu)});
+ document.querySelectorAll('.faq-right>div').forEach(function(item){
+  var btn=item.querySelector('button'); if(!btn)return;
+  btn.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false');
+  btn.addEventListener('click',function(){btn.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false')});
+ });
+ document.querySelectorAll('.lang').forEach(function(b){b.addEventListener('click',function(){
+  var m=b.parentElement.querySelector('.langmenu'); b.setAttribute('aria-expanded',m&&m.classList.contains('open')?'true':'false')})});
+ document.addEventListener('keydown',function(e){
+  if(e.key!=='Escape')return;
+  if(menuEl&&menuEl.classList.contains('open')){menuEl.classList.remove('open');syncMenu();
+   var bg=document.querySelector('.burger2'); if(bg)bg.focus(); return;}
+  var opened=document.querySelectorAll('.faq-right>div.open');
+  if(opened.length){opened.forEach(function(i){i.classList.remove('open');
+   var btn=i.querySelector('button'); if(btn)btn.setAttribute('aria-expanded','false')}); return;}
+  document.querySelectorAll('.langmenu.open').forEach(function(m){m.classList.remove('open')});
+  document.querySelectorAll('.lang').forEach(function(b){b.setAttribute('aria-expanded','false')});
+ });
+ syncMenu();
 })();
