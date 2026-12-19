@@ -20,9 +20,9 @@
   <h1>Mirage</h1>
   <p class="subtitle">Visual Identity</p>
 
-  <div class="video-topo"><video id="mirage-video" class="project-hero" controls preload="none" poster="https://mir-s3-cdn-cf.behance.net/project_modules/fs_webp/8a40cc154867451.63925a697b2cf.jpg" playsinline aria-label="Vídeo Mirage"></video><button class="video-play-btn" type="button" aria-label="Assistir ao vídeo Mirage">▶ Assistir ao vídeo</button></div>
+  <div class="video-topo"><video id="mirage-video" class="project-hero" autoplay muted loop playsinline aria-label="Vídeo Mirage"></video></div>
 <script>
-document.querySelector('.video-play-btn').addEventListener('click',function(){var b=this;b.disabled=true;b.textContent='Carregando…';var sc=document.createElement('script');sc.src='assets/mirage-video-data.js';sc.onload=function(){var v=document.getElementById('mirage-video');v.src=window.MIRAGE_VIDEO;b.remove();v.play();};document.body.appendChild(sc);});
+var sc=document.createElement('script');sc.src='assets/mirage-video-data.js';sc.onload=function(){var v=document.getElementById('mirage-video');v.src=window.MIRAGE_VIDEO;v.play();};document.body.appendChild(sc);
 </script>
 
   <div class="project-text">
