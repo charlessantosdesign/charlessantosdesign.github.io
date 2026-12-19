@@ -604,3 +604,10 @@ footer{overflow:hidden}
 .foot-giant{transform:translateY(8%) scaleY(1.25);transform-origin:50% 100%;margin-bottom:-1vw}
 @media(max-width:900px){.foot-giant{margin-bottom:-1.5vw}}
 @media(max-width:900px){.foot-giant{transform:translateY(4%) scaleY(1.25);margin-bottom:-6px}}
+
+/* Manifesto escala da ref: ponta a ponta respeitando margens */
+.manifesto{font-size:clamp(48px,6.2vw,108px);line-height:1.08;letter-spacing:-.032em;max-width:none;width:100%;font-weight:700;margin:0}
+@media(max-width:900px){.manifesto{font-size:clamp(36px,11vw,54px);line-height:1.1}}
+@media(max-width:900px){.manifesto{font-size:clamp(38px,12.5vw,60px)}}
+.manifesto{font-size:clamp(46px,5.7vw,100px)}
+@media(max-width:900px){.manifesto{font-size:clamp(38px,12.5vw,60px)}}

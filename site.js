@@ -154,7 +154,7 @@ const I18N={
 "Tecnologia precisa, mas fria e genérica.":["Precise technology, but cold and generic.","Tecnología precisa, pero fría y genérica."],
 "Esta página mudou para":["This page moved to","Esta página cambió a"]
 };
-const MANIFESTO={PT:null,EN:["A","beautiful","brand","is","not","enough.","It","must","say","who","you","are","and","why","choose you."],ES:["Una","marca","bonita","no","basta.","Debe","decir","quién","eres","y","por","qué","elegirte."]};
+const MANIFESTO={PT:null,EN:["A","beautiful","brand","is","not","enough.","It","must","say","who","you","are","and","why","choose","you,","at","every","touchpoint,","always."],ES:["Una","marca","bonita","no","basta.","Debe","decir","quién","eres","y","por","qué","elegirte,","en","cada","punto","de","contacto,","siempre."]};
 let curLang=localStorage.getItem('cs-lang')||'PT'; if(!['PT','EN','ES'].includes(curLang))curLang='PT';
 const origText=new WeakMap(), origAttr=new WeakMap();
 function tr(s,L){if(L==='PT')return s;const e=I18N[s];return e?e[L==='EN'?0:1]:s}
