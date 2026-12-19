@@ -214,3 +214,9 @@ body.dark .ftags span{border-color:#fff;color:#fff}body.dark .fase.open{border-c
 body.dark .formcard{background:#141414;border-color:#2a2a2a}body.dark .formcard input,body.dark .formcard select,body.dark .formcard textarea{background:#1d1d1d;border-color:#333;color:#fff}
 body.dark .crow{border-color:#2c2c2c}body.dark .needpills button{border-color:#fff;color:#fff}body.dark .needpills button.on{background:#146CFC;border-color:#146CFC}
 @media(max-width:900px){.contactgrid{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}.fase .fbody{padding:6px 24px 30px}.fase .fhead{padding:24px;font-size:20px;gap:16px}.formcard{padding:28px}}
+/* Capa tons Sui 2026-12-18 */
+.hero{background:linear-gradient(180deg,#000000 0%,#0E0E0E 16%,#0B2A6B 36%,#146CFC 56%,#6FB1FF 79%,#EAF3FF 100%);background-size:100% 230%;animation:suiGrad 16s ease-in-out infinite alternate}
+@keyframes suiGrad{from{background-position:50% 0%}to{background-position:50% 100%}}
+.hero h1{background:linear-gradient(92deg,#146CFC 0%,#6FB1FF 45%,#FFFFFF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.hero-label{color:#0B2A6B}
+.hero-sub{color:#162542}
