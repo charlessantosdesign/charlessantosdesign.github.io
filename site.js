@@ -69,3 +69,17 @@ document.querySelectorAll('#needpills button').forEach(function(p){p.setAttribut
     card.addEventListener('focus',function(){second.loading='eager';});
   });
 })();
+
+// Servicos: texto abaixo do titulo, visivel no hover/ativo
+document.querySelectorAll('.svc-item').forEach(function(b){
+  if(b.querySelector('.svc-inline'))return;
+  var wrap=document.createElement('span');wrap.className='svc-inline';
+  var desc=document.createElement('span');desc.className='svc-inline-desc';desc.textContent=b.dataset.desc||'';
+  wrap.appendChild(desc);
+  if(b.dataset.tags){
+    var tags=document.createElement('span');tags.className='svc-inline-tags';
+    b.dataset.tags.split(',').forEach(function(t){var s=document.createElement('span');s.className='tag';s.textContent=t.trim();tags.appendChild(s);});
+    wrap.appendChild(tags);
+  }
+  b.appendChild(wrap);
+});
