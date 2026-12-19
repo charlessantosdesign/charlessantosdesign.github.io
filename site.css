@@ -623,3 +623,21 @@ footer{overflow:hidden}
 @keyframes heroExpand{from{clip-path:inset(7% 5% round 56px);transform:scale(.985)}to{clip-path:inset(8px round var(--hero-r));transform:scale(1)}}
 @media(max-width:900px){.hero{--hero-r:32px}}
 @media(prefers-reduced-motion:reduce){.hero{animation:none;clip-path:inset(8px round var(--hero-r))}}
+
+/* Card capa: seta SVG centralizada, sem sobrepor texto (2026-12-19) */
+.hero-card a svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;display:block;flex:none}
+.hero-card>div{min-width:0;flex:1 1 auto}
+.hero-card span{display:block;line-height:1.35}
+@media(max-width:900px){.hero-card{gap:10px;padding:12px}.hero-card img{width:50px;height:50px}.hero-card span{white-space:normal;text-wrap:balance;font-size:11px;letter-spacing:-.01em}}
+
+/* Topo mobile: logo maior, botao menor (Charles 13:27) */
+@media(max-width:900px){
+  header .logo{width:150px!important;height:30px!important;flex:0 1 150px!important}
+  header .logo img{width:100%!important;height:30px!important}
+  header .cta{width:124px!important;height:34px!important;flex:0 1 124px!important;font-size:12px!important}
+}
+@media(max-width:380px){
+  header .logo{width:132px!important;height:27px!important;flex-basis:132px!important}
+  header .logo img{height:27px!important}
+  header .cta{width:112px!important;height:32px!important;flex-basis:112px!important;font-size:11.5px!important}
+}

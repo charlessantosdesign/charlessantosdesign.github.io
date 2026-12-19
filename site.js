@@ -2,7 +2,7 @@
 const I18N={
 "Começar projeto":["Start a project","Empezar proyecto"],"COMEÇAR PROJETO":["START A PROJECT","EMPEZAR PROYECTO"],
 "Início":["Home","Inicio"],"Sobre":["About","Sobre"],"mim":["me","mí"],"Cases":["Cases","Casos"],"Metodologia":["Methodology","Metodología"],"Fale com a gente":["Talk to us","Hablemos"],
-"Modo escuro":["Dark mode","Modo oscuro"],"Idioma":["Language","Idioma"],"Fechar menu":["Close menu","Cerrar menú"],"Menu":["Menu","Menú"],
+"Modo escuro":["Dark mode","Modo oscuro"],"Modo claro":["Light mode","Modo claro"],"Idioma":["Language","Idioma"],"Fechar menu":["Close menu","Cerrar menú"],"Menu":["Menu","Menú"],
 "● IDENTIDADE VISUAL · SOCIAL MEDIA":["● VISUAL IDENTITY · SOCIAL MEDIA","● IDENTIDAD VISUAL · REDES SOCIALES"],
 "Identidade visual e":["Visual identity and","Identidad visual y"],"social media para":["social media for","redes sociales para"],"marcas que precisam":["brands that need","marcas que necesitan"],"ser lembradas.":["to be remembered.","ser recordadas."],
 "Estratégia e design com intenção.":["Strategy and design with intention.","Estrategia y diseño con intención."],
@@ -158,6 +158,21 @@ const MANIFESTO={PT:null,EN:["A","beautiful","brand","is","not","enough.","It","
 let curLang=localStorage.getItem('cs-lang')||'PT'; if(!['PT','EN','ES'].includes(curLang))curLang='PT';
 const origText=new WeakMap(), origAttr=new WeakMap();
 function tr(s,L){if(L==='PT')return s;const e=I18N[s];return e?e[L==='EN'?0:1]:s}
+
+// Botao de tema: rotulo e icone mostram o modo para o qual vai trocar
+const THEME_LABEL={PT:["Modo escuro","Modo claro"],EN:["Dark mode","Light mode"],ES:["Modo oscuro","Modo claro"]};
+const ICON_SUN='<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>';
+const ICON_MOON='<path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/>';
+function updateThemeUI(){
+  const dark=document.body.classList.contains('dark');
+  const label=THEME_LABEL[curLang][dark?1:0];
+  document.querySelectorAll('.theme').forEach(b=>{
+    b.setAttribute('aria-label',label);
+    const svg=b.querySelector('svg'); if(svg)svg.innerHTML=dark?ICON_SUN:ICON_MOON;
+    const txt=b.querySelector(':scope > span:not(.menu-theme-ic)');
+    if(txt)txt.textContent=label;
+  });
+}
 function applyLang(L){
   curLang=L; localStorage.setItem('cs-lang',L);
   document.documentElement.lang=L==='PT'?'pt-BR':L==='EN'?'en':'es';
@@ -198,6 +213,7 @@ function applyLang(L){
   document.querySelectorAll('.langmenu button,.menu-langs button').forEach(x=>x.classList.toggle('on',x.dataset.lang===L));
   document.querySelectorAll('.lang').forEach(x=>x.title=L);
   document.querySelectorAll('#menu a[href="sobre.html"]').forEach(a=>{if(L==='ES')a.textContent='Sobre mí'});
+  updateThemeUI();
 }
 document.querySelectorAll('.lang').forEach(b=>b.onclick=e=>{e.stopPropagation();b.parentElement.querySelector('.langmenu').classList.toggle('open')});
 document.querySelectorAll('.langmenu button,.menu-langs button').forEach(b=>b.onclick=()=>{applyLang(b.dataset.lang);const lm=b.closest('.langmenu');if(lm)lm.classList.remove('open')});
@@ -205,7 +221,7 @@ document.addEventListener('click',()=>document.querySelectorAll('.langmenu').for
 applyLang(curLang);
 
 if(localStorage.getItem('cs-theme')==='dark')document.body.classList.add('dark');
-document.querySelectorAll('.theme').forEach(b=>b.onclick=()=>{document.body.classList.toggle('dark');localStorage.setItem('cs-theme',document.body.classList.contains('dark')?'dark':'light')});
+document.querySelectorAll('.theme').forEach(b=>b.onclick=()=>{document.body.classList.toggle('dark');localStorage.setItem('cs-theme',document.body.classList.contains('dark')?'dark':'light');updateThemeUI()});updateThemeUI();
 const menu=document.getElementById('menu');
 document.querySelectorAll('.burger').forEach(b=>b.onclick=()=>menu.classList.toggle('open'));
 document.querySelectorAll('#menu a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
