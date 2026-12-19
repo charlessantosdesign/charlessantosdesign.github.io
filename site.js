@@ -1,7 +1,7 @@
 const langs=['PT','EN','ES'];let li=0;
 const dict={EN:{start:'Start a project',cases:'View cases'},ES:{start:'Empezar proyecto',cases:'Ver casos'},PT:{start:'Começar projeto',cases:'Ver cases'}};
 document.querySelectorAll('.lang').forEach(b=>b.onclick=e=>{e.stopPropagation();b.parentElement.querySelector('.langmenu').classList.toggle('open')});
-document.querySelectorAll('.langmenu button').forEach(b=>b.onclick=()=>{const L=b.dataset.lang;document.querySelectorAll('.langmenu button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.lang').forEach(x=>x.title=L);document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(dict[L][k])e.textContent=dict[L][k]});b.closest('.langmenu').classList.remove('open')});
+document.querySelectorAll('.langmenu button,.menu-langs button').forEach(b=>b.onclick=()=>{const L=b.dataset.lang;document.querySelectorAll('.langmenu button,.menu-langs button').forEach(x=>x.classList.toggle('on',x.dataset.lang===L));document.querySelectorAll('.lang').forEach(x=>x.title=L);document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(dict[L][k])e.textContent=dict[L][k]});const lm=b.closest('.langmenu');if(lm)lm.classList.remove('open')});
 document.addEventListener('click',()=>document.querySelectorAll('.langmenu').forEach(m=>m.classList.remove('open')));
 if(localStorage.getItem('cs-theme')==='dark')document.body.classList.add('dark');
 document.querySelectorAll('.theme').forEach(b=>b.onclick=()=>{document.body.classList.toggle('dark');localStorage.setItem('cs-theme',document.body.classList.contains('dark')?'dark':'light')});
@@ -10,7 +10,7 @@ document.querySelectorAll('.burger').forEach(b=>b.onclick=()=>menu.classList.tog
 document.querySelectorAll('#menu a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
 // manifesto scroll
 const words=document.querySelectorAll('.manifesto span');
-addEventListener('scroll',()=>{const m=document.querySelector('.manifesto');if(!m||!words.length)return;const r=m.getBoundingClientRect();const p=Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight*.8)));words.forEach((w,i)=>w.classList.toggle('on',i/words.length<p));});
+function manifestoScroll(){const m=document.querySelector('.manifesto');if(!m||!words.length)return;const r=m.getBoundingClientRect();const p=Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight*.8)));words.forEach((w,i)=>w.classList.toggle('on',i/words.length<p));} addEventListener('scroll',manifestoScroll,{passive:true}); manifestoScroll();
 // carousel services
 document.querySelectorAll('.svc').forEach(s=>{const imgs=s.dataset.imgs.split(',');let i=0;const img=s.querySelector('img'),c=s.querySelector('.count b');
 s.querySelector('.nextb').onclick=()=>{i=(i+1)%imgs.length;img.src=imgs[i];c.textContent=String(i+1).padStart(2,'0')+' / '+String(imgs.length).padStart(2,'0')};});

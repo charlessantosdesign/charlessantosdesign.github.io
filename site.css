@@ -493,3 +493,114 @@ body.dark .faq-right .fnum{color:#0E0E0E}
 .faq-right .fic{display:grid;place-items:center;line-height:0}
 .faq-right .fic svg{display:block}
 .menu-close{display:grid;place-items:center;line-height:0;background:none;border:0;cursor:pointer;color:inherit;padding:6px}
+
+/* Mobile 2026-12-19: largura fixa, sem overflow, icones sem entortar, barra logo+botao+menu */
+html,body{overflow-x:clip;max-width:100%}
+body{position:relative;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img,svg,video,canvas{max-width:100%}
+.ball,.burger2,.hero-card a,.saiba b,.fale b,.faq-right .fic,.dots i,.saiba i,.fale i,.pill i,.menu-theme-ic{aspect-ratio:1/1;flex:none;flex-shrink:0}
+.hero-card img{flex:none}
+.menu-tools{display:none}
+@media(max-width:900px){
+  header{width:100%;height:64px!important;padding:0 16px!important;gap:10px}
+  header .langwrap,header>.theme{display:none!important}
+  header .logo{width:132px!important;height:26px!important;flex:0 1 132px!important;min-width:0}
+  header .logo img{width:100%!important;height:26px!important;object-fit:contain;object-position:left center}
+  header .sp{flex:1 1 auto;min-width:0}
+  header .cta{width:146px!important;height:38px!important;flex:0 1 146px!important;font-size:13px!important}
+  header .burger2{width:40px!important;height:40px!important;flex:0 0 40px!important}
+  section{padding:56px 20px}
+  .grid3,.cases,.valid,.work-grid,.case-detail,.faq,.sobre-grid,.contactgrid,.svc-wrap,.fase-extra{grid-template-columns:minmax(0,1fr)!important}
+  .clients{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .clients div{padding:28px 10px;min-height:130px}
+  .hero{margin:12px;padding:32px 24px 148px;min-height:72vh}
+  .hero h1{font-size:clamp(34px,10.5vw,46px);letter-spacing:-1.5px}
+  .hero-label{font-size:11px;letter-spacing:2px}
+  .hero-sub{font-size:17px}
+  .hero-card{left:16px;right:16px;bottom:16px;padding:12px 14px}
+  .hero-card strong{font-size:16px}.hero-card span{font-size:13px}
+  .hero-card img{width:56px;height:56px}
+  .hero-card a{width:44px;height:44px}
+  h2{font-size:36px}
+  .manifesto{font-size:34px}
+  .services{margin:0 12px;padding:40px 20px;border-radius:28px}
+  .svc-head h2{font-size:52px}
+  .svc-item{font-size:26px;padding:22px 0}
+  .svc-inline-desc{font-size:16px}
+  .impact{padding:28px;min-height:0}
+  .big{font-size:72px}
+  .thumbs{flex-wrap:wrap}
+  .thumbs img{width:72px;height:72px}
+  .workwith h2,.faq h2{font-size:40px}
+  .work-grid>div,.case-detail>div{padding:28px 24px}
+  .case-detail{padding:40px 20px}
+  footer{padding:48px 20px 0}
+  footer .cols{grid-template-columns:minmax(0,1fr);gap:36px}
+  footer .mail{font-size:min(5vw,28px);letter-spacing:-.03em}
+  .foot-giant{width:calc(100% + 16px);margin:40px -8px -1.5vw}
+  .pagehead h1{font-size:clamp(40px,12vw,64px);letter-spacing:-2px}
+  .pagehead h1.big-anim{font-size:clamp(44px,13vw,72px)}
+  .sobre-title{font-size:48px;letter-spacing:-2px}
+  .sobre-photo img{height:380px}
+  .sobre-big{font-size:28px}
+  .sobre-lines li{flex-wrap:wrap;gap:6px}
+  .sobre-lines span{text-align:left}
+  .contactgrid{gap:40px}
+  .metod{margin:0 12px 12px;padding:36px 20px;border-radius:28px}
+  .fase .fhead{padding:22px 20px;font-size:20px;gap:14px}
+  .fase .fbody{padding:6px 20px 28px}
+  .weekpills button{padding:10px 18px;font-size:15px}
+  #menu{padding:96px 20px 32px;overflow-y:auto}
+  #menu a{font-size:44px;letter-spacing:-2px;margin:8px 0}
+  #menu .menu-close{top:76px;right:16px}
+  .menu-tools{display:flex;flex-direction:column;gap:14px;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+  .menu-theme{display:flex;align-items:center;gap:14px;width:100%;height:56px;padding:0 18px;border:1.5px solid var(--line);border-radius:999px;background:transparent;color:inherit;font:700 17px Inter,sans-serif;cursor:pointer;text-align:left}
+  .menu-theme-ic{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center}
+  .menu-theme-ic svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+  .menu-langs{display:flex;gap:10px}
+  .menu-langs button{flex:1 1 0;height:52px;border:1.5px solid var(--line);border-radius:999px;background:transparent;color:inherit;font:800 16px Inter,sans-serif;cursor:pointer}
+  .menu-langs button.on{background:#0E0E0E;color:#fff;border-color:#0E0E0E}
+  body.dark .menu-langs button.on{background:var(--lime);color:#0E0E0E;border-color:var(--lime)}
+}
+@media(max-width:380px){
+  header{padding:0 12px!important;gap:8px}
+  header .logo{flex-basis:116px!important}
+  header .cta{flex-basis:132px!important;font-size:12px!important}
+  .hero{padding:28px 20px 148px}
+  .hero h1{font-size:34px}
+}
+
+/* Hover X/+ Duvidas sem corte + cursor sem cobrir (Charles 13:16) */
+.faq-right>div{overflow:visible}
+.faq-right button{box-sizing:border-box;max-width:100%}
+.faq-right>div:hover button{transform:none}
+.faq-right .fq{transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.faq-right>div:hover .fq{transform:translateX(6px)}
+.faq-right .fic{width:40px;height:40px;flex:0 0 40px;margin-left:auto}
+.cursor-dot.grow{width:40px;height:40px}
+.ball:hover{transform:scale(1.04)}
+@media(max-width:900px){
+  section h1{font-size:clamp(44px,15vw,72px)!important;max-width:100%}
+  .hero h1{font-size:clamp(34px,10.5vw,46px)!important}
+  .pagehead h1{font-size:clamp(40px,12vw,64px)!important;max-width:100%}
+  .pagehead h1.big-anim{font-size:clamp(42px,12vw,68px)!important}
+  .pagehead{min-width:0}
+  .fase .fhead{flex-wrap:wrap;font-size:19px;row-gap:8px}
+  .fase .fsem{font-size:14px;margin-left:auto}
+}
+@media(prefers-reduced-motion:reduce){.faq-right .fq{transition:none}.faq-right>div:hover .fq{transform:none}}
+
+/* Rodape vetor inteiro com margens laterais, base cortada (Charles 13:16) */
+.foot-giant{width:calc(100% + 96px);margin:64px -48px -1.2vw;transform:translateY(10%)}
+@media(max-width:900px){.foot-giant{width:100%;margin:40px 0 -1.5vw}}
+@media(max-width:900px){.crow{flex-wrap:wrap}.crow>*{min-width:0;overflow-wrap:anywhere}}
+
+/* Rodape como print "assim": encosta, corta, centralizado, c e s legiveis */
+footer{overflow:hidden}
+.foot-giant{width:calc((100% + 192px)*1.055);margin:64px 0 -2vw calc(-96px - (100% + 192px)*0.0354);transform:translateY(14%)}
+@media(max-width:900px){.foot-giant{width:calc((100% + 40px)*1.055);margin:40px 0 -3vw calc(-20px - (100% + 40px)*0.0354);transform:translateY(14%)}}
+@media(max-width:900px){.hero-card>div{min-width:0}.hero-card strong{font-size:15px;white-space:nowrap}.hero-card span{font-size:12px;white-space:nowrap}}
+.logo-simbolo img{max-width:none}
+.foot-giant{transform:translateY(8%) scaleY(1.25);transform-origin:50% 100%;margin-bottom:-1vw}
+@media(max-width:900px){.foot-giant{margin-bottom:-1.5vw}}
+@media(max-width:900px){.foot-giant{transform:translateY(4%) scaleY(1.25);margin-bottom:-6px}}
