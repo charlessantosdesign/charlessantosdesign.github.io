@@ -165,3 +165,52 @@ body.dark header{background:#0E0E0E;border-bottom-color:#333}
 @media(hover:none),(pointer:coarse){.cursor-dot{display:none}}
 
 @media(hover:hover) and (pointer:fine){html,body,body *{cursor:none!important}}
+/* Metodologia Fixgu + Fale Nambra 2026-12-18 */
+.pagehead{display:flex;align-items:flex-end;justify-content:space-between;gap:48px;flex-wrap:wrap}
+.pagehead h1{font-size:clamp(56px,7.5vw,112px);line-height:.98;letter-spacing:-3px;margin:18px 0 0}
+.pagehead h1 em{font-style:normal;color:#146CFC}
+.pagehead .apoio{max-width:420px;color:#555;font-size:18px;line-height:1.55;padding-bottom:10px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #0E0E0E;border-radius:999px;padding:8px 18px;font-weight:700;font-size:14px}
+.pill i{width:9px;height:9px;border-radius:50%;background:#C4F84B;display:inline-block}
+.weekpills{display:flex;gap:12px;flex-wrap:wrap;margin:44px 0 28px}
+.weekpills button{border:1.5px solid #0E0E0E;background:transparent;border-radius:999px;padding:12px 26px;font:700 16px Inter;cursor:pointer;transition:.25s}
+.weekpills button:hover{background:#146CFC;border-color:#146CFC;color:#fff}
+.weekpills button.on{background:#0E0E0E;color:#C4F84B}
+.fase{border-radius:36px;margin:14px 0;overflow:hidden;transition:.3s}
+.fase .fhead{width:100%;display:flex;align-items:center;gap:28px;background:#0E0E0E;color:#fff;border:0;padding:30px 40px;font:800 26px Inter;letter-spacing:.5px;text-align:left;cursor:pointer}
+.fase .fnum{font-size:26px}
+.fase:nth-child(odd) .fnum{color:#C4F84B}.fase:nth-child(even) .fnum{color:#146CFC}
+.fase .fsem{margin-left:auto;font:600 16px Inter;color:#bbb;white-space:nowrap}
+.fase .fbody{display:none;background:#fff;padding:6px 40px 36px 108px}
+.fase.open{box-shadow:0 24px 60px rgba(0,0,0,.10);border:1px solid #e6e6e6}
+.fase.open .fhead{background:#fff;color:#0E0E0E}
+.fase.open .fsem{color:#888}
+.fase.open .fbody{display:block}
+.fase .fbody p{color:#555;font-size:18px;line-height:1.6;max-width:760px;margin:0 0 22px}
+.ftags{display:flex;gap:10px;flex-wrap:wrap}
+.ftags span{border:1.5px solid #0E0E0E;border-radius:999px;padding:8px 18px;font-weight:600;font-size:14px}
+body.dark .pagehead .apoio{color:#aaa}body.dark .pill{border-color:#fff;color:#fff}
+body.dark .weekpills button{border-color:#fff;color:#fff}body.dark .weekpills button.on{background:#C4F84B;color:#0E0E0E;border-color:#C4F84B}
+body.dark .fase.open .fhead{background:#1a1a1a;color:#fff}body.dark .fase .fbody{background:#1a1a1a}body.dark .fase .fbody p{color:#aaa}
+body.dark .ftags span{border-color:#fff;color:#fff}body.dark .fase.open{border-color:#333}
+.contactgrid{display:grid;grid-template-columns:420px 1fr;gap:64px;margin-top:56px;align-items:start}
+.contactcard img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:32px;display:block}
+.contactcard h2{font-size:28px;letter-spacing:-.5px;margin:24px 0 4px}
+.contactcard .role{color:#666;margin:0 0 28px}
+.crow{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 4px;border-top:1px solid #ddd;text-decoration:none;color:inherit;font-weight:600}
+.crow small{color:#888;font-weight:600;text-transform:uppercase;letter-spacing:1px;font-size:12px}
+.crow:hover{color:#146CFC}
+.formcard{background:#fff;border:1px solid #e6e6e6;border-radius:36px;padding:44px;box-shadow:0 24px 60px rgba(0,0,0,.07)}
+.formcard h2{font-size:34px;letter-spacing:-1px;margin:0 0 28px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.formcard label{font-weight:700;font-size:14px;display:block;margin:18px 0 8px}
+.formcard input,.formcard select,.formcard textarea{width:100%;box-sizing:border-box;border:1.5px solid #ddd;border-radius:16px;padding:16px 18px;font:400 16px Inter;background:#fafafa;color:#0E0E0E}
+.formcard input:focus,.formcard select:focus,.formcard textarea:focus{outline:2px solid #146CFC;border-color:transparent}
+.needpills{display:flex;gap:10px;flex-wrap:wrap}
+.needpills button{border:1.5px solid #0E0E0E;background:transparent;border-radius:999px;padding:11px 22px;font:700 15px Inter;cursor:pointer}
+.needpills button.on{background:#146CFC;border-color:#146CFC;color:#fff}
+.sendbtn{margin-top:30px;background:#C4F84B;color:#0E0E0E;border:0;border-radius:999px;padding:18px 40px;font:800 17px Inter;cursor:pointer}
+.sendbtn:hover{background:#146CFC;color:#fff}
+body.dark .formcard{background:#141414;border-color:#2a2a2a}body.dark .formcard input,body.dark .formcard select,body.dark .formcard textarea{background:#1d1d1d;border-color:#333;color:#fff}
+body.dark .crow{border-color:#2c2c2c}body.dark .needpills button{border-color:#fff;color:#fff}body.dark .needpills button.on{background:#146CFC;border-color:#146CFC}
+@media(max-width:900px){.contactgrid{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}.fase .fbody{padding:6px 24px 30px}.fase .fhead{padding:24px;font-size:20px;gap:16px}.formcard{padding:28px}}
