@@ -18,3 +18,12 @@ document.querySelectorAll('.filter').forEach(f=>f.onclick=()=>{document.querySel
 document.querySelectorAll('.case').forEach(c=>c.style.display=(f.dataset.f==='all'||c.dataset.cat===f.dataset.f)?'':'none');});
 // faq
 document.querySelectorAll('.faq button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('open'));
+// services interactive Nambra pattern
+const svcItems=[...document.querySelectorAll('.svc-item')];
+function setSvc(i){const b=svcItems[i];if(!b)return;svcItems.forEach(x=>x.classList.toggle('on',x===b));
+const img=document.getElementById('svcImg');img.style.opacity=0;setTimeout(()=>{img.src=b.dataset.img;img.onload=()=>img.style.opacity=1;setTimeout(()=>img.style.opacity=1,300)},150);
+document.getElementById('svcCount').textContent=String(i+1).padStart(2,'0')+' / 05';
+document.getElementById('svcDesc').textContent=b.dataset.desc;
+document.getElementById('svcTags').innerHTML=b.dataset.tags.split(',').map(t=>`<span class="tag">${t}</span>`).join('');}
+svcItems.forEach((b,i)=>{b.onmouseenter=()=>setSvc(i);b.onclick=()=>setSvc(i)});
+if(svcItems.length)setSvc(0);

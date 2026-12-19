@@ -41,3 +41,13 @@ input,textarea,select{width:100%;padding:18px;margin:10px 0;border-radius:16px;b
 #menu a{font-family:Inter,sans-serif;font-weight:700;text-transform:lowercase;letter-spacing:-3px;font-size:88px;line-height:1.05}
 h1{font-size:56px}.manifesto{font-size:72px;max-width:1150px}
 @media(max-width:800px){h1{font-size:36px}.manifesto{font-size:42px}#menu a{font-size:52px}.logo img{height:30px}}
+#menu{background:#F3F3F3;color:#0E0E0E;padding:90px 96px}
+#menu a{color:#0E0E0E;font-size:96px;font-weight:700;letter-spacing:-4px;line-height:1.02;margin:10px 0}
+.svc-head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;border-bottom:1px solid #333;padding-bottom:40px}
+.svc-head h2{font-size:120px;margin:0;letter-spacing:-4px}.svc-head p{color:#aaa;max-width:360px}
+.svc-wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;padding-top:20px}
+.svc-item{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #333;color:#666;font:700 40px Inter,sans-serif;letter-spacing:-1.5px;padding:28px 0;cursor:pointer;transition:.25s}
+.svc-item.on,.svc-item:hover{color:#fff}
+.svc-view img{width:100%;height:480px;object-fit:cover;border-radius:24px;transition:opacity .3s}
+#svcTags .tag{color:#ccc}
+@media(max-width:800px){.svc-wrap{grid-template-columns:1fr}.svc-head h2{font-size:64px}.svc-item{font-size:28px}#menu{padding:90px 24px}#menu a{font-size:56px}}
