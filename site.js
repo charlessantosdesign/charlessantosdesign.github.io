@@ -152,7 +152,7 @@ const I18N={
 "Direto com quem decide: estratégia antes do desenho.":["Direct with decision-makers: strategy before design.","Directo con quien decide: estrategia antes del diseño."],
 "Dado técnico virou conteúdo direto.":["Technical data became direct content.","El dato técnico se volvió contenido directo."],
 "Tecnologia precisa, mas fria e genérica.":["Precise technology, but cold and generic.","Tecnología precisa, pero fría y genérica."],
-"Quem já trabalhou":["Who has worked","Quién ya trabajó"],"comigo":["with me","conmigo"],
+"Clientes que":["Clients who have","Clientes que ya"],"já confiaram":["already trusted me","confiaron"],
 "“A marca ficou clara e fácil de aplicar. O processo foi direto do começo ao fim.”":["“The brand became clear and easy to apply. The process was direct from start to finish.”","“La marca quedó clara y fácil de aplicar. El proceso fue directo de principio a fin.”"],
 "Clínica Vitta · Identidade Visual":["Clínica Vitta · Visual Identity","Clínica Vitta · Identidad Visual"],
 "“O conteúdo ganhou padrão e presença. Hoje a marca é reconhecida no feed.”":["“The content gained consistency and presence. Today the brand is recognized in the feed.”","“El contenido ganó patrón y presencia. Hoy la marca se reconoce en el feed.”"],
@@ -355,7 +355,7 @@ document.querySelectorAll('.svc-item').forEach(function(b){
 // Animacao sutil: elementos surgem ao entrar na tela
 (function(){
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var els=document.querySelectorAll('section h2,.case,.work-grid>div,.faq-right>div,.grid3>div,.fase,.clients>div,.formcard,.pagehead h1');
+  var els=document.querySelectorAll('section h2,.case,.work-grid>div,.faq-right>div,.testi-grid figure,.grid3>div,.fase,.clients>div,.formcard,.pagehead h1');
   if(!('IntersectionObserver' in window))return;
   var io=new IntersectionObserver(function(entries){
     entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
