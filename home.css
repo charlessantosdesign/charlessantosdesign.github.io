@@ -37,7 +37,7 @@ nav a:hover::after,nav a.nav-active::after{width:100%}
 /* header sobre fundo escuro (Diferencial, Dúvidas, faixa) e azul (rodapé) */
 header.theme-dark,header.theme-blue{border-bottom-color:rgba(255,255,255,.16)}
 header.theme-dark.scrolled{background:rgba(22,37,66,.92)}
-header.theme-blue.scrolled{background:rgba(20,108,252,.92)}
+header.theme-blue.scrolled{background:#F3F3F3}
 header.theme-dark .logo-light,header.theme-blue .logo-light{display:none}
 header.theme-dark .logo-dark,header.theme-blue .logo-dark{display:block}
 header.theme-dark nav,header.theme-blue nav{color:#F3F3F3}
@@ -61,11 +61,7 @@ header.theme-lime nav a::after{background:var(--marinho)}
    margem direita de 220px e base exatamente no fim da seção, encostada na faixa
    de processo de criação — sem vão nem faixa clara revelando o recorte */
 .hero{position:relative;background:
-  radial-gradient(780px 580px at 108% -12%,rgba(20,108,252,.60),rgba(20,108,252,0) 70%),
-  radial-gradient(720px 540px at 92% 104%,rgba(200,221,255,.80),rgba(200,221,255,0) 70%),
-  radial-gradient(640px 440px at -4% 104%,rgba(140,181,248,.42),rgba(140,181,248,0) 70%),
-  radial-gradient(560px 380px at 0% 0%,rgba(234,244,253,.95),rgba(234,244,253,0) 70%),
-  var(--fundo);
+  
   padding-top:min(219px,15.2vw);padding-bottom:min(37px,2.6vw);
   padding-left:max(var(--pad),calc(50vw - 624px));
   padding-right:max(var(--pad),calc(50vw - 624px));
@@ -547,10 +543,7 @@ header.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;pointe
 @media(max-width:760px){
   .hero{container-type:normal;height:auto;min-height:auto;
     background:
-      radial-gradient(560px 420px at 108% -6%,rgba(20,108,252,.45),rgba(20,108,252,0) 70%),
-      radial-gradient(520px 420px at -10% 108%,rgba(140,181,248,.35),rgba(140,181,248,0) 70%),
-      var(--fundo)}
-  .hero-copy{height:auto;padding-top:0;padding-bottom:0}
+      padding-top:0;padding-bottom:0}
   .hero-photo{--u:calc(100cqw/579);right:auto;width:min(calc(100vw - 48px),430px);
     height:auto;aspect-ratio:579/723}
   /* foto recortada com gradiente, bordas laterais/topo esmaecidas para não virar caixa */
@@ -610,11 +603,7 @@ header.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;pointe
   .hero{container-type:normal;height:auto;min-height:0;
     padding:168px var(--pad) 72px;
     background:
-      radial-gradient(720px 520px at 108% -12%,rgba(20,108,252,.50),rgba(20,108,252,0) 70%),
-      radial-gradient(640px 460px at 92% 112%,rgba(200,221,255,.80),rgba(200,221,255,0) 70%),
-      radial-gradient(560px 400px at -6% 108%,rgba(140,181,248,.40),rgba(140,181,248,0) 70%),
-      var(--fundo)}
-  .hero-copy{height:auto;padding:0;max-width:680px}
+      padding:0;max-width:680px}
   .hero h1{font-size:clamp(40px,5.2vw,54px);max-width:680px;margin:32px 0 40px}
   .hero-actions{max-width:680px}
   .hero-photo{display:none}

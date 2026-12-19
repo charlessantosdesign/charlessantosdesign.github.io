@@ -38,7 +38,7 @@ nav a:hover::after,nav a.nav-active::after{width:100%}
 .cta:hover{transform:translateY(-2px)}
 header.theme-dark,header.theme-blue{border-bottom-color:rgba(255,255,255,.16)}
 header.theme-dark.scrolled{background:rgba(22,37,66,.92)}
-header.theme-blue.scrolled{background:rgba(20,108,252,.92)}
+header.theme-blue.scrolled{background:#F3F3F3}
 header.theme-dark .logo-light,header.theme-blue .logo-light{display:none}
 header.theme-dark .logo-dark,header.theme-blue .logo-dark{display:block}
 header.theme-dark nav,header.theme-blue nav{color:#F3F3F3}
