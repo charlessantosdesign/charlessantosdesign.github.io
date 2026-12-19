@@ -29,3 +29,16 @@ svcItems.forEach((b,i)=>{b.onmouseenter=()=>setSvc(i);b.onclick=()=>setSvc(i)});
 if(svcItems.length)setSvc(0);
 
 let imp=0;setInterval(()=>{const sl=document.querySelectorAll(".impact-slide"),dt=document.querySelectorAll(".dots i");if(!sl.length)return;sl[imp].classList.remove("on");dt[imp].classList.remove("on");imp=(imp+1)%sl.length;sl[imp].classList.add("on");dt[imp].classList.add("on")},3500);
+
+// Cursor customizado: ponto que segue o mouse e cresce em hover
+(function(){
+  if(window.matchMedia('(hover:none),(pointer:coarse)').matches) return;
+  var dot=document.createElement('div'); dot.className='cursor-dot'; document.body.appendChild(dot);
+  var x=innerWidth/2,y=innerHeight/2,tx=x,ty=y;
+  addEventListener('mousemove',function(e){tx=e.clientX;ty=e.clientY;dot.classList.add('on');});
+  document.addEventListener('mouseleave',function(){dot.classList.remove('on');});
+  (function loop(){x+=(tx-x)*.22;y+=(ty-y)*.22;dot.style.left=x+'px';dot.style.top=y+'px';requestAnimationFrame(loop);})();
+  var sel='a,button,.case,.svc-item,.filter,input,textarea,select,[role="button"]';
+  document.addEventListener('mouseover',function(e){if(e.target.closest(sel))dot.classList.add('grow');});
+  document.addEventListener('mouseout',function(e){if(e.target.closest(sel))dot.classList.remove('grow');});
+})();
