@@ -482,3 +482,14 @@ footer .cols a:hover{transform:translateX(4px)}
 .manifesto span.on{opacity:1}
 @media(max-width:800px){.manifesto{font-size:38px}}
 @media(prefers-reduced-motion:reduce){.manifesto span{opacity:1;transition:none}}
+
+/* Rodape como Figma: espaco ao lado do c e um pouco no s, base cortada */
+.foot-giant{width:calc(100% + 144px);margin:64px -72px -1.2vw;transform:translateY(10%)}
+@media(max-width:900px){.foot-giant{width:calc(100% + 24px);margin:40px -12px -1.5vw}}
+/* Duvidas: numero preto sobre lime, nunca azul */
+.faq-right .fnum{background:var(--lime);color:#0E0E0E;padding:6px 14px;border-radius:999px;text-align:center}
+body.dark .faq-right .fnum{color:#0E0E0E}
+/* X/+ perfeitamente centralizado no circulo */
+.faq-right .fic{display:grid;place-items:center;line-height:0}
+.faq-right .fic svg{display:block}
+.menu-close{display:grid;place-items:center;line-height:0;background:none;border:0;cursor:pointer;color:inherit;padding:6px}
