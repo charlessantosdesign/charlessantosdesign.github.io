@@ -3,7 +3,8 @@ const dict={EN:{start:'Start a project',cases:'View cases'},ES:{start:'Empezar p
 document.querySelectorAll('.lang').forEach(b=>b.onclick=e=>{e.stopPropagation();b.parentElement.querySelector('.langmenu').classList.toggle('open')});
 document.querySelectorAll('.langmenu button').forEach(b=>b.onclick=()=>{const L=b.dataset.lang;document.querySelectorAll('.langmenu button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.lang').forEach(x=>x.title=L);document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(dict[L][k])e.textContent=dict[L][k]});b.closest('.langmenu').classList.remove('open')});
 document.addEventListener('click',()=>document.querySelectorAll('.langmenu').forEach(m=>m.classList.remove('open')));
-document.querySelectorAll('.theme').forEach(b=>b.onclick=()=>document.body.classList.toggle('dark'));
+if(localStorage.getItem('cs-theme')==='dark')document.body.classList.add('dark');
+document.querySelectorAll('.theme').forEach(b=>b.onclick=()=>{document.body.classList.toggle('dark');localStorage.setItem('cs-theme',document.body.classList.contains('dark')?'dark':'light')});
 const menu=document.getElementById('menu');
 document.querySelectorAll('.burger').forEach(b=>b.onclick=()=>menu.classList.toggle('open'));
 document.querySelectorAll('#menu a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
