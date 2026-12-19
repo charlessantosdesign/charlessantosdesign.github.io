@@ -1,0 +1,18 @@
+const langs=['PT','EN','ES'];let li=0;
+const dict={EN:{start:'Start a project',cases:'View cases'},ES:{start:'Empezar proyecto',cases:'Ver casos'},PT:{start:'Começar projeto',cases:'Ver cases'}};
+document.querySelectorAll('.lang').forEach(b=>b.onclick=()=>{li=(li+1)%3;const L=langs[li];b.title=L;document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(dict[L][k])e.textContent=dict[L][k]});});
+document.querySelectorAll('.theme').forEach(b=>b.onclick=()=>document.body.classList.toggle('dark'));
+const menu=document.getElementById('menu');
+document.querySelectorAll('.burger').forEach(b=>b.onclick=()=>menu.classList.toggle('open'));
+document.querySelectorAll('#menu a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+// manifesto scroll
+const words=document.querySelectorAll('.manifesto span');
+addEventListener('scroll',()=>{const m=document.querySelector('.manifesto');if(!m||!words.length)return;const r=m.getBoundingClientRect();const p=Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight*.8)));words.forEach((w,i)=>w.classList.toggle('on',i/words.length<p));});
+// carousel services
+document.querySelectorAll('.svc').forEach(s=>{const imgs=s.dataset.imgs.split(',');let i=0;const img=s.querySelector('img'),c=s.querySelector('.count b');
+s.querySelector('.nextb').onclick=()=>{i=(i+1)%imgs.length;img.src=imgs[i];c.textContent=String(i+1).padStart(2,'0')+' / '+String(imgs.length).padStart(2,'0')};});
+// filters
+document.querySelectorAll('.filter').forEach(f=>f.onclick=()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('on'));f.classList.add('on');
+document.querySelectorAll('.case').forEach(c=>c.style.display=(f.dataset.f==='all'||c.dataset.cat===f.dataset.f)?'':'none');});
+// faq
+document.querySelectorAll('.faq button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('open'));
