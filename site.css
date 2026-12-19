@@ -241,4 +241,8 @@ body.dark header .cta{background:#F3F3F3;color:#0E0E0E}
 .hero h1{background:none;-webkit-text-fill-color:#fff;color:#fff}
 .hero-label{color:#C4F84B}.hero-sub{color:#fff}
 /* rebarba capa: gradiente repetia e parte clara voltava ao topo; sem repetição + corte 2px cada lado */
-.hero{background-repeat:no-repeat!important;background-color:#000;clip-path:inset(2px round 38px)}
+.hero{background-repeat:no-repeat!important;background-color:#000;clip-path:inset(8px round 32px)}
+
+/* rebarba imagem Serviços + capa sem foto 2026-12-18: recorte 8px cada lado */
+.svc-view img,.case img{clip-path:inset(8px round 14px)}
+.hero-card img{clip-path:inset(2px round 14px)}
