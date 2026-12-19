@@ -69,7 +69,7 @@ const I18N={
 "a direção das decisões visuais.":["the direction of visual decisions.","la dirección de las decisiones visuales."],"posicionamento e conceito criativo.":["positioning and creative concept.","posicionamiento y concepto creativo."],
 "identidade refinada com você.":["identity refined with you.","identidad refinada contigo."],"sistema testado nos usos reais.":["system tested in real uses.","sistema probado en usos reales."],
 "a entrega final.":["the final delivery.","la entrega final."],"arquivos e kit prontos para usar.":["files and kit ready to use.","archivos y kit listos para usar."],
-"Vamos":["Let's","Vamos a"],"conversar.":["talk.","conversar."],"Conte sobre sua marca. Respondo em 1 dia útil.":["Tell me about your brand. I reply within 1 business day.","Cuéntame sobre tu marca. Respondo en 1 día hábil."],
+"Vamos":["Let's","Vamos a"],"conversar.":["talk.","conversar."],"Conte sobre sua marca. Respondo em 1 dia útil, com proposta e orçamento.":["Tell me about your brand. I reply within 1 business day, with a proposal and quote.","Cuéntame sobre tu marca. Respondo en 1 día hábil, con propuesta y presupuesto."],
 "Contato":["Contact","Contacto"],"E-mail":["Email","Correo"],"Fortaleza":["Fortaleza","Fortaleza"],
 "Conte sobre o seu projeto":["Tell me about your project","Cuéntame sobre tu proyecto"],"Seu nome":["Your name","Tu nombre"],"Empresa ou marca":["Company or brand","Empresa o marca"],
 "Segmento":["Segment","Segmento"],"Quanto você pode investir no momento?":["How much can you invest right now?","¿Cuánto puedes invertir en este momento?"],

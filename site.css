@@ -751,3 +751,14 @@ body.dark .testi-grid figure:hover{box-shadow:0 18px 40px rgba(0,0,0,.45)}
 .testi-grid figure:hover .testi-avatar{transform:scale(1.05)}
 @media(max-width:900px){.testimonials h2{font-size:42px;letter-spacing:-1.5px;margin-bottom:36px}}
 @media(prefers-reduced-motion:reduce){.testi-grid figure,.testi-avatar{transition:none}.testi-grid figure:hover{transform:none}.testi-grid figure:hover .testi-avatar{transform:none}}
+
+/* Ajustes Charles 2026-12-19 16h: respiro cases recentes + icones sem medo */
+.recent .case{padding:24px}
+.recent .case .tag{display:block;margin:20px 4px 0}
+.recent .case h3{margin:12px 4px 0}
+.recent .case-ctx{margin:10px 4px 4px}
+.work-top{display:flex;align-items:center;justify-content:space-between}
+.work-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:var(--blue);color:#fff}
+.work-ic svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.recent .case{padding:20px}}
+.recent .case .tag{width:fit-content}
