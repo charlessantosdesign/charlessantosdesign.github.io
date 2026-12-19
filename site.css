@@ -132,3 +132,7 @@ body.dark header{background:#0E0E0E;border-bottom-color:#333}
 @media(max-width:800px){.hero{margin:12px;padding:36px 28px 150px;min-height:70vh}.hero-card{right:20px;left:20px;bottom:20px}}
 
 .faq>div,.faq-right>div,.faq-ask{border:0!important;outline:0!important;box-shadow:none!important}
+
+.fale{background:var(--lime);color:#0E0E0E;padding:10px 12px 10px 24px}
+.fale i{width:10px;height:10px;border-radius:50%;background:#0E0E0E;display:block}
+.fale b{background:#0E0E0E;color:#fff}
