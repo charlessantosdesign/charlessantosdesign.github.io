@@ -45,32 +45,27 @@ let imp=0;setInterval(()=>{const sl=document.querySelectorAll(".impact-slide"),d
 // Pills selecionaveis Fale com a gente
 document.querySelectorAll('#needpills button').forEach(function(p){p.setAttribute('aria-pressed',p.classList.contains('on')?'true':'false');p.addEventListener('click',function(){document.querySelectorAll('#needpills button').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false')});p.classList.add('on');p.setAttribute('aria-pressed','true')})});
 
-// Cases hover: outra imagem do mesmo projeto enquanto o mouse fica no card
+
+// Cases hover: imagem de dentro do proprio projeto enquanto o mouse fica no card
 (function(){
-  var alt={'autosafe-iv':'autosafe-sm-grade','autosafe-sm-grade':'autosafe-iv','agroyex-iv':'agroyex-sm-grade','agroyex-sm-grade':'agroyex-iv','inovation-iv':'inovation-sm-grade','inovation-sm-grade':'inovation-iv','mirage-fachada':'mirage-caminhao','mirage-caminhao':'mirage-fachada'};
+  var inside={
+    'autosafe-identidade-visual.html':'https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/4b66b1257588603.6ade39c42f569.png',
+    'agroyex-social-media.html':'https://www.figma.com/api/mcp/asset/71781a0b-0941-47be-b71c-4fcebc5b4c3a',
+    'inovation-tech-identidade-visual.html':'https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/906e7a257879673.6ae8e156d43b6.png',
+    'autosafe-social-media.html':'https://www.figma.com/api/mcp/asset/25a9e1b3-0190-4afb-b9bd-b7eeac9051e8',
+    'mirage-identidade-visual.html':'https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/0bade8154867451.638fadba80613.jpg',
+    'agroyex-identidade-visual.html':'https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/19c2f9255278109.6a9b7c6671120.png',
+    'inovation-tech-social-media.html':'https://www.figma.com/api/mcp/asset/2b16ca81-ef8c-4e66-8d97-2e258e55f88a'
+  };
   document.querySelectorAll('.case').forEach(function(card){
-    var img=card.querySelector('img'); if(!img||img.closest('.case-media'))return;
-    var m=(img.getAttribute('src')||'').match(/assets\/opt\/([a-z-]+)-(\d+)\.svg/); if(!m||!alt[m[1]])return;
+    var img=card.querySelector('img'); var href=(card.getAttribute('href')||'').split('/').pop();
+    if(!img||img.closest('.case-media')||!inside[href])return;
     var wrap=document.createElement('span'); wrap.className='case-media';
     img.parentNode.insertBefore(wrap,img); wrap.appendChild(img);
     var second=document.createElement('img'); second.className='case-alt'; second.alt=''; second.setAttribute('aria-hidden','true');
-    second.loading='lazy'; second.decoding='async';
-    second.src='assets/opt/'+alt[m[1]]+'-1024.svg';
-    second.srcset='assets/opt/'+alt[m[1]]+'-640.svg 640w, assets/opt/'+alt[m[1]]+'-1024.svg 1024w, assets/opt/'+alt[m[1]]+'-1600.svg 1600w';
-    second.sizes=img.sizes||'(max-width:800px) 92vw, 50vw';
+    second.loading='lazy'; second.decoding='async'; second.src=inside[href];
     wrap.appendChild(second);
     card.addEventListener('mouseenter',function(){second.loading='eager';});
     card.addEventListener('focus',function(){second.loading='eager';});
   });
 })();
-
-
-// Servicos: descricao e tags abaixo da linha ativa
-svcItems.forEach(function(b){
-  if(b.querySelector('.svc-inline'))return;
-  var inline=document.createElement('span'); inline.className='svc-inline';
-  var desc=document.createElement('span'); desc.className='svc-inline-desc'; desc.textContent=b.dataset.desc||'';
-  var tags=document.createElement('span'); tags.className='svc-inline-tags';
-  (b.dataset.tags||'').split(',').filter(Boolean).forEach(function(t){var tag=document.createElement('span');tag.className='tag';tag.textContent=t;tags.appendChild(tag);});
-  inline.appendChild(desc); inline.appendChild(tags); b.appendChild(inline);
-});
