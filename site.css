@@ -113,3 +113,8 @@ body.dark .fic{color:#F3F3F3}
 .faq-right p{max-height:0;overflow:hidden;padding:0 32px;color:#666;font-size:17px;line-height:1.6;transition:.45s;margin:0}
 .faq-right>div.open p{max-height:220px;padding-bottom:30px;color:#ccc}
 @media(max-width:800px){.faq{grid-template-columns:1fr}}
+
+body.dark #menu{background:#0E0E0E;color:#fff}
+body.dark #menu a{color:#fff}
+body.dark #menu .burger{color:#fff}
+body.dark header{background:#0E0E0E;border-bottom-color:#333}
