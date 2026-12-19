@@ -339,3 +339,14 @@ header .ball{width:40px!important;height:40px!important;flex:0 0 40px!important;
 header .ball svg{width:19px!important;height:19px!important;flex:none!important}
 header .burger2{width:40px!important;height:40px!important;flex:0 0 40px!important;box-sizing:border-box!important;padding:0!important}
 @media(max-width:900px){header{height:68px!important}header .logo{width:148px!important;flex-basis:148px!important}header .logo img{width:148px!important}}
+
+/* Modo escuro preto/cinza, sem navy (2026-12-19) */
+body.dark{--bg:#0E0E0E;--ink:#F3F3F3;--card:#1C1C1C;--mut:#AAAAAA;--line:#333333}
+body.dark header{background:#0E0E0E;border-bottom-color:#2A2A2A}
+body.dark .ball{background:#1C1C1C;border-color:#333333;color:#F3F3F3}
+body.dark .case,body.dark .clients div,body.dark .filter,body.dark .faq>div,body.dark .faq button,body.dark input,body.dark textarea,body.dark select,body.dark .case-detail>div{background:#1C1C1C;border-color:#2A2A2A;color:#F3F3F3}
+body.dark .faq>div.open{background:#242424;border-color:#333333;color:#FFFFFF}
+body.dark .blight,body.dark .bblack,body.dark .faq-ask,body.dark .faq-right>div,body.dark .work-grid>div{background:#1C1C1C;color:#F3F3F3}
+body.dark .formcard{background:#161616;border-color:#2A2A2A}
+body.dark .formcard input,body.dark .formcard select,body.dark .formcard textarea{background:#1C1C1C;border-color:#333333;color:#FFFFFF}
+body.dark .tag{background:#242424;color:#F3F3F3;border-color:#333333}
