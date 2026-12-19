@@ -1,8 +1,209 @@
-const langs=['PT','EN','ES'];let li=0;
-const dict={EN:{start:'Start a project',cases:'View cases'},ES:{start:'Empezar proyecto',cases:'Ver casos'},PT:{start:'Começar projeto',cases:'Ver cases'}};
+// Traducao PT/EN/ES de verdade: todos os textos visiveis, persiste na navegacao
+const I18N={
+"Começar projeto":["Start a project","Empezar proyecto"],"COMEÇAR PROJETO":["START A PROJECT","EMPEZAR PROYECTO"],
+"Início":["Home","Inicio"],"Sobre":["About","Sobre"],"mim":["me","mí"],"Cases":["Cases","Casos"],"Metodologia":["Methodology","Metodología"],"Fale com a gente":["Talk to us","Hablemos"],
+"Modo escuro":["Dark mode","Modo oscuro"],"Idioma":["Language","Idioma"],"Fechar menu":["Close menu","Cerrar menú"],"Menu":["Menu","Menú"],
+"● IDENTIDADE VISUAL · SOCIAL MEDIA":["● VISUAL IDENTITY · SOCIAL MEDIA","● IDENTIDAD VISUAL · REDES SOCIALES"],
+"Identidade visual e":["Visual identity and","Identidad visual y"],"social media para":["social media for","redes sociales para"],"marcas que precisam":["brands that need","marcas que necesitan"],"ser lembradas.":["to be remembered.","ser recordadas."],
+"Estratégia e design com intenção.":["Strategy and design with intention.","Estrategia y diseño con intención."],
+"+8 anos":["+8 years","+8 años"],"de experiência":["of experience","de experiencia"],"16 projetos":["16 projects","16 proyectos"],"de identidade e social":["in identity and social","de identidad y social"],
+"5 semanas":["5 weeks","5 semanas"],"de processo claro":["of clear process","de proceso claro"],"Agenda aberta":["Open schedule","Agenda abierta"],"para novos projetos":["for new projects","para nuevos proyectos"],
+"Fale com o Charles":["Talk to Charles","Habla con Charles"],"Designer gráfico · Diretor de arte":["Graphic designer · Art director","Diseñador gráfico · Director de arte"],
+"O que eu faço":["What I do","Lo que hago"],"Identidade Visual":["Visual Identity","Identidad Visual"],"Identidade que vira sistema.":["Identity that becomes a system.","Identidad que se vuelve sistema."],
+"Social Media":["Social Media","Redes Sociales"],"Social que mantém presença toda semana.":["Social that keeps presence every week.","Social que mantiene presencia cada semana."],
+"Direção de arte":["Art direction","Dirección de arte"],"Campanhas com hierarquia e intenção.":["Campaigns with hierarchy and intention.","Campañas con jerarquía e intención."],
+"SAIBA MAIS":["LEARN MORE","SABER MÁS"],"Cases recentes":["Recent cases","Casos recientes"],"VER TODOS":["SEE ALL","VER TODOS"],
+"Identidade Visual · Seguros":["Visual Identity · Insurance","Identidad Visual · Seguros"],"Identidade Visual · Construção":["Visual Identity · Construction","Identidad Visual · Construcción"],
+"Social Media · Agro":["Social Media · Agribusiness","Redes Sociales · Agro"],"Seguro sem burocracia, fácil de lembrar.":["Insurance without bureaucracy, easy to remember.","Seguro sin burocracia, fácil de recordar."],
+"Presença sóbria e reconhecível.":["Sober, recognizable presence.","Presencia sobria y reconocible."],"Dado técnico em conteúdo direto.":["Technical data in direct content.","Dato técnico en contenido directo."],
+"Agroyex — Social":["Agroyex — Social","Agroyex — Social"],"AutoSafe — Social":["AutoSafe — Social","AutoSafe — Social"],"Inovation Tech — Social":["Inovation Tech — Social","Inovation Tech — Social"],
+"Serviços":["Services","Servicios"],"Da estratégia à aplicação, com força.":["From strategy to application, with strength.","De la estrategia a la aplicación, con fuerza."],
+"Estratégia & Posicionamento":["Strategy & Positioning","Estrategia y Posicionamiento"],"Direção de Arte Digital":["Digital Art Direction","Dirección de Arte Digital"],"Guidelines & Kit de Marca":["Guidelines & Brand Kit","Guías y Kit de Marca"],
+"Para quem a marca é e por que ela vence. Você recebe o posicionamento documentado.":["Who the brand is for and why it wins. You receive the documented positioning.","Para quién es la marca y por qué gana. Recibes el posicionamiento documentado."],
+"Logotipo, paleta e tipografia em sistema. Você recebe arquivos e regras de uso.":["Logo, palette and typography as a system. You receive files and usage rules.","Logotipo, paleta y tipografía en sistema. Recibes archivos y reglas de uso."],
+"Direção visual para ser reconhecida no feed, toda semana, na mesma linguagem.":["Visual direction to be recognized in the feed, every week, in the same language.","Dirección visual para ser reconocida en el feed, cada semana, en el mismo lenguaje."],
+"Campanhas com hierarquia clara, leitura rápida e acabamento consistente.":["Campaigns with clear hierarchy, fast reading and consistent finishing.","Campañas con jerarquía clara, lectura rápida y acabado consistente."],
+"Manual, templates e kit para sua equipe aplicar a marca sem depender de mim.":["Manual, templates and kit for your team to apply the brand without depending on me.","Manual, plantillas y kit para que tu equipo aplique la marca sin depender de mí."],
+"Pesquisa":["Research","Investigación"],"Análise de mercado":["Market analysis","Análisis de mercado"],"Estratégia":["Strategy","Estrategia"],"Posicionamento":["Positioning","Posicionamiento"],
+"Logotipo":["Logo","Logotipo"],"Paleta cromática":["Color palette","Paleta cromática"],"Tipografia":["Typography","Tipografía"],"Guia da Marca":["Brand Guide","Guía de Marca"],
+"Conteúdo":["Content","Contenido"],"Direção de arte":["Art direction","Dirección de arte"],"Carrosséis":["Carousels","Carruseles"],"Reels":["Reels","Reels"],
+"Campanhas":["Campaigns","Campañas"],"Peças digitais":["Digital pieces","Piezas digitales"],"Hierarquia":["Hierarchy","Jerarquía"],"Contraste":["Contrast","Contraste"],
+"Manual":["Manual","Manual"],"Aplicações":["Applications","Aplicaciones"],"Templates":["Templates","Plantillas"],"Sistema visual":["Visual system","Sistema visual"],
+"Experiência que":["Experience that","Experiencia que"],"se comprova":["proves itself","se comprueba"],"Números e marcas dos projetos.":["Numbers and brands from the projects.","Números y marcas de los proyectos."],
+"Meu impacto":["My impact","Mi impacto"],"anos de experiência.":["years of experience.","años de experiencia."],"fases em cerca de 5 semanas.":["phases in about 5 weeks.","fases en cerca de 5 semanas."],
+"projetos entregues.":["projects delivered.","proyectos entregados."],"E a próxima pode ser a sua":["And the next one could be yours","Y la próxima puede ser la tuya"],"Vamos conversar":["Let's talk","Hablemos"],
+"Sem medo,":["No fear,","Sin miedo,"],"sem ruído.":["no noise.","sin ruido."],"Fala direto comigo":["Talk directly to me","Hablas directo conmigo"],
+"Sem intermediário, sem telefone sem fio.":["No middleman, no broken telephone.","Sin intermediario, sin teléfono descompuesto."],
+"Resposta em 1 dia útil":["Reply within 1 business day","Respuesta en 1 día hábil"],"Você sabe onde o projeto está.":["You know where the project stands.","Sabes dónde está el proyecto."],
+"Revisões com propósito":["Revisions with purpose","Revisiones con propósito"],"Ajuste com motivo, não por achismo.":["Adjustments with a reason, not guesswork.","Ajuste con motivo, no por corazonada."],
+"Arquivos sob seu controle":["Files under your control","Archivos bajo tu control"],"Arquivos, guidelines e kit prontos.":["Files, guidelines and kit ready.","Archivos, guías y kit listos."],
+"Fortaleza, remoto. 4 fases, cerca de 5 semanas.":["Fortaleza, remote. 4 phases, about 5 weeks.","Fortaleza, remoto. 4 fases, cerca de 5 semanas."],
+"● DÚVIDAS":["● QUESTIONS","● DUDAS"],"Tire suas dúvidas.":["Get your questions answered.","Resuelve tus dudas."],"Ainda tem alguma pergunta?":["Still have a question?","¿Aún tienes alguna pregunta?"],
+"FALE COMIGO":["TALK TO ME","HABLA CONMIGO"],"Quanto tempo leva um projeto de identidade visual?":["How long does a visual identity project take?","¿Cuánto tarda un proyecto de identidad visual?"],
+"Algumas semanas: descoberta, conceito, refinamento e entrega.":["A few weeks: discovery, concept, refinement and delivery.","Algunas semanas: descubrimiento, concepto, refinamiento y entrega."],
+"O que está incluso na entrega?":["What is included in the delivery?","¿Qué está incluido en la entrega?"],"Logotipo, paleta, tipografia e arquivos.":["Logo, palette, typography and files.","Logotipo, paleta, tipografía y archivos."],
+"Você atende clientes fora de Fortaleza?":["Do you serve clients outside Fortaleza?","¿Atiendes clientes fuera de Fortaleza?"],"Sim, remoto para todo o Brasil.":["Yes, remotely for all of Brazil.","Sí, remoto para todo Brasil."],
+"Já tenho uma marca. Você faz reposicionamento?":["I already have a brand. Do you do repositioning?","Ya tengo una marca. ¿Haces reposicionamiento?"],"Sim, com estratégia.":["Yes, with strategy.","Sí, con estrategia."],
+"Como começamos?":["How do we start?","¿Cómo empezamos?"],"Pelo botão ou pelo e-mail.":["Through the button or by email.","Por el botón o por el correo."],
+"FIQUE CONECTADO":["STAY CONNECTED","MANTENTE CONECTADO"],"NAVEGAÇÃO":["NAVIGATION","NAVEGACIÓN"],"REDES":["SOCIAL","REDES"],
+"© 2026 Charles Santos — Fortaleza, Brasil":["© 2026 Charles Santos — Fortaleza, Brazil","© 2026 Charles Santos — Fortaleza, Brasil"],
+"PROJETOS":["PROJECTS","PROYECTOS"],"Problema e resultado em duas linhas.":["Problem and result in two lines.","Problema y resultado en dos líneas."],"Todos":["All","Todos"],
+"Cases.":["Cases.","Casos."],"Cases — Charles Santos":["Cases — Charles Santos","Casos — Charles Santos"],"Início — Charles Santos":["Home — Charles Santos","Inicio — Charles Santos"],
+"Sobre — Charles Santos":["About — Charles Santos","Sobre mí — Charles Santos"],"Metodologia — Charles Santos":["Methodology — Charles Santos","Metodología — Charles Santos"],
+"Fale com a gente — Charles Santos":["Talk to us — Charles Santos","Hablemos — Charles Santos"],
+"Quem está por trás":["Who is behind it","Quién está detrás"],"Designer gráfico":["Graphic designer","Diseñador gráfico"],
+"Design com":["Design with","Diseño con"],"estratégia e repertório":["strategy and repertoire","estrategia y repertorio"],"para marcas serem reconhecidas.":["for brands to be recognized.","para que las marcas sean reconocidas."],
+"Designer em Fortaleza, quase 10 anos de experiência.":["Designer in Fortaleza, almost 10 years of experience.","Diseñador en Fortaleza, casi 10 años de experiencia."],
+"Base":["Base","Base"],"Fortaleza, CE · Brasil":["Fortaleza, CE · Brazil","Fortaleza, CE · Brasil"],"atendimento remoto para todo o Brasil":["remote service for all of Brazil","atención remota para todo Brasil"],
+"2 frentes":["2 fronts","2 frentes"],"de identidade visual e social media":["of visual identity and social media","de identidad visual y redes sociales"],
+"Minha abordagem":["My approach","Mi enfoque"],"Como eu":["How I","Cómo"],"trabalho":["work","trabajo"],"Quatro fases, cerca de 5 semanas.":["Four phases, about 5 weeks.","Cuatro fases, cerca de 5 semanas."],
+"Semana 1":["Week 1","Semana 1"],"Semana 2":["Week 2","Semana 2"],"Semana 3":["Week 3","Semana 3"],"Semana 4":["Week 4","Semana 4"],"Semana 5":["Week 5","Semana 5"],"Semanas 3 e 4":["Weeks 3 and 4","Semanas 3 y 4"],
+"DESCOBERTA":["DISCOVERY","DESCUBRIMIENTO"],"DEFINIÇÃO":["DEFINITION","DEFINICIÓN"],"CRIAÇÃO":["CREATION","CREACIÓN"],"Criação":["Creation","Creación"],"DESENVOLVIMENTO":["DEVELOPMENT","DESARROLLO"],"ENTREGA":["DELIVERY","ENTREGA"],
+"Negócio, mercado e público primeiro.":["Business, market and audience first.","Negocio, mercado y público primero."],
+"Estratégia e conceito que guiam a identidade.":["Strategy and concept that guide the identity.","Estrategia y concepto que guían la identidad."],
+"Identidade testada nos usos reais.":["Identity tested in real uses.","Identidad probada en usos reales."],"Arquivos finais":["Final files","Archivos finales"],
+"Coleta de briefing":["Briefing collection","Recolección de briefing"],"Pesquisa de mercado":["Market research","Investigación de mercado"],"Personas":["Personas","Personas"],
+"Conceito criativo":["Creative concept","Concepto creativo"],"Refinamento":["Refinement","Refinamiento"],"Aplicações":["Applications","Aplicaciones"],"Kit de marca":["Brand kit","Kit de marca"],
+"Você aprova:":["You approve:","Tú apruebas:"],"Você recebe:":["You receive:","Tú recibes:"],
+"o briefing e as prioridades.":["the briefing and the priorities.","el briefing y las prioridades."],"mercado e público documentados.":["market and audience documented.","mercado y público documentados."],
+"a direção das decisões visuais.":["the direction of visual decisions.","la dirección de las decisiones visuales."],"posicionamento e conceito criativo.":["positioning and creative concept.","posicionamiento y concepto creativo."],
+"identidade refinada com você.":["identity refined with you.","identidad refinada contigo."],"sistema testado nos usos reais.":["system tested in real uses.","sistema probado en usos reales."],
+"a entrega final.":["the final delivery.","la entrega final."],"arquivos e kit prontos para usar.":["files and kit ready to use.","archivos y kit listos para usar."],
+"Vamos":["Let's","Vamos a"],"conversar.":["talk.","conversar."],"Conte sobre sua marca. Respondo em 1 dia útil.":["Tell me about your brand. I reply within 1 business day.","Cuéntame sobre tu marca. Respondo en 1 día hábil."],
+"Contato":["Contact","Contacto"],"E-mail":["Email","Correo"],"Fortaleza":["Fortaleza","Fortaleza"],
+"Conte sobre o seu projeto":["Tell me about your project","Cuéntame sobre tu proyecto"],"Seu nome":["Your name","Tu nombre"],"Empresa ou marca":["Company or brand","Empresa o marca"],
+"WhatsApp ou telefone":["WhatsApp or phone","WhatsApp o teléfono"],"Segmento":["Segment","Segmento"],"Quanto você pode investir no momento?":["How much can you invest right now?","¿Cuánto puedes invertir en este momento?"],
+"Até R$ 2,5 mil":["Up to R$ 2.5k","Hasta R$ 2,5 mil"],"R$ 2,5 mil a R$ 5 mil":["R$ 2.5k to R$ 5k","R$ 2,5 mil a R$ 5 mil"],"R$ 5 mil a R$ 10 mil":["R$ 5k to R$ 10k","R$ 5 mil a R$ 10 mil"],
+"R$ 10 mil a R$ 20 mil":["R$ 10k to R$ 20k","R$ 10 mil a R$ 20 mil"],"Acima de R$ 20 mil":["Above R$ 20k","Más de R$ 20 mil"],"Ainda não sei":["I don't know yet","Aún no lo sé"],
+"O que você precisa?":["What do you need?","¿Qué necesitas?"],"Os dois":["Both","Los dos"],"Outro":["Other","Otro"],"Mensagem":["Message","Mensaje"],"Enviar mensagem →":["Send message →","Enviar mensaje →"],
+"Respondo direto, sem robô.":["I reply directly, no robot.","Respondo directo, sin robot."],
+"Nome da marca":["Brand name","Nombre de la marca"],"Ex.: tecnologia, varejo, saúde":["E.g.: technology, retail, health","Ej.: tecnología, comercio, salud"],
+"Conte sobre a sua marca e o que você precisa":["Tell me about your brand and what you need","Cuéntame sobre tu marca y lo que necesitas"],
+"← Todos os projetos":["← All projects","← Todos los proyectos"],"← Voltar ao portfólio":["← Back to portfolio","← Volver al portafolio"],
+"Ver no Behance →":["View on Behance →","Ver en Behance →"],"Gostou do projeto? Vamos conversar.":["Liked the project? Let's talk.","¿Te gustó el proyecto? Hablemos."],
+"O problema":["The problem","El problema"],"O desafio":["The challenge","El desafío"],"O processo":["The process","El proceso"],"O resultado":["The result","El resultado"],"Entregáveis":["Deliverables","Entregables"],"O nome":["The name","El nombre"],"Marca":["Brand","Marca"],
+"Identidade Visual — Agro":["Visual Identity — Agribusiness","Identidad Visual — Agro"],"Identidade Visual — Seguro auto":["Visual Identity — Auto insurance","Identidad Visual — Seguro de auto"],
+"Identidade Visual — Tecnologia":["Visual Identity — Technology","Identidad Visual — Tecnología"],"Identidade Visual — Imobiliária":["Visual Identity — Real estate","Identidad Visual — Inmobiliaria"],
+"Social Media — Agro":["Social Media — Agribusiness","Redes Sociales — Agro"],"Social Media — Seguro auto":["Social Media — Auto insurance","Redes Sociales — Seguro de auto"],"Social Media — Tecnologia":["Social Media — Technology","Redes Sociales — Tecnología"],
+"Agro · Identidade Visual":["Agribusiness · Visual Identity","Agro · Identidad Visual"],"Agro · Social Media":["Agribusiness · Social Media","Agro · Redes Sociales"],
+"Seguros · Identidade Visual":["Insurance · Visual Identity","Seguros · Identidad Visual"],"Seguros · Social Media":["Insurance · Social Media","Seguros · Redes Sociales"],
+"Tecnologia · Identidade Visual":["Technology · Visual Identity","Tecnología · Identidad Visual"],"Tecnologia · Social Media":["Technology · Social Media","Tecnología · Redes Sociales"],
+"Construção · Identidade Visual · 2022":["Construction · Visual Identity · 2022","Construcción · Identidad Visual · 2022"],
+"Agroyex é um projeto fictício, estudo de caso.":["Agroyex is a fictional project, a case study.","Agroyex es un proyecto ficticio, estudio de caso."],
+"AutoSafe é um projeto fictício, estudo de caso.":["AutoSafe is a fictional project, a case study.","AutoSafe es un proyecto ficticio, estudio de caso."],
+"Agricultura de precisão, com app e painel web.":["Precision agriculture, with app and web dashboard.","Agricultura de precisión, con app y panel web."],
+"Marca técnica difícil de entender para quem vive o campo.":["Technical brand hard to understand for those who live the field.","Marca técnica difícil de entender para quien vive el campo."],
+"Pesquisa, naming e sistema visual unindo precisão e natureza.":["Research, naming and visual system uniting precision and nature.","Investigación, naming y sistema visual uniendo precisión y naturaleza."],
+"Identidade moderna e clara, pronta para app, painel e campo.":["Modern, clear identity, ready for app, dashboard and field.","Identidad moderna y clara, lista para app, panel y campo."],
+"Logotipo, paleta, tipografia, símbolo e diretrizes de uso.":["Logo, palette, typography, symbol and usage guidelines.","Logotipo, paleta, tipografía, símbolo y directrices de uso."],
+"Agro + -ex, de expertise.":["Agro + -ex, from expertise.","Agro + -ex, de expertise."],"Especialista e pioneira no agronegócio.":["Specialist and pioneer in agribusiness.","Especialista y pionera en el agronegocio."],
+"Precisão e natureza em um sistema.":["Precision and nature in one system.","Precisión y naturaleza en un sistema."],
+"Sensores e drones em um só lugar: dado técnico vira decisão simples no campo.":["Sensors and drones in one place: technical data becomes a simple decision in the field.","Sensores y drones en un solo lugar: el dato técnico se vuelve decisión simple en el campo."],
+"Precisão e natureza: petróleo, verde e tecnologia.":["Precision and nature: petrol, green and technology.","Precisión y naturaleza: petróleo, verde y tecnología."],
+"Marca moderna e técnica, fácil para quem vive o campo.":["Modern, technical brand, easy for those who live the field.","Marca moderna y técnica, fácil para quien vive el campo."],
+"Dados de sensores e lavoura em linguagem técnica demais.":["Sensor and crop data in overly technical language.","Datos de sensores y cultivo en lenguaje demasiado técnico."],
+"Direção visual e sistema de posts traduzindo dado em decisão.":["Visual direction and post system translating data into decisions.","Dirección visual y sistema de posts traduciendo datos en decisión."],
+"Dado técnico da lavoura em conteúdo direto para o produtor.":["Technical crop data in direct content for the producer.","Dato técnico del cultivo en contenido directo para el productor."],
+"Posts, templates e direção de arte social.":["Posts, templates and social art direction.","Posts, plantillas y dirección de arte social."],
+"Seguradora 100% digital, da cotação ao sinistro.":["100% digital insurer, from quote to claim.","Aseguradora 100% digital, de la cotización al siniestro."],
+"Seguro percebido como fila, papelada e burocracia.":["Insurance perceived as queues, paperwork and bureaucracy.","Seguro percibido como fila, papeleo y burocracia."],
+"Automotivo + proteção, fácil de lembrar.":["Automotive + protection, easy to remember.","Automotriz + protección, fácil de recordar."],
+"Marca humana, simples e fácil de lembrar.":["Human brand, simple and easy to remember.","Marca humana, simple y fácil de recordar."],
+"Burocracia virou marca fácil de lembrar.":["Bureaucracy became an easy-to-remember brand.","La burocracia se volvió una marca fácil de recordar."],
+"Logotipo, sistema visual e aplicações da marca.":["Logo, visual system and brand applications.","Logotipo, sistema visual y aplicaciones de la marca."],
+"Tensão do imprevisto, simplicidade do app.":["Tension of the unexpected, simplicity of the app.","Tensión del imprevisto, simplicidad de la app."],
+"A tensão do imprevisto e a simplicidade do celular.":["The tension of the unexpected and the simplicity of the phone.","La tensión del imprevisto y la simplicidad del celular."],
+"Seguro tão simples quanto abrir um app.":["Insurance as simple as opening an app.","Seguro tan simple como abrir una app."],
+"Cobertura, assistência e sinistro em texto técnico.":["Coverage, assistance and claims in technical text.","Cobertura, asistencia y siniestro en texto técnico."],
+"Sistema de conteúdo visual claro para o motorista comum.":["Clear visual content system for the everyday driver.","Sistema de contenido visual claro para el conductor común."],
+"Cobertura e sinistro em conteúdo direto para quem dirige.":["Coverage and claims in direct content for those who drive.","Cobertura y siniestro en contenido directo para quien conduce."],
+"Coletânea de posts, templates e direção visual.":["Collection of posts, templates and visual direction.","Colección de posts, plantillas y dirección visual."],
+"Língua do motorista, credibilidade de seguradora.":["The driver's language, an insurer's credibility.","Lenguaje del conductor, credibilidad de aseguradora."],
+"Tecnologia e marketing em um só lugar.":["Technology and marketing in one place.","Tecnología y marketing en un solo lugar."],
+"Serviço técnico distante de quem decide.":["Technical service distant from decision-makers.","Servicio técnico distante de quien decide."],
+"Inovação + tecnologia, fácil de lembrar.":["Innovation + technology, easy to remember.","Innovación + tecnología, fácil de recordar."],
+"Inovadora sem ser fria, com confiança.":["Innovative without being cold, with confidence.","Innovadora sin ser fría, con confianza."],
+"Tecnologia fria virou marca confiável.":["Cold technology became a trustworthy brand.","La tecnología fría se volvió una marca confiable."],
+"Logotipo, paleta, tipografia e sistema de aplicações.":["Logo, palette, typography and application system.","Logotipo, paleta, tipografía y sistema de aplicaciones."],
+"Símbolo em grade 7x7 das iniciais I e T, azuis e fotografia real.":["Symbol in a 7x7 grid from the initials I and T, blues and real photography.","Símbolo en grilla 7x7 de las iniciales I y T, azules y fotografía real."],
+"Símbolo em grade 7x7, azuis e fotografia real de pessoas.":["Symbol in a 7x7 grid, blues and real photography of people.","Símbolo en grilla 7x7, azules y fotografía real de personas."],
+"A ponte entre tecnologia e comunicação.":["The bridge between technology and communication.","El puente entre tecnología y comunicación."],
+"Precisão da tecnologia, força da comunicação.":["Precision of technology, strength of communication.","Precisión de la tecnología, fuerza de la comunicación."],
+"Marca inovadora sem perder confiança de quem decide.":["Innovative brand without losing decision-makers' trust.","Marca innovadora sin perder la confianza de quien decide."],
+"Conteúdo que traduz software e marketing em benefício claro.":["Content that translates software and marketing into clear benefit.","Contenido que traduce software y marketing en beneficio claro."],
+"Linguagem técnica virou conteúdo claro.":["Technical language became clear content.","El lenguaje técnico se volvió contenido claro."],
+"Presença consistente e fácil de entender.":["Consistent presence, easy to understand.","Presencia consistente y fácil de entender."],
+"Grade de posts, templates e direção de arte social.":["Post grid, templates and social art direction.","Grilla de posts, plantillas y dirección de arte social."],
+"Construtora australiana, construções inteligentes e sustentáveis.":["Australian builder, smart and sustainable constructions.","Constructora australiana, construcciones inteligentes y sostenibles."],
+"Construtora em mercado competitivo e saturado.":["Builder in a competitive, saturated market.","Constructora en un mercado competitivo y saturado."],
+"Como se destacar em um mercado tão competitivo?":["How to stand out in such a competitive market?","¿Cómo destacarse en un mercado tan competitivo?"],
+"Minimalismo e fotografia transmitindo segurança e modernidade.":["Minimalism and photography conveying safety and modernity.","Minimalismo y fotografía transmitiendo seguridad y modernidad."],
+"Identidade sóbria em mercado saturado.":["Sober identity in a saturated market.","Identidad sobria en un mercado saturado."],
+"Logotipo, sistema visual, fotografia e diretrizes.":["Logo, visual system, photography and guidelines.","Logotipo, sistema visual, fotografía y directrices."],
+"Cliente: Mirage Company | Projeto de Identidade Visual | 2022 | Design & Direção: Charles Santos":["Client: Mirage Company | Visual Identity Project | 2022 | Design & Direction: Charles Santos","Cliente: Mirage Company | Proyecto de Identidad Visual | 2022 | Diseño y Dirección: Charles Santos"],
+"Fotografia real ao lado do digital, sempre através das pessoas.":["Real photography beside the digital, always through people.","Fotografía real junto a lo digital, siempre a través de las personas."],
+"Sóbria, direta e transparente: segurança e simplicidade.":["Sober, direct and transparent: safety and simplicity.","Sobria, directa y transparente: seguridad y simplicidad."],
+"Identidade sóbria, direta e transparente.":["Sober, direct and transparent identity.","Identidad sobria, directa y transparente."],
+"Presença digital consistente e fácil de entender.":["Consistent digital presence, easy to understand.","Presencia digital consistente y fácil de entender."],
+"Conteúdo direto, reconhecível e consistente no feed.":["Direct, recognizable and consistent content in the feed.","Contenido directo, reconocible y consistente en el feed."],
+"Presença consistente que explica sem assustar.":["Consistent presence that explains without scaring.","Presencia consistente que explica sin asustar."],
+"Serviço técnico em conteúdo direto para quem decide.":["Technical service in direct content for decision-makers.","Servicio técnico en contenido directo para quien decide."],
+"Guia e kit de marca organizados.":["Organized brand guide and kit.","Guía y kit de marca organizados."],
+"Direto com quem decide: estratégia antes do desenho.":["Direct with decision-makers: strategy before design.","Directo con quien decide: estrategia antes del diseño."],
+"Dado técnico virou conteúdo direto.":["Technical data became direct content.","El dato técnico se volvió contenido directo."],
+"Tecnologia precisa, mas fria e genérica.":["Precise technology, but cold and generic.","Tecnología precisa, pero fría y genérica."],
+"Esta página mudou para":["This page moved to","Esta página cambió a"]
+};
+const MANIFESTO={PT:null,EN:["A","beautiful","brand","is","not","enough.","It","must","say","who","you","are","and","why","choose you."],ES:["Una","marca","bonita","no","basta.","Debe","decir","quién","eres","y","por","qué","elegirte."]};
+let curLang=localStorage.getItem('cs-lang')||'PT'; if(!['PT','EN','ES'].includes(curLang))curLang='PT';
+const origText=new WeakMap(), origAttr=new WeakMap();
+function tr(s,L){if(L==='PT')return s;const e=I18N[s];return e?e[L==='EN'?0:1]:s}
+function applyLang(L){
+  curLang=L; localStorage.setItem('cs-lang',L);
+  document.documentElement.lang=L==='PT'?'pt-BR':L==='EN'?'en':'es';
+  const walker=document.createTreeWalker(document,NodeFilter.SHOW_TEXT);
+  const nodes=[]; while(walker.nextNode())nodes.push(walker.currentNode);
+  nodes.forEach(n=>{
+    if(n.parentElement&&n.parentElement.closest('.manifesto'))return;
+    if(!origText.has(n))origText.set(n,n.nodeValue);
+    const orig=origText.get(n), key=orig.trim();
+    if(!key)return;
+    n.nodeValue=orig.replace(key,tr(key,L));
+  });
+  document.querySelectorAll('[placeholder],[aria-label],[title],[data-desc],[data-tags]').forEach(el=>{
+    if(!origAttr.has(el))origAttr.set(el,{});
+    const store=origAttr.get(el);
+    ['placeholder','aria-label','title','data-desc','data-tags'].forEach(a=>{
+      if(!el.hasAttribute(a))return;
+      if(!(a in store))store[a]=el.getAttribute(a);
+      const orig=store[a];
+      el.setAttribute(a, a==='data-tags'?orig.split(',').map(t=>tr(t.trim(),L)).join(','):tr(orig,L));
+    });
+  });
+  // servicos: texto gerado acompanha o data-desc traduzido
+  document.querySelectorAll('.svc-item').forEach(b=>{
+    const d=b.querySelector('.svc-inline-desc'); if(d&&b.dataset.desc)d.textContent=b.dataset.desc;
+    const tags=b.querySelectorAll('.svc-inline-tags .tag');
+    if(tags.length&&b.dataset.tags)b.dataset.tags.split(',').forEach((t,i)=>{if(tags[i])tags[i].textContent=t.trim()});
+  });
+  // manifesto palavra a palavra
+  const spans=document.querySelectorAll('.manifesto span');
+  if(spans.length){
+    if(!origAttr.has(spans[0].parentElement))origAttr.set(spans[0].parentElement,{words:[...spans].map(s=>s.textContent)});
+    const pt=origAttr.get(spans[0].parentElement).words;
+    const arr=L==='PT'?pt:MANIFESTO[L];
+    spans.forEach((s,i)=>{s.textContent=arr[i]||'';s.style.display=arr[i]?'':'none'});
+    if(L==='EN'&&spans.length<arr.length){/* ultima palavra junta na anterior */}
+  }
+  document.querySelectorAll('.langmenu button,.menu-langs button').forEach(x=>x.classList.toggle('on',x.dataset.lang===L));
+  document.querySelectorAll('.lang').forEach(x=>x.title=L);
+  document.querySelectorAll('#menu a[href="sobre.html"]').forEach(a=>{if(L==='ES')a.textContent='Sobre mí'});
+}
 document.querySelectorAll('.lang').forEach(b=>b.onclick=e=>{e.stopPropagation();b.parentElement.querySelector('.langmenu').classList.toggle('open')});
-document.querySelectorAll('.langmenu button,.menu-langs button').forEach(b=>b.onclick=()=>{const L=b.dataset.lang;document.querySelectorAll('.langmenu button,.menu-langs button').forEach(x=>x.classList.toggle('on',x.dataset.lang===L));document.querySelectorAll('.lang').forEach(x=>x.title=L);document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(dict[L][k])e.textContent=dict[L][k]});const lm=b.closest('.langmenu');if(lm)lm.classList.remove('open')});
+document.querySelectorAll('.langmenu button,.menu-langs button').forEach(b=>b.onclick=()=>{applyLang(b.dataset.lang);const lm=b.closest('.langmenu');if(lm)lm.classList.remove('open')});
 document.addEventListener('click',()=>document.querySelectorAll('.langmenu').forEach(m=>m.classList.remove('open')));
+applyLang(curLang);
+
 if(localStorage.getItem('cs-theme')==='dark')document.body.classList.add('dark');
 document.querySelectorAll('.theme').forEach(b=>b.onclick=()=>{document.body.classList.toggle('dark');localStorage.setItem('cs-theme',document.body.classList.contains('dark')?'dark':'light')});
 const menu=document.getElementById('menu');
