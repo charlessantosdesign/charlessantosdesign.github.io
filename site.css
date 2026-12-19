@@ -236,3 +236,7 @@ body.dark header .cta{background:#F3F3F3;color:#0E0E0E}
 /* leitura capa: texto escuro sobre parte clara */
 .hero h1{background:linear-gradient(92deg,#061A3D 0%,#0B2A6B 45%,#146CFC 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .hero-label{color:#0B2A6B}.hero-sub{color:#162542;font-weight:500}
+/* rebarba capa correção definitiva: sem sombra/borda, fundo sólido preto atrás */
+.hero{border:0!important;outline:0!important;box-shadow:none!important;background-color:#000;background-clip:border-box;isolation:isolate;transform:translateZ(0)}
+.hero h1{background:none;-webkit-text-fill-color:#fff;color:#fff}
+.hero-label{color:#C4F84B}.hero-sub{color:#fff}
