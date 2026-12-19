@@ -437,3 +437,28 @@ body.dark .formcard select{background-image:url("data:image/svg+xml,%3Csvg xmlns
 
 /* Servicos: texto visivel abaixo do titulo no hover */
 .svc-item:hover .svc-inline,.svc-item:focus-visible .svc-inline{max-height:320px;opacity:1;transform:none;margin-top:16px}
+
+/* Duvidas: nova opcao simples, linhas em vez de cards */
+.faq{grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start}
+.faq-ask{background:transparent!important;padding:0;margin-top:40px}
+.faq-ask p{color:#666}body.dark .faq-ask p{color:#AAA}
+.faq-right>div{background:transparent!important;border-bottom:1px solid #DDD!important;border-radius:0;margin:0;box-shadow:none!important}
+body.dark .faq-right>div{border-bottom-color:#2A2A2A!important}
+.faq-right>div:first-child{border-top:1px solid #DDD}body.dark .faq-right>div:first-child{border-top-color:#2A2A2A}
+.faq-right button{padding:28px 4px;font-size:24px;letter-spacing:-.02em;transition:transform .35s cubic-bezier(.22,1,.36,1),color .25s}
+.faq-right>div:hover button{transform:translateX(8px)}
+.faq-right .fnum{display:block;font:800 13px Inter,sans-serif;color:var(--blue);min-width:28px}
+.faq-right .fq{flex:1}
+.faq-right .fic{width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center;border:1px solid #DDD;border-radius:50%;font-weight:400;transition:transform .4s cubic-bezier(.22,1,.36,1),background .25s,color .25s}
+body.dark .faq-right .fic{border-color:#333}
+.faq-right>div.open{background:transparent!important;color:inherit}
+.faq-right>div.open .fic{transform:rotate(45deg);background:#0E0E0E;color:#fff;border-color:#0E0E0E}
+body.dark .faq-right>div.open .fic{background:#F3F3F3;color:#0E0E0E;border-color:#F3F3F3}
+.faq-right p{padding:0 52px 0 52px;opacity:0;transform:translateY(-6px);transition:max-height .5s cubic-bezier(.22,1,.36,1),padding .5s,opacity .4s,transform .45s}
+.faq-right>div.open p{max-height:240px;padding-bottom:32px;opacity:1;transform:none;color:#666}
+body.dark .faq-right>div.open p{color:#AAA}
+@media(max-width:800px){.faq{gap:32px}.faq-right button{font-size:20px;padding:22px 2px}.faq-right p{padding-left:48px;padding-right:4px}}
+@media(prefers-reduced-motion:reduce){.faq-right button,.faq-right p,.faq-right .fic{transition:none}}
+.work-grid>div{transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s ease}
+.work-grid>div:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(0,0,0,.12)}
+@media(prefers-reduced-motion:reduce){.work-grid>div{transition:none}.work-grid>div:hover{transform:none}}
