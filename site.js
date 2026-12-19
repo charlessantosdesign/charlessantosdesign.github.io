@@ -83,3 +83,14 @@ document.querySelectorAll('.svc-item').forEach(function(b){
   }
   b.appendChild(wrap);
 });
+
+// Animacao sutil: elementos surgem ao entrar na tela
+(function(){
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var els=document.querySelectorAll('section h2,.case,.work-grid>div,.faq-right>div,.grid3>div,.fase,.clients>div,.formcard,.pagehead h1');
+  if(!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el,i){el.classList.add('reveal');el.style.transitionDelay=(i%3)*70+'ms';io.observe(el);});
+})();
