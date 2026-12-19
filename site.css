@@ -355,3 +355,8 @@ body.dark .tag{background:#242424;color:#F3F3F3;border-color:#333333}
 footer{overflow:hidden;padding-bottom:0}
 .foot-giant{font-size:clamp(72px,13.5vw,196px);font-weight:800;letter-spacing:-.045em;line-height:.78;color:#FFFFFF;white-space:nowrap;margin:72px 0 0;transform:translateY(22%)}
 @media(max-width:900px){.foot-giant{font-size:15vw;margin-top:48px}}
+
+/* Select investimento mesmo estilo dos campos */
+.formcard input,.formcard select{height:56px}
+.formcard select{appearance:none;-webkit-appearance:none;padding-right:48px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%230E0E0E' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center;cursor:pointer}
+body.dark .formcard select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23F3F3F3' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")}
