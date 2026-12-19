@@ -306,3 +306,14 @@ body.dark .fase-extra p{background:#242424}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 @media(max-width:900px){.recent .cases,.work-grid,.case-detail,.fase-extra{grid-template-columns:1fr}.workwith h2{font-size:42px}.case-detail{padding:40px 24px}.hero-proof li{font-size:14px;padding:8px 14px}}
 @media(prefers-reduced-motion:reduce){.hero{animation:none}.manifesto span{transition:none}}
+
+/* Rodape como no Figma (ajuste Charles 2026-12-19) */
+footer{background:#0E0E0E;padding:72px 96px 72px;border-radius:0;min-height:520px}
+.logo-simbolo{display:block;width:66px;height:65px;overflow:hidden;margin:10px 0 38px}
+.logo-simbolo img{height:65px;width:auto;display:block}
+footer .cols{grid-template-columns:minmax(0,1.9fr) .55fr .45fr;gap:64px;margin-top:0;align-items:start}
+footer .cols>div:nth-child(2),footer .cols>div:nth-child(3){margin-top:-113px}
+footer .label{color:#5A5A5A;font-size:15px;font-weight:700;letter-spacing:0;margin:0 0 22px}
+footer .mail{font-size:40px;font-weight:800;letter-spacing:-.5px}
+footer .cols a:not(.mail){color:#F3F3F3;font-size:20px;margin:0 0 18px;line-height:1.2}
+@media(max-width:900px){footer{padding:48px 24px;min-height:0}footer .cols{grid-template-columns:1fr;gap:40px}footer .cols>div:nth-child(2),footer .cols>div:nth-child(3){margin-top:0}footer .mail{font-size:clamp(18px,5.4vw,28px)}}
