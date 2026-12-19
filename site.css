@@ -422,3 +422,15 @@ body.dark .formcard select{background-image:url("data:image/svg+xml,%3Csvg xmlns
 /* Pulso uma vez, segura ate retirar o mouse */
 .case:hover,.case:focus-visible{animation:casePulseOnce .75s cubic-bezier(.22,1,.36,1) both}
 @keyframes casePulseOnce{0%{transform:translateY(0) scale(1);box-shadow:0 0 0 rgba(20,108,252,0)}45%{transform:translateY(-8px) scale(1.025);box-shadow:0 30px 60px rgba(20,108,252,.24)}100%{transform:translateY(-6px) scale(1.02);box-shadow:0 26px 56px rgba(20,108,252,.22)}}
+
+
+/* Capa linha a linha, sutil */
+.hero h1.hero-lines{animation:none}
+.hero-lines .hl{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
+.hero-lines .hl>span{display:block;animation:heroLine .95s cubic-bezier(.22,1,.36,1) both}
+.hero-lines .hl:nth-child(1)>span{animation-delay:.10s}
+.hero-lines .hl:nth-child(2)>span{animation-delay:.22s}
+.hero-lines .hl:nth-child(3)>span{animation-delay:.34s}
+.hero-lines .hl:nth-child(4)>span{animation-delay:.46s}
+@keyframes heroLine{from{opacity:0;transform:translateY(105%)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.hero-lines .hl>span{animation:none}}
