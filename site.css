@@ -246,3 +246,28 @@ body.dark header .cta{background:#F3F3F3;color:#0E0E0E}
 /* rebarba imagem Serviços + capa sem foto 2026-12-18: recorte 8px cada lado */
 .svc-view img,.case img{clip-path:inset(8px round 14px)}
 .hero-card img{clip-path:inset(2px round 14px)}
+
+/* Metodologia refinada Fixgu, azul sem lime 2026-12-18 */
+.metod{background:#0E0E0E;color:#fff;border-radius:40px;margin:0 24px 24px;padding:72px}
+.metod .pill{background:transparent;border:1.5px solid #333;color:#fff}
+.metod .pill i{background:#146CFC}
+.metod .pagehead h1{color:#fff}
+.metod .pagehead h1 em{color:#6FB1FF;font-style:normal}
+.metod .apoio{color:#aaa}
+.metod .weekpills button{border-color:#444;color:#fff}
+.metod .weekpills button:hover{background:#146CFC;border-color:#146CFC;color:#fff}
+.metod .weekpills button.on{background:#146CFC;border-color:#146CFC;color:#fff}
+.metod .fase .fhead{background:#1C1C1C;color:#fff}
+.metod .fase .fnum{background:#146CFC;color:#fff}
+.metod .fase:nth-child(odd) .fnum,.metod .fase:nth-child(even) .fnum{color:#fff}
+.metod .fase.open{border-color:#fff}
+.metod .fase.open .fhead{background:#fff;color:#0E0E0E}
+.metod .fase.open .fsem{color:#888}
+.metod .fbody{background:#fff}
+.metod .ftags span{border-color:#0E0E0E;color:#0E0E0E}
+body.dark .metod .weekpills button.on{background:#146CFC;color:#fff;border-color:#146CFC}
+body.dark .metod .fase.open .fhead{background:#fff;color:#0E0E0E}
+body.dark .metod .fbody{background:#fff}
+body.dark .metod .fbody p{color:#555}
+body.dark .metod .ftags span{border-color:#0E0E0E;color:#0E0E0E}
+@media(max-width:900px){.metod{margin:0 12px 12px;padding:40px 24px}}
