@@ -652,3 +652,7 @@ h2{font-weight:800}
 section{position:relative}
 section+section::before{content:"";position:absolute;top:0;left:96px;right:96px;height:1px;background:var(--divider);pointer-events:none}
 @media(max-width:900px){section+section::before{left:20px;right:20px}}
+
+/* Manifesto: respiro maior e igual acima/abaixo (Charles 13:30) */
+section.manifesto-sec{padding-top:160px;padding-bottom:160px}
+@media(max-width:900px){section.manifesto-sec{padding-top:110px;padding-bottom:110px}}
