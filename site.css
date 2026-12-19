@@ -417,3 +417,8 @@ body.dark .formcard select{background-image:url("data:image/svg+xml,%3Csvg xmlns
 .hero h1{animation-delay:.12s}.hero-sub{animation-delay:.28s}.hero-proof{animation-delay:.42s}.hero-card{animation-delay:.56s}
 @keyframes heroRise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.hero-label,.hero h1,.hero-sub,.hero-proof,.hero-card{animation:none}}
+
+
+/* Pulso uma vez, segura ate retirar o mouse */
+.case:hover,.case:focus-visible{animation:casePulseOnce .75s cubic-bezier(.22,1,.36,1) both}
+@keyframes casePulseOnce{0%{transform:translateY(0) scale(1);box-shadow:0 0 0 rgba(20,108,252,0)}45%{transform:translateY(-8px) scale(1.025);box-shadow:0 30px 60px rgba(20,108,252,.24)}100%{transform:translateY(-6px) scale(1.02);box-shadow:0 26px 56px rgba(20,108,252,.22)}}
