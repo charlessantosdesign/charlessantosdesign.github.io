@@ -641,3 +641,6 @@ footer{overflow:hidden}
   header .logo img{height:27px!important}
   header .cta{width:112px!important;height:32px!important;flex-basis:112px!important;font-size:11.5px!important}
 }
+
+/* Titulo capa em 3 linhas (Charles 13:29) */
+@media(max-width:900px){.hero h1{font-size:clamp(21px,6vw,26px)!important;letter-spacing:-1px}}
