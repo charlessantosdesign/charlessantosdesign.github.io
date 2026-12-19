@@ -233,3 +233,6 @@ header .cta:hover{background:#146CFC}
 .burger2 span{width:28px;height:2px;border-radius:1px}
 body.dark header .cta{background:#F3F3F3;color:#0E0E0E}
 @media(max-width:900px){header{padding:16px 24px}}
+/* leitura capa: texto escuro sobre parte clara */
+.hero h1{background:linear-gradient(92deg,#061A3D 0%,#0B2A6B 45%,#146CFC 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.hero-label{color:#0B2A6B}.hero-sub{color:#162542;font-weight:500}
