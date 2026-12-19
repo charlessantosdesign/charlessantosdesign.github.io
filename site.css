@@ -377,3 +377,7 @@ body.dark .formcard select{background-image:url("data:image/svg+xml,%3Csvg xmlns
 .big-anim .line>span{animation:bigRise .9s cubic-bezier(.22,1,.36,1) both}
 .big-anim .line:nth-child(2)>span{animation-delay:.14s}
 @keyframes bigRise{from{transform:translateY(110%)}to{transform:translateY(0)}}
+
+/* Rodape vetor passando baixo e lados como print */
+.foot-giant{width:calc(100% + 192px + 8vw);margin:64px calc(-96px - 4vw) -1.6vw;transform:translateY(12%)}
+@media(max-width:900px){.foot-giant{width:calc(100% + 48px + 10vw);margin:40px calc(-24px - 5vw) -2vw;transform:translateY(12%)}}
