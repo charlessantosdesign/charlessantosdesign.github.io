@@ -896,3 +896,6 @@ iframe,video{pointer-events:none}
 
 .media-pair.asym{grid-template-columns:.82fr 1.18fr}
 @media(max-width:700px){.media-pair.asym{grid-template-columns:1fr}}
+
+.media-pair{align-items:start}.media-pair img{height:auto;object-fit:contain}
+@media(max-width:700px){.media-pair.asym{grid-template-columns:.82fr 1.18fr}}
