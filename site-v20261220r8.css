@@ -893,3 +893,6 @@ iframe,video{pointer-events:none}
 .behance-quote u{text-underline-offset:6px}
 .behance-quote small{display:block;margin-top:28px;color:#8A8A8A;font-size:14px}
 @media(max-width:700px){.behance-text{padding:44px 24px}.behance-quote{padding:64px 24px}}
+
+.media-pair.asym{grid-template-columns:.82fr 1.18fr}
+@media(max-width:700px){.media-pair.asym{grid-template-columns:1fr}}
