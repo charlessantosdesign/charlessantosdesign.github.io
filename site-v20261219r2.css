@@ -830,3 +830,7 @@ section h2,.svc-head h2,.workwith h2,.faq h2,.testimonials h2{margin-top:0;margi
 .sb-blue{background:#146CFC;color:#fff}.sb-lime{background:#C4F84B;color:#0E0E0E}.sb-navy{background:#162542;color:#fff}.sb-light{background:#fff;color:#0E0E0E;border:1px solid #E2E2E2}
 body.dark .sb-light{background:#1E1E1E;color:#F3F3F3}
 @media(max-width:640px){.sb b{font-size:48px}.sb{min-height:128px;padding:20px}}
+
+/* Select: uma seta so, claro e escuro (2026-12-20) */
+.formcard select{background-color:#fafafa;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%230E0E0E' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center;background-size:16px 16px}
+body.dark .formcard select{background-color:#1C1C1C;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23F3F3F3' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center;background-size:16px 16px;color:#FFFFFF}
