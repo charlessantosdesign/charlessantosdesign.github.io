@@ -315,15 +315,15 @@ document.querySelectorAll('#needpills button').forEach(function(p){p.setAttribut
 // Cases hover: imagem de dentro do proprio projeto enquanto o mouse fica no card
 (function(){
   var inside={
-    'autosafe-identidade-visual.html':'https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/4b66b1257588603.6ade39c42f569.png',
-    'agroyex-social-media.html':'https://www.figma.com/api/mcp/asset/71781a0b-0941-47be-b71c-4fcebc5b4c3a',
-    'inovation-tech-identidade-visual.html':'https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/906e7a257879673.6ae8e156d43b6.png',
-    'autosafe-social-media.html':'https://www.figma.com/api/mcp/asset/25a9e1b3-0190-4afb-b9bd-b7eeac9051e8',
+    'autosafe-identidade-visual.html':'assets/opt/autosafe-iv-b02-1024.svg',
+    'agroyex-social-media.html':'assets/opt/agroyex-sm-02-1024.svg',
+    'inovation-tech-identidade-visual.html':'assets/opt/inovation-iv-b02-1024.svg',
+    'autosafe-social-media.html':'assets/opt/autosafe-sm-02-1024.svg',
     'heymove-identidade-visual.html':'assets/opt/heymove-2-1024.svg',
     'el-deer-identidade-visual.html':'assets/opt/eldeer-2-1024.svg',
-    'mirage-identidade-visual.html':'https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/0bade8154867451.638fadba80613.jpg',
-    'agroyex-identidade-visual.html':'https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/19c2f9255278109.6a9b7c6671120.png',
-    'inovation-tech-social-media.html':'https://www.figma.com/api/mcp/asset/2b16ca81-ef8c-4e66-8d97-2e258e55f88a'
+    'mirage-identidade-visual.html':'assets/opt/mirage-b02-1024.svg',
+    'agroyex-identidade-visual.html':'assets/opt/agroyex-iv-b02-1024.svg',
+    'inovation-tech-social-media.html':'assets/opt/inovation-sm-02-1024.svg'
   };
   document.querySelectorAll('.case').forEach(function(card){
     var img=card.querySelector('img'); var href=(card.getAttribute('href')||'').split('/').pop();
