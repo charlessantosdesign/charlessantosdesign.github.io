@@ -3,19 +3,19 @@
 .mesh{position:fixed;inset:-20%;z-index:0;background:radial-gradient(60% 50% at 20% 80%,#5289ff 0%,transparent 60%),radial-gradient(55% 45% at 85% 15%,#173c69 0%,transparent 65%),radial-gradient(50% 60% at 70% 90%,#146cfc 0%,transparent 55%),linear-gradient(160deg,#5289ff,#040231 55%,#173c69);background-size:200% 200%,200% 200%,200% 200%,100% 100%;animation:mesh 14s ease-in-out infinite alternate}
 @keyframes mesh{0%{background-position:0% 100%,100% 0%,80% 100%,0 0;transform:scale(1) rotate(0)}50%{background-position:60% 40%,40% 60%,20% 30%,0 0}100%{background-position:100% 0%,0% 100%,0% 0%,0 0;transform:scale(1.08) rotate(2deg)}}
 @media(prefers-reduced-motion:reduce){.mesh{animation:none}}
-main{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding:40px 24px 36px}
-.foto{width:min(260px,66vw);height:min(260px,66vw);aspect-ratio:1;border-radius:32px;object-fit:cover;display:block}
-.social{display:flex;gap:16px;margin:28px 0 8px}
-.social a{width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.92);color:#162542;display:grid;place-items:center;text-decoration:none;transition:transform .2s,background .2s}
+main{position:relative;z-index:1;height:100dvh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;padding:clamp(18px,3.5dvh,40px) 24px clamp(16px,3dvh,36px);overflow:hidden}
+.foto{width:min(260px,62vw,29dvh);height:auto;aspect-ratio:1;border-radius:32px;object-fit:cover;display:block;flex:none}
+.social{display:flex;gap:16px;margin:clamp(14px,2.6dvh,28px) 0 4px;flex:none}
+.social a{width:64px;height:64px;flex:none;border-radius:50%;background:rgba(255,255,255,.92);color:#162542;display:grid;place-items:center;text-decoration:none;transition:transform .2s,background .2s}
 .social a:hover{transform:translateY(-2px);background:#fff}
-.social svg{width:24px;height:24px}
-.btns{width:min(440px,100%);display:flex;flex-direction:column;gap:16px;margin-top:24px}
-.btn{display:flex;align-items:center;justify-content:center;min-height:64px;padding:16px 24px;border-radius:20px;background:rgba(255,255,255,.92);color:#162542;font-weight:700;font-size:17px;text-decoration:none;text-align:center;transition:transform .2s,background .2s}
+.social svg{width:36px;height:36px;display:block}
+.btns{width:min(440px,100%);display:flex;flex-direction:column;gap:clamp(10px,1.6dvh,16px);margin-top:clamp(14px,2.4dvh,24px);flex:none}
+.btn{display:flex;align-items:center;justify-content:center;min-height:clamp(52px,7.2dvh,64px);padding:12px 24px;border-radius:20px;background:rgba(255,255,255,.92);color:#162542;font-weight:700;font-size:17px;text-decoration:none;text-align:center;transition:transform .2s,background .2s}
 .btn:hover{transform:translateY(-2px);background:#fff}
 @media(max-width:360px){.btn.email{font-size:14px;padding:16px 12px}}
 .btn.email{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(8px)}
-.logo{margin-top:auto;padding-top:48px;width:min(260px,70vw);height:auto;display:block}
-@media(min-width:900px){main{padding-top:64px}.foto{width:300px;height:300px}}
+.logo{margin-top:auto;padding-top:clamp(14px,2.5dvh,48px);width:min(240px,66vw);height:auto;display:block;flex:none}
+@media(min-width:900px){main{padding-top:clamp(28px,5dvh,64px)}.foto{width:min(300px,31dvh)}.social a{width:68px;height:68px}.social svg{width:38px;height:38px}}
 </style></head><body><div class="mesh" aria-hidden="true"></div><main>
 <img class="foto" src="assets/opt/charles-foto-640.svg" alt="Charles Santos" width="640" height="640">
 <nav class="social" aria-label="Redes sociais">
