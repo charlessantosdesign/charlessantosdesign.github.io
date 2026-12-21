@@ -12,6 +12,7 @@ main{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:c
 .btns{width:min(440px,100%);display:flex;flex-direction:column;gap:16px;margin-top:24px}
 .btn{display:flex;align-items:center;justify-content:center;min-height:64px;padding:16px 24px;border-radius:20px;background:rgba(255,255,255,.92);color:#162542;font-weight:700;font-size:17px;text-decoration:none;text-align:center;transition:transform .2s,background .2s}
 .btn:hover{transform:translateY(-2px);background:#fff}
+@media(max-width:360px){.btn.email{font-size:14px;padding:16px 12px}}
 .btn.email{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(8px)}
 .logo{margin-top:auto;padding-top:48px;width:min(260px,70vw);height:auto;display:block}
 @media(min-width:900px){main{padding-top:64px}.foto{width:300px;height:300px}}
@@ -19,8 +20,8 @@ main{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:c
 <img class="foto" src="assets/opt/charles-foto-640.svg" alt="Charles Santos" width="640" height="640">
 <nav class="social" aria-label="Redes sociais">
 <a href="https://instagram.com/charlessantos.design" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
-<a href="https://behance.net/charlessantosdesign" target="_blank" rel="noopener" aria-label="Behance"><svg viewBox="0 0 24 24" fill="currentColor"><text x="12" y="16" text-anchor="middle" font-size="10" font-weight="800" font-family="Inter,sans-serif">Bē</text></svg></a>
-<a href="https://linkedin.com/in/charlessantosdesign" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><text x="12" y="16" text-anchor="middle" font-size="10" font-weight="800" font-family="Inter,sans-serif">in</text></svg></a>
+<a href="https://behance.net/charlessantosdesign" target="_blank" rel="noopener" aria-label="Behance"><svg viewBox="0 0 24 24" fill="currentColor"><text x="12" y="16" text-anchor="middle" font-size="13" font-weight="800" font-family="Inter,sans-serif">Bē</text></svg></a>
+<a href="https://linkedin.com/in/charlessantosdesign" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><text x="12" y="16" text-anchor="middle" font-size="13" font-weight="800" font-family="Inter,sans-serif">in</text></svg></a>
 </nav>
 <div class="btns">
 <a class="btn" href="index.html">Site</a>
