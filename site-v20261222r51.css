@@ -1367,3 +1367,6 @@ footer .foot-social:hover .fs-ic *{color:#162542 !important}
 .metod .pagehead h1 em{color:#146CFC}
 .metod .fase .fnum{display:inline-flex;align-items:center;justify-content:center;width:68px;height:68px;padding:0;line-height:1;text-align:center;letter-spacing:0;flex:none}
 @media(max-width:800px){.metod .fase .fnum{width:60px;height:60px}}
+
+/* r51 Sobre: titulo sem italico, azul oficial */
+.sobre-title em{font-style:normal;color:#146CFC;white-space:nowrap}
