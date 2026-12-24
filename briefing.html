@@ -56,7 +56,7 @@ form.addEventListener('submit',async e=>{e.preventDefault();status.className='st
  }catch(err){
   btn.disabled=false;btn.textContent='Tentar enviar de novo';
   status.className='status erro';
-  status.innerHTML='Não foi possível confirmar o envio agora. Suas respostas continuam salvas nesta página. Você também pode enviar por e-mail: <a href="mailto:charlessantosdesign@gmail.com?subject=Briefing%20de%20identidade%20visual&body='+encodeURIComponent(Object.entries(dados).map(([k,v])=>k+': '+v).join('\n\n'))+'">charlessantosdesign@gmail.com</a>';
+  status.innerHTML='Não foi possível confirmar o envio agora. Suas respostas continuam salvas nesta página. Você também pode enviar por e-mail: <a href="mailto:contato@charlessantos.design?subject=Briefing%20de%20identidade%20visual&body='+encodeURIComponent(Object.entries(dados).map(([k,v])=>k+': '+v).join('\n\n'))+'">contato@charlessantos.design</a>';
  }
 });
 </script></body></html>
