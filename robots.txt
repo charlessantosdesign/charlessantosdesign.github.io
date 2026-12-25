@@ -1,3 +1,6 @@
 User-agent: *
 Allow: /
-Sitemap: https://charlessantosdesign.github.io/sitemap.xml
+Disallow: /links.html
+Disallow: /briefing.html
+
+Sitemap: https://charlessantos.design/sitemap.xml
