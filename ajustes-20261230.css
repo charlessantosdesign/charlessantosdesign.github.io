@@ -1,0 +1,27 @@
+body{position:relative}
+.whats-btn{display:inline-flex;align-items:center;gap:8px;margin-left:10px;padding:10px 16px;border:1px solid currentColor;border-radius:999px;font-weight:700;text-decoration:none}
+.whats-btn svg{width:20px;height:20px;fill:currentColor}
+.recent .cases{display:grid!important;grid-template-columns:repeat(3,1fr);gap:24px}
+.home-contact{padding:96px 6vw;max-width:900px}
+.home-contact form{display:grid;gap:18px;margin-top:32px}
+.home-contact label{display:grid;gap:8px;font-weight:700}
+.home-contact input,.home-contact textarea{padding:16px;border:1px solid #bbb;border-radius:14px;font:inherit;background:transparent;color:inherit}
+.home-contact button{justify-self:start;padding:16px 28px;border-radius:999px;border:0;background:#146CFC;color:#fff;font-weight:800;cursor:pointer}
+.servicos-page{padding:140px 6vw 80px}
+@media(max-width:800px){
+ .recent .cases{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px}
+ .recent .case{flex:0 0 82vw;scroll-snap-align:start}
+ .whats-btn{position:absolute;top:calc(100vh - 110px);right:16px;z-index:50;background:#25D366;color:#062b16;border:0;box-shadow:0 12px 32px rgba(0,0,0,.25);margin:0}
+ .home-contact{padding:72px 24px}
+}
+
+.recent .cases{overflow:visible;margin:0;padding:0;scroll-padding:0}
+.whats-btn{height:40px;box-sizing:border-box;margin-left:0;white-space:nowrap;flex:none;cursor:default}
+.whats-mobile{display:none}
+.servicos-page{padding:48px 0 80px}
+@media(max-width:900px){.whats-btn span:last-child{display:none}}
+@media(max-width:800px){
+ .whats-btn{display:none}
+ .whats-mobile{display:inline-flex;position:absolute;top:calc(100vh - 200px);right:16px;z-index:60;background:#25D366;color:#062b16;padding:14px 20px;border-radius:999px;font-weight:800;box-shadow:0 12px 32px rgba(0,0,0,.25)}
+ .recent .cases{overflow-x:auto;margin:0 -24px;padding:0 24px 16px;gap:16px}
+}
