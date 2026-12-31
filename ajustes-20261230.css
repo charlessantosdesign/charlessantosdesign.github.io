@@ -69,3 +69,8 @@ body.dark .experiencia .work-grid>div{border-color:#ddd}
 .whats-btn,.whats-hero{background:transparent!important;padding:0!important}
 .whats-btn img,.whats-hero img{width:44px;height:44px;display:block}
 .hero-card .whats-hero img{width:44px!important;height:44px!important;flex:none!important;clip-path:none!important;border-radius:50%!important;object-fit:contain!important}
+
+/* WhatsApp mesmo diametro dos circulos ao lado (40px) */
+.whats-btn{width:40px!important;height:40px!important;flex:0 0 40px!important}
+.whats-btn img,.whats-hero img,.hero-card .whats-hero img{width:40px!important;height:40px!important}
+@media(max-width:800px){.whats-hero{width:40px!important;height:40px!important;flex:0 0 40px!important}}
