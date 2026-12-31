@@ -25,3 +25,29 @@ body{position:relative}
  .whats-mobile{display:inline-flex;position:absolute;top:calc(100vh - 200px);right:16px;z-index:60;background:#25D366;color:#062b16;padding:14px 20px;border-radius:999px;font-weight:800;box-shadow:0 12px 32px rgba(0,0,0,.25)}
  .recent .cases{overflow-x:auto;margin:0 -24px;padding:0 24px 16px;gap:16px}
 }
+
+/* Ajustes 2026-12-30 noite */
+.whats-btn{width:44px;height:44px;padding:0;justify-content:center;border-radius:50%;background:#25D366;color:#fff;border:0}
+.whats-btn span:last-child{display:none}
+.whats-btn svg{width:24px;height:24px;fill:#fff}
+.whats-hero{display:none}
+.ver-todos-bottom{display:flex;justify-content:center;margin-top:40px}
+@media(min-width:801px){.recent-head .saiba{display:none}}
+.experiencia{background:#0E0E0E;color:#F3F3F3;border-radius:40px;margin:24px;padding:72px}
+.experiencia h2{color:#F3F3F3}
+.experiencia .client-card{background:#1C1C1C!important;color:#F3F3F3!important;border-color:#333!important}
+.experiencia .work-grid>div{background:#1C1C1C;color:#F3F3F3}
+.experiencia .work-grid p{color:#bbb}
+body.dark .experiencia{background:#F3F3F3;color:#0E0E0E}
+body.dark .experiencia h2{color:#0E0E0E}
+body.dark .experiencia .client-card{background:#fff!important;color:#0E0E0E!important;border-color:#ddd!important}
+body.dark .experiencia .work-grid>div{background:#EDEDED;color:#0E0E0E}
+body.dark .experiencia .work-grid p{color:#555}
+@media(max-width:800px){
+ .whats-mobile{display:none!important}
+ .whats-hero{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;border-radius:50%;background:#25D366;color:#fff}
+ .whats-hero svg{width:24px;height:24px;fill:#fff}
+ .recent .case:nth-child(n+5){display:none!important}
+ .ver-todos-bottom{display:none}
+ .experiencia{margin:12px;padding:48px 24px;border-radius:28px}
+}
