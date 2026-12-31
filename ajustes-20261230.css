@@ -51,3 +51,14 @@ body.dark .experiencia .work-grid p{color:#555}
  .ver-todos-bottom{display:none}
  .experiencia{margin:12px;padding:48px 24px;border-radius:28px}
 }
+.hero-card .whats-hero{display:none}
+.experiencia .clients-marquee{margin-left:-72px;margin-right:-72px}
+.experiencia .work-grid>div{border:1px solid #333}
+body.dark .experiencia .work-grid>div{border-color:#ddd}
+@media(max-width:800px){
+ .hero-card .whats-hero{display:inline-flex!important;align-items:center;justify-content:center}
+ .hero-card{gap:10px}
+ .hero-card>div{min-width:0}
+ .hero-card span{white-space:normal!important}
+ .experiencia .clients-marquee{margin-left:-24px;margin-right:-24px}
+}

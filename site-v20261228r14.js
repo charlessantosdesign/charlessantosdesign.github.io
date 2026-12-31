@@ -445,7 +445,7 @@ d.tabIndex=0;d.addEventListener('click',function(){window.__imp=i;clearInterval(
     ui.innerHTML='<button class="car-btn" type="button" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button><button class="car-btn" type="button" aria-label="Próximo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button><div class="car-prog"><i></i></div><span class="car-count"></span>';
     tr.after(ui);
     var prev=ui.children[0],next=ui.children[1],bar=ui.querySelector('.car-prog i'),count=ui.querySelector('.car-count');
-    var total=tr.children.length, ticking=false;
+    var total=[...tr.children].filter(function(c){return getComputedStyle(c).display!=="none"}).length, ticking=false;
     function page(){var c=tr.children[0];var g=parseFloat(getComputedStyle(tr).gap)||24;return c?c.getBoundingClientRect().width+g:tr.clientWidth*0.85}
     function update(){
       ticking=false;
