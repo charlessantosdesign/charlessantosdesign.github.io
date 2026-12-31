@@ -65,3 +65,7 @@ body.dark .experiencia .work-grid>div{border-color:#ddd}
 /* WhatsApp oficial: circulo verde, glifo branco grande, sem fundo */
 .whats-btn,.whats-hero{background:#2AB222!important}
 .whats-btn svg,.whats-hero svg{width:33px!important;height:33px!important;fill:#fff!important}
+/* WhatsApp SVG fiel ao PNG enviado */
+.whats-btn,.whats-hero{background:transparent!important;padding:0!important}
+.whats-btn img,.whats-hero img{width:44px;height:44px;display:block}
+.hero-card .whats-hero img{width:44px!important;height:44px!important;flex:none!important;clip-path:none!important;border-radius:50%!important;object-fit:contain!important}
