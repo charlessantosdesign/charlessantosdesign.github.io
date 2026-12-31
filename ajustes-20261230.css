@@ -62,3 +62,6 @@ body.dark .experiencia .work-grid>div{border-color:#ddd}
  .hero-card span{white-space:normal!important}
  .experiencia .clients-marquee{margin-left:-24px;margin-right:-24px}
 }
+/* WhatsApp oficial: circulo verde, glifo branco grande, sem fundo */
+.whats-btn,.whats-hero{background:#2AB222!important}
+.whats-btn svg,.whats-hero svg{width:33px!important;height:33px!important;fill:#fff!important}
